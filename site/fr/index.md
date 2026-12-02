@@ -76,8 +76,8 @@ Utilisez la navigation pour trouver des guides de configuration, de conversion, 
 
 ## La documentation en chiffres
 
-- **Pages au total :** **145** pages (`144` guides + Accueil)
-- **Total de pages dans les 6 langues (`en`, `it`, `es`, `fr`, `de`, `pt`) :** **878** pages (`en: 149`, `it: 149`, `es: 145`, `fr: 145`, `de: 145`, `pt: 145`)
+- **Pages au total :** **149** pages (`148` guides + Accueil)
+- **Total de pages dans les 6 langues (`en`, `it`, `es`, `fr`, `de`, `pt`) :** **894** pages (`en: 149`, `it: 149`, `es: 149`, `fr: 149`, `de: 149`, `pt: 149`)
 
 ## Quelques anecdotes sur le site et sur Ilaria
 

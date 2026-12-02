@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160884224">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564674755">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="GPT-SoVITS">
-    <meta name="description" content="Empieza con síntesis zero-shot usando una grabación, su transcripción y una frase nueva. El ajuste fino requiere clips etiquetados y produce dos archivos de pesos, GPT y SoVITS.">
+    <meta name="description" content="GPT-SoVITS sintetiza texto usando una voz de referencia. Empieza con la inferencia zero-shot mediante una grabación, su transcripción y el texto que quieres generar.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/es/non-rvc/tts/gpt-sovits/">
@@ -36,24 +36,25 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849160884224" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849564674755" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.849564674755" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="es_ES">
-    <meta property="og:description" content="Empieza con síntesis zero-shot usando una grabación, su transcripción y una frase nueva. El ajuste fino requiere clips etiquetados y produce dos archivos de pesos, GPT y SoVITS.">
+    <meta property="og:description" content="GPT-SoVITS sintetiza texto usando una voz de referencia. Empieza con la inferencia zero-shot mediante una grabación, su transcripción y el texto que quieres generar.">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria y Mario juegan con consolas portátiles sobre un fondo violeta oscuro">
-    <meta name="twitter:description" content="Empieza con síntesis zero-shot usando una grabación, su transcripción y una frase nueva. El ajuste fino requiere clips etiquetados y produce dos archivos de pesos, GPT y SoVITS.">
+    <meta name="twitter:description" content="GPT-SoVITS sintetiza texto usando una voz de referencia. Empieza con la inferencia zero-shot mediante una grabación, su transcripción y el texto que quieres generar.">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria y Mario juegan con consolas portátiles sobre un fondo violeta oscuro">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/tts/gpt-sovits/">
@@ -176,34 +177,113 @@
 
                 <!-- Page content  -->
 <h1 id="gpt-sovits">GPT-SoVITS</h1>
-<span id="1-choose-a-workflow" class="docs-anchor"></span><h2 id="elige-un-flujo">Elige un flujo</h2>
-<p>Empieza con síntesis zero-shot usando una grabación, su transcripción y una frase nueva. El ajuste fino requiere clips etiquetados y produce dos archivos de pesos, GPT y SoVITS. Usa voces autorizadas y selecciona pesos de la misma familia.</p>
-<span id="2-install-and-launch-the-webui" class="docs-anchor"></span><h2 id="instala-y-abre-la-webui">Instala y abre la WebUI</h2>
-<p>En Windows, descarga el paquete integrado desde el repositorio oficial, extráelo completo y abre <code translate="no" v-pre>go-webui.bat</code> si está incluido. Abre la dirección local de la consola y mantenla abierta. Para instalar desde el código, crea un entorno Conda con Python 3.10 y usa el instalador de tu versión. Windows ofrece CUDA o CPU; Linux también documenta ROCm y macOS dispone de opciones MPS y CPU. Conserva las subcarpetas de <code translate="no" v-pre>GPT_SoVITS/pretrained_models</code> y comprueba FFmpeg cuando falte.</p>
-<h2 id="genera-la-primera-frase">Genera la primera frase</h2>
+<span id="1-choose-a-workflow" class="docs-anchor"></span><h2 id="1-elige-un-flujo-de-trabajo">1. Elige un flujo de trabajo</h2>
+<p>GPT-SoVITS sintetiza texto usando una voz de referencia. Empieza con la <strong>inferencia zero-shot</strong> mediante una grabación, su transcripción y el texto que quieres generar. Si necesitas una voz más uniforme en distintos guiones, puedes hacer un <strong>ajuste fino</strong> con varios fragmentos etiquetados. Usa grabaciones y voces que tengas permiso para usar.</p>
+<p>GPT predice una representación del habla a partir del texto y SoVITS genera la forma de onda. Elige los pesos base de ambos componentes para la misma familia de modelos, como v2, v3, v4 o v2Pro, según tu versión de la WebUI.</p>
+<span id="2-install-and-launch-the-webui" class="docs-anchor"></span><h2 id="2-instala-y-abre-la-webui">2. Instala y abre la WebUI</h2>
+<span id="windows-integrated-package" class="docs-anchor"></span><h3 id="paquete-integrado-de-windows">Paquete integrado de Windows</h3>
 <ol>
-<li>Abre <strong>1C-inference</strong>, actualiza la lista de modelos si hace falta y abre la interfaz TTS.</li>
-<li>Selecciona pesos GPT y SoVITS compatibles. Usa una grabación breve de una sola persona, sin música. Las interfaces antiguas suelen pedir entre 3 y 10 segundos; aplica el intervalo que muestre tu versión.</li>
-<li>Introduce la transcripción exacta y su idioma. Escribe el texto nuevo en el otro campo y elige su idioma por separado.</li>
-<li>Genera una frase corta y escucha el principio, el final y las pausas. Divide textos largos por frases y cambia un ajuste cada vez.</li>
+<li>En el <a href="https://github.com/RVC-Boss/GPT-SoVITS">repositorio oficial</a>, busca el paquete integrado en <strong>Installation</strong> y comprueba que es compatible con tu equipo y la familia elegida.</li>
+<li>Extrae todo en una carpeta con permisos de escritura, como <code translate="no" v-pre>C:\AI\GPT-SoVITS</code>, y conserva la estructura del entorno y los modelos.</li>
+<li>Ejecuta <code translate="no" v-pre>go-webui.bat</code> si está incluido. Si el paquete usa otro lanzador, consulta su README y usa el archivo presente en la carpeta.</li>
+<li>Abre la dirección local de la consola y deja el proceso activo. Si no se abre, comprueba el proceso y la dirección de la ejecución actual.</li>
 </ol>
-<h2 id="prepara-los-datos">Prepara los datos</h2>
+<span id="installation-from-source" class="docs-anchor"></span><h3 id="instalación-desde-el-código-fuente">Instalación desde el código fuente</h3>
+<p>Usa un entorno Conda aislado con Python 3.10. El instalador PowerShell de Windows documenta CUDA y CPU. Linux también documenta ROCm, y macOS ofrece MPS y CPU. Elige un entorno compatible con el sistema, el controlador y la compilación. Prueba primero una frase corta si usas CPU.</p>
+<p>Instala las dependencias y los recursos de la versión elegida, incluido FFmpeg según sus instrucciones. En una instalación manual, coloca los pesos base en <code translate="no" v-pre>GPT_SoVITS/pretrained_models</code> con sus subcarpetas originales. Añade los recursos de ASR, separación o procesamiento de chino cuando los requiera tu flujo. Ejecuta <code translate="no" v-pre>python webui.py</code> desde la raíz del proyecto.</p>
+<span id="example-source-setup-on-linux-with-cuda-128" class="docs-anchor"></span><h4 id="ejemplo-en-linux-con-cuda-128">Ejemplo en Linux con CUDA 12.8</h4>
+<p>Ejecuta estos comandos desde el directorio del código fuente si tu controlador NVIDIA es compatible y el instalador ofrece <code translate="no" v-pre>CU128</code>. Para AMD o CPU, sigue las opciones de la compilación elegida.</p>
+<div id="ejemplo-en-linux-con-cuda-128-code-1" class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-bash"><code v-pre class="language-bash">conda create -n GPTSoVits python=3.10
+conda activate GPTSoVits
+bash install.sh --device CU128 --source HF
+python webui.py</code></pre>
+</doc-codeblock></div>
+<span id="3-generate-your-first-sentence" class="docs-anchor"></span><h2 id="3-genera-la-primera-frase">3. Genera la primera frase</h2>
 <ol>
-<li>Guarda los originales y separa las grabaciones de prueba. Recorta una muestra con <strong>Audio Slicer</strong> y escucha los cortes antes de procesar todo el corpus.</li>
-<li>En ASR, usa las grabaciones recortadas como entrada y selecciona un reconocedor adecuado. Abre el archivo <code translate="no" v-pre>.list</code> generado y corrige los textos en el editor de etiquetas.</li>
-<li>Comprueba que cada ruta existe y guarda las correcciones antes de formatear.</li>
+<li>Abre <strong>1C-inference</strong> e inicia la interfaz TTS. Actualiza la lista primero si has entrenado pesos propios.</li>
+<li>Carga pesos GPT y SoVITS de la misma familia. Evita mezclar versiones o voces durante la primera prueba.</li>
+<li>Usa una grabación con una frase completa, una sola voz y sin música. La interfaz antigua descrita por AI Hub pide <strong>3–10 segundos</strong>. Sigue el intervalo mostrado por tu versión.</li>
+<li>Escribe la transcripción exacta y selecciona su idioma. Usa los campos separados para el texto de destino y su idioma.</li>
+<li>Genera una frase corta con los valores predeterminados y comprueba que el modelo admite su idioma. El README enumera chino, cantonés, inglés, japonés y coreano entre las opciones generales.</li>
+<li>Guarda y escucha el audio. Comprueba los extremos de la frase, las pausas y la pronunciación. Si algo falla, revisa la transcripción y los idiomas antes de tocar los controles avanzados.</li>
 </ol>
-<div id="prepara-los-datos-code-1" class="codeblock-wrapper"><doc-codeblock>
+<span id="keep-long-text-from-skipping-or-repeating" class="docs-anchor"></span><h3 id="evita-omisiones-y-repeticiones-en-textos-largos">Evita omisiones y repeticiones en textos largos</h3>
+<p>Divide el guion en frases o párrafos. Prueba primero un párrafo y utiliza la misma referencia, el mismo par de pesos y los mismos ajustes. Si la interpretación suena plana o apresurada, compara la misma frase con una referencia que tenga el estilo buscado. Ajusta la velocidad o el muestreo de uno en uno.</p>
+<span id="4-prepare-a-dataset-for-fine-tuning" class="docs-anchor"></span><h2 id="4-prepara-los-datos-para-el-ajuste-fino">4. Prepara los datos para el ajuste fino</h2>
+<span id="select-and-slice-the-recordings" class="docs-anchor"></span><h3 id="selecciona-y-recorta-las-grabaciones">Selecciona y recorta las grabaciones</h3>
+<p>Elige voz limpia de una sola persona. Retira silencios largos, audio saturado, música, voces superpuestas y tomas defectuosas. Reserva varias frases de prueba. Guarda originales, fragmentos y transcripciones en carpetas separadas. En <strong>Audio Slicer</strong>, usa una salida distinta, recorta una muestra y comprueba que los cortes respetan las palabras antes de procesar todo. Conserva frases que se puedan transcribir con precisión.</p>
+<span id="transcribe-and-proofread" class="docs-anchor"></span><h3 id="transcribe-y-revisa">Transcribe y revisa</h3>
+<p>En ASR por lotes, selecciona la carpeta de fragmentos y un reconocedor para el idioma. El proyecto documenta Faster-Whisper para inglés o japonés y un método separado para chino. Localiza el <code translate="no" v-pre>.list</code> generado y ábrelo en el editor de etiquetas. Escucha las muestras y corrige palabras, idioma y puntuación. Guarda y vuelve a abrir una muestra para comprobar los cambios. Si creas la lista manualmente, escribe cuatro campos por grabación separados por barras verticales y usa rutas accesibles desde la WebUI.</p>
+<div id="transcribe-y-revisa-code-1" class="codeblock-wrapper"><doc-codeblock>
 <pre translate="no" class="language-none"><code v-pre class="language-none">audio/clip01.wav|speaker01|en|This is the first recording.</code></pre>
 </doc-codeblock></div>
-<h2 id="formatea-y-entrena">Formatea y entrena</h2>
-<ol>
-<li>En <strong>1A-Dataset formatting</strong>, elige la familia, un nombre de experimento y el <code translate="no" v-pre>.list</code> revisado. Confirma que el registro no muestra errores de archivos.</li>
-<li>En <strong>1B-Fine-tuned training</strong>, usa el mismo experimento y entrena SoVITS y GPT por separado si solo tienes una GPU. Empieza con los valores predeterminados y deja DPO desactivado para la primera comparación.</li>
-<li>Actualiza los modelos y escucha los checkpoints con frases reservadas. Guarda juntos el GPT <code translate="no" v-pre>.ckpt</code>, el SoVITS <code translate="no" v-pre>.pth</code>, la versión y las etiquetas.</li>
-</ol>
-<span id="3-generate-your-first-sentence" class="docs-anchor"></span><h2 id="solución-de-problemas">Solución de problemas</h2>
-<p>Si la página no abre, revisa la consola. Si faltan pesos, confirma la carpeta y la familia. Si el texto se repite, comprueba la transcripción y divide frases largas. Si se agota la VRAM, reduce el lote y ejecuta las etapas por separado.</p>
+<span id="5-format-the-dataset-and-train" class="docs-anchor"></span><h2 id="5-formatea-los-datos-y-entrena">5. Formatea los datos y entrena</h2>
+<span id="format-the-dataset" class="docs-anchor"></span><h3 id="formatea-los-datos">Formatea los datos</h3>
+<p>En <strong>1A-Dataset formatting</strong>, elige la familia, un nombre de experimento único y el <code translate="no" v-pre>.list</code> revisado. Indica la carpeta de fragmentos si la interfaz la pide. Ejecuta las etapas por separado o usa la acción conjunta si está disponible. Antes de entrenar, revisa el registro y confirma que se han generado los archivos del experimento.</p>
+<span id="train-sovits-then-gpt" class="docs-anchor"></span><h3 id="entrena-sovits-y-luego-gpt">Entrena SoVITS y luego GPT</h3>
+<p>En <strong>1B-Fine-tuned training</strong>, confirma el nombre, la familia y los pesos base. Empieza SoVITS con los ajustes predeterminados. Con una GPU, espera a que SoVITS guarde un checkpoint antes de entrenar GPT con el mismo experimento. Guarda checkpoints intermedios si es posible. El tamaño del lote determina cuántos ejemplos se procesan juntos y cuánta memoria se usa. Las épocas marcan cuántas veces se recorren los datos. Si falta memoria, reduce primero el lote. Deja DPO desactivado y compara las frases reservadas con la misma referencia y el mismo texto. Escucha si hay omisiones, repeticiones, cambios de voz o pausas poco naturales.</p>
+<span id="load-and-back-up-the-finished-voice" class="docs-anchor"></span><h3 id="carga-y-guarda-una-copia-de-la-voz">Carga y guarda una copia de la voz</h3>
+<p>Actualiza la lista de modelos de inferencia. Selecciona el checkpoint GPT, normalmente <code translate="no" v-pre>.ckpt</code>, y los pesos SoVITS asociados, normalmente <code translate="no" v-pre>.pth</code>. Guarda ambos con la versión, los ajustes, el <code translate="no" v-pre>.list</code> corregido y una referencia breve. Si mueves los datos, corrige las rutas del <code translate="no" v-pre>.list</code> antes de formatear de nuevo.</p>
+<span id="6-troubleshooting" class="docs-anchor"></span><h2 id="6-solución-de-problemas">6. Solución de problemas</h2>
+<retype-table copy-text="| Síntoma | Primera comprobación | Acción |
+| --- | --- | --- |
+| El navegador no se conecta | Proceso y dirección de la consola | Reinicia con el lanzador suministrado y abre la dirección actual. |
+| Faltan FFmpeg o recursos base | Primer error y familia elegida | Instala el recurso indicado para la versión y conserva la estructura. |
+| ASR devuelve una lista vacía | Fragmentos e idioma de ASR | Prueba con un fragmento reproducible y verifica la carpeta de entrada. |
+| El formateo omite archivos | Rutas y cuatro campos del `.list` | Corrige rutas y anotaciones y vuelve a formatear. |
+| Faltan pesos ajustados | Checkpoints y selector de modelos | Comprueba que existen los dos archivos y actualiza la lista. |
+| Faltan palabras o se repiten | Transcripción y segmentación del texto | Prueba una frase corta, comprueba ambos idiomas y divide el texto largo. |
+| Se agota la VRAM | Etapa que falló y tamaño del lote | Cierra las demás tareas de GPU, reduce el lote y ejecuta las etapas en orden. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Síntoma</th>
+<th>Primera comprobación</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El navegador no se conecta</td>
+<td>Proceso y dirección de la consola</td>
+<td>Reinicia con el lanzador suministrado y abre la dirección actual.</td>
+</tr>
+<tr>
+<td>Faltan FFmpeg o recursos base</td>
+<td>Primer error y familia elegida</td>
+<td>Instala el recurso indicado para la versión y conserva la estructura.</td>
+</tr>
+<tr>
+<td>ASR devuelve una lista vacía</td>
+<td>Fragmentos e idioma de ASR</td>
+<td>Prueba con un fragmento reproducible y verifica la carpeta de entrada.</td>
+</tr>
+<tr>
+<td>El formateo omite archivos</td>
+<td>Rutas y cuatro campos del <code translate="no" v-pre>.list</code></td>
+<td>Corrige rutas y anotaciones y vuelve a formatear.</td>
+</tr>
+<tr>
+<td>Faltan pesos ajustados</td>
+<td>Checkpoints y selector de modelos</td>
+<td>Comprueba que existen los dos archivos y actualiza la lista.</td>
+</tr>
+<tr>
+<td>Faltan palabras o se repiten</td>
+<td>Transcripción y segmentación del texto</td>
+<td>Prueba una frase corta, comprueba ambos idiomas y divide el texto largo.</td>
+</tr>
+<tr>
+<td>Se agota la VRAM</td>
+<td>Etapa que falló y tamaño del lote</td>
+<td>Cierra las demás tareas de GPU, reduce el lote y ejecuta las etapas en orden.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
 <p><a href="https://github.com/RVC-Boss/GPT-SoVITS">GitHub · RVC-Boss</a></p>
 
                 
@@ -214,11 +294,11 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../non-rvc/tts/voicestudio/troubleshooting/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../non-rvc/tts/kokoro/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Soluci&#243;n de problemas</span>
+                                <span class="block mt-1">Kokoro TTS</span>
                             </span>
                         </a>
                     </div>
@@ -239,7 +319,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-11-25T17:39:21.000Z">25/11/2026 · 18:39</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-02T22:10:11.000Z">02/12/2026 · 23:10</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
@@ -272,6 +352,6 @@
 
     <div id="retype-overlay-target"></div>
 
-        <script data-cfasync="false">window.__DOCS__ = { "title": "GPT-SoVITS", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/non-rvc/tts/gpt-sovits.md" }</script>
+        <script data-cfasync="false">window.__DOCS__ = { "title": "GPT-SoVITS", level: 3, icon: "file", hasPrism: true, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/non-rvc/tts/gpt-sovits.md" }</script>
 </body>
 </html>

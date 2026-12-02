@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160884224">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564674755">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../../resources/css/retype.css?v=4.6.0.849160884224" rel="stylesheet">
+    <link href="../../../../resources/css/retype.css?v=4.6.0.849564674755" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
@@ -187,6 +187,10 @@
 <li>Abre la app, comprueba el backend, instala un solo motor y genera una frase.</li>
 <li>Si un acelerador falla, repite con CPU.</li>
 </ol>
+<span id="windows-install-step-by-step" class="docs-anchor"></span><h2 id="instalar-y-comprobar-por-sistema">Instalar y comprobar por sistema</h2>
+<p>En Windows 10 u 11, consulta <strong>Configuración → Sistema → Acerca de → Tipo de sistema</strong>. ARM64 es experimental y puede ejecutar el backend x64 por emulación de CPU. Si quieres verificar la descarga, compara su suma con <code translate="no" v-pre>SHA256SUMS.txt</code>. La carpeta de instalación y la caché de modelos pueden estar en unidades distintas.</p>
+<p>En Apple Silicon, abre el DMG arm64 y mueve VoiceStudio a <strong>Aplicaciones</strong>. Si macOS impide abrirlo, comprueba el origen y la firma del paquete. En Linux instala el DEB desde su carpeta con <code translate="no" v-pre>sudo apt install ./package-name.deb</code> usando el nombre descargado, o marca el AppImage como ejecutable y ábrelo.</p>
+<p>Si el inicio se atasca, verifica primero la ventana, después el backend y por último el modelo. Ante un fallo de aceleración prueba un motor compatible con CPU y conserva el primer error. Si funciona, reinicia y repite la síntesis.</p>
 <p><a href="../first-run/">Primera síntesis</a> · <a href="../engines/">Modelos y aceleración</a></p>
 
                 
@@ -222,7 +226,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-11-27T04:21:10.000Z">27/11/2026 · 05:21</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

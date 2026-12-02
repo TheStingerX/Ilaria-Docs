@@ -16,4 +16,10 @@ Pour dicter, autorisez le micro, choisissez un modèle et essayez dans un docume
 2. Vérifiez les deux et contrôlez les étiquettes de locuteurs.
 3. Pour la dictée, testez un document vide et consultez le presse-papiers si le texte ne s’insère pas.
 
+## Vérifier le texte et l’entrée audio
+
+Si la détection automatique échoue, sélectionnez la langue explicitement quand le mode le permet. Vérifiez les noms, dates, nombres et négations à l’écoute. Les étiquettes de locuteur sont des estimations. Si elles sont importantes, comparez les changements de voix sur un extrait à deux personnes.
+
+Certains modèles affichent le texte pendant la parole, d’autres après l’arrêt. Dans **Transcriptions**, choisissez un modèle selon la précision ou la latence souhaitée, lancez **Start dictation** et essayez dans un document vide. Si aucun texte n’apparaît, vérifiez l’autorisation du microphone et le niveau d’entrée système.
+
 [Première synthèse](first-run.md) · [Dépannage](troubleshooting.md)

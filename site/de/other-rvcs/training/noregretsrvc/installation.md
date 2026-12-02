@@ -18,4 +18,8 @@ npm run dev
 
 Das Repository enthält ein importierbares Kaggle-Notebook und einen Streamlit-Workflow.
 
+## Lokale Umgebung prüfen
+
+Das Studio öffnet sich im Browser unter Windows, macOS oder Linux. Training und Konvertierung laufen in einer kompatiblen Applio-Umgebung. Prüfe Typen mit `npm run lint` und erstelle den Produktionsbuild mit `npm run build`. Prüfe bei Startproblemen die Node-Version und den ersten Terminalfehler. Für das mitgelieferte Notebook folge der Cloud-Anleitung.
+
 [Nutzung](usage.md) · [Cloud](cloud.md)

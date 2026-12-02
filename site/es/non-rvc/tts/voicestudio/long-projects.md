@@ -16,4 +16,10 @@ Para varios vídeos, prueba primero dos con el modo de doblaje por lotes, si est
 2. Guarda guion, pruebas y entregas en carpetas distintas.
 3. Comprueba el número de archivos y vuelve a generar solo los segmentos defectuosos.
 
+## Probar un capítulo y verificar la entrega
+
+Elige un párrafo con diálogo, una pausa y un nombre difícil. Anota las correcciones de pronunciación aparte del original. Conserva motor, voz e idioma y genera dos pasajes consecutivos. Escucha el volumen y la duración de la pausa. Numera los resultados, por ejemplo `01-03` para el tercer clip del primer capítulo.
+
+Para un lote de vídeo, comprueba idioma, ajustes y destino con dos entradas. Antes de entregar, verifica que se abran todos los archivos y que estén completos. Escucha inicio y final de cada capítulo y cada transición que hayas vuelto a generar. Conserva los archivos intermedios para repetir solo lo necesario.
+
 [Primera síntesis](first-run.md) · [Solución de problemas](troubleshooting.md)

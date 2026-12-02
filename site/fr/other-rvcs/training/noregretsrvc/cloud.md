@@ -22,4 +22,12 @@ La bêta 0.1.0 supprime la parité avec Applio sur un GPU. Sur deux GPU, des lot
 
 Si aucun jeu de données n’est détecté, le chemin reste vide. L’ETA filtre l’échauffement et les sauvegardes. Le moniteur corrige le total d’époques et les marqueurs en double. Les fichiers `.nr_*` quittent `logs/`.
 
+## Planifier les ressources et récupérer les résultats
+
+Si plusieurs jeux de données sont montés, sélectionnez le bon et vérifiez son chemin avant le prétraitement. Le conseiller compare les estimations aux objectifs de 16 Go de VRAM, 20 Go de disque et 12 heures. Consultez les quotas et la durée réels dans Kaggle. Si une cellule échoue, vérifiez sa première erreur et le chemin, puis reprenez à cette étape.
+
+**Lossless Turbo Training** est activé par défaut. Le projet décrit des changements dans le regroupement des opérations AdamW, cuDNN, le chargement, DDP, le cache, les journaux et les sauvegardes. Mesurez les résultats de votre session. Si les poids finaux manquent, l’environnement tente de les exporter via `extract_model`. Ouvrez le fichier et gardez séparément les points de reprise.
+
+L’ETA lisse les durées des époques et utilise l’horloge du navigateur. La précision affichée est une estimation. Exportez les fichiers avant de mettre à jour et de redémarrer la WebUI. `NR_BUILD_REV` empêche un retour accidentel à une révision antérieure.
+
 [Installation](installation.md) · [Utilisation](usage.md)

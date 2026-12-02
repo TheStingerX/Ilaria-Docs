@@ -115,8 +115,8 @@ Si cualquiera de estos ajustes no coincide, el entrenamiento fallará al instant
 | **KLM 6 Experimental 2** | `32 kHz`, `40 kHz` | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM6_Experimental) |
 | **KLM 6 Experimental 3 L6** | `32 kHz` | `HiFi-GAN` | `SPIN (7–12)` | [Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM6_Experimental) |
 | **KLM 6.1 Dev / Dev Ranger25** | `48 kHz` | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM6_Experimental) |
-| **KLM-X1 / KLM-HF Mini T** | `32 kHz` | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM_RVC_KLM-HF_Trainer) |
-| **KLM RVC PT / RVC OG** | `32 kHz`, `40 kHz`, `48 kHz` | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM_RVC_KLM-HF_Trainer) |
+| **KLM-X1 / KLM-HF Mini T** | `32 kHz` | Sin confirmar | Sin confirmar | [Sin acceso público en Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM_RVC_KLM-HF_Trainer) |
+| **KLM RVC PT / RVC OG** | `32 kHz`, `40 kHz`, `48 kHz` | Sin confirmar | Sin confirmar | [Sin acceso público en Hugging Face](https://huggingface.co/SeoulStreamingStation/KLM_RVC_KLM-HF_Trainer) |
 | **KLM 9 HFG** | `32 kHz` | `HiFi-GAN` | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/RVC_KLM9_HFG_PretrainModel) |
 | **KLM X 10.0** | `32 kHz` | `HiFi-GAN` | Sin confirmar | [Hugging Face](https://huggingface.co/SeoulStreamingStation/RVC_KLM-X-10_Pretrained-Model) |
 | **KLM - BeatzForge V2** | `32 kHz` | No especificado | No especificado | [SeoulStreamingStation/KLM_BEATMASTER](https://huggingface.co/SeoulStreamingStation/KLM_BEATMASTER) · [AI Hub](https://discord.com/channels/1159260121998827560/1235952130855010365) |
@@ -143,7 +143,7 @@ Si cualquiera de estos ajustes no coincide, el entrenamiento fallará al instant
 | Modelo | Frecuencias de muestreo | Vocoder | Embedder | Fuente |
 | --- | --- | --- | --- | --- |
 | **7subpretrain** | `40 kHz` | Sin confirmar | Sin confirmar | [Hugging Face · ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/7subpretrain40k.zip) |
-| **Genshin EN Pretrain** | `32 kHz`, `40 kHz` | Sin confirmar | Sin confirmar | [Hugging Face · 32 kHz ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/GenshinENPretrain32K.zip) · [Hugging Face · 40 kHz ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/GenshinENPretrain40K.zip) |
+| **Genshin EN Pretrain** | `32 kHz`, `40 kHz` | Sin confirmar | Sin confirmar | [Hugging Face · 32 kHz ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/GenshinENPretrain32K.zip) · [Hugging Face · 40 kHz ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/GenshinENPretrain40k.zip) |
 | **SingingPretrain** | Sin confirmar | Sin confirmar | Sin confirmar | [Hugging Face · ZIP](https://huggingface.co/makiligon/rvc-sub-pretrain-moment/blob/main/SingingPretrain.zip) |
 | **DeepFake Audio Rangers Pretrain** | Sin confirmar | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/DeepFake-Audio-Rangers/rvc_pretrain) |
 | **RVC v2 Pretrain Voice** | Sin confirmar | Sin confirmar | Sin confirmar | [Hugging Face](https://huggingface.co/Coolwowsocoolwow/RVC_V2_Pretrain_Voice) |

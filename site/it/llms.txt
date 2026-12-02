@@ -263,9 +263,9 @@
 
 #### Ilaria Music
 
-- [Ilaria Music · Installazione e primo avvio](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Ricerca e abbinamento dei brani](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Esportazione e organizzazione della musica](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v1 · Windows ZIP
+- [Ilaria Music · Installazione e primo avvio](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Ricerca e abbinamento dei brani](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Esportazione e organizzazione della musica](https://docs.ilariarvc.shop/it/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v2 · Windows ZIP
 
 #### So-VITS-SVC
 

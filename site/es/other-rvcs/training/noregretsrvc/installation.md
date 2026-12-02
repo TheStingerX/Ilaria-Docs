@@ -18,4 +18,8 @@ npm run dev
 
 El repositorio ofrece un notebook Kaggle listo para importar y un flujo Streamlit.
 
+## Comprobar el entorno local
+
+El estudio funciona en el navegador de Windows, macOS o Linux. El entorno de Applio compatible ejecuta el entrenamiento y la conversión. Para verificar los tipos ejecuta `npm run lint`. Usa `npm run build` para compilar la interfaz de producción. Si no arranca, comprueba la versión de Node y la primera línea de error de la terminal. Sigue la guía de Cloud para usar el notebook incluido.
+
 [Uso](usage.md) · [Cloud](cloud.md)

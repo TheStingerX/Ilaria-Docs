@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160896473">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564685527">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../../resources/css/retype.css?v=4.6.0.849160896473" rel="stylesheet">
+    <link href="../../../../resources/css/retype.css?v=4.6.0.849564685527" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.849160896473" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.849160896473" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -187,6 +187,10 @@
 <li>Ouvrez l’application, vérifiez le backend, installez un seul moteur et synthétisez une phrase.</li>
 <li>En cas d’échec GPU, refaites l’essai sur CPU.</li>
 </ol>
+<span id="windows-install-step-by-step" class="docs-anchor"></span><h2 id="vérifier-linstallation-selon-le-système">Vérifier l’installation selon le système</h2>
+<p>Sous Windows 10 ou 11, ouvrez <strong>Paramètres → Système → Informations système</strong> et vérifiez le type de système. ARM64 est expérimental et peut exécuter le backend x64 en émulation CPU. Pour vérifier le téléchargement, comparez son empreinte avec <code translate="no" v-pre>SHA256SUMS.txt</code>. Le programme et le cache des modèles peuvent se trouver sur des disques différents.</p>
+<p>Sur Apple Silicon, ouvrez le DMG arm64 et déplacez VoiceStudio dans <strong>Applications</strong>. Si macOS bloque le lancement, vérifiez l’origine et la signature du paquet. Sous Linux, installez le DEB depuis son dossier avec <code translate="no" v-pre>sudo apt install ./package-name.deb</code> en utilisant le nom du fichier téléchargé, ou rendez l’AppImage exécutable et lancez-le.</p>
+<p>Si le démarrage bloque, vérifiez la fenêtre, puis le backend et enfin le modèle. En cas d’échec de l’accélération, essayez un moteur compatible CPU et conservez la première erreur. Si l’essai réussit, redémarrez et répétez la synthèse.</p>
 <p><a href="../first-run/">Première synthèse</a> · <a href="../engines/">Modèles et accélération</a></p>
 
                 
@@ -222,7 +226,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-11-27T04:21:10.000Z">27/11/2026 · 05:21</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

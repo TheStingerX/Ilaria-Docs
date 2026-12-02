@@ -17,4 +17,10 @@ No Voice Design, descreve ritmo, registo e tom. Compara duas descrições com o 
 3. Testa a mesma frase nova com ambas.
 4. Em Voice Design, muda um traço da descrição de cada vez.
 
+## Comparar gravações e ouvir o resultado
+
+Escolhe dois excertos da mesma pessoa, um neutro e outro com a interpretação pretendida. Ouve com auscultadores e exclui música, vozes sobrepostas, reverberação forte e distorção. Se for pedido um texto de referência, corrige-o antes de gerar.
+
+Usa o mesmo motor e a mesma frase nova com ambas as referências. Compara semelhança, inteligibilidade e pausas. Num projeto longo, testa também uma pergunta, um número e um nome próprio. Se a pronúncia piorar, verifica o idioma e a clareza do texto. Guarda a voz ou o resultado conforme as opções do motor.
+
 [Primeira síntese](first-run.md) · [Resolução de problemas](troubleshooting.md)

@@ -122,6 +122,11 @@
 - [Mangio RVC Fork · Instalação](https://docs.ilariarvc.shop/pt/other-rvcs/training/mangio/installation.md): GitHub · Versão consultada
 - [Mangio RVC Fork · Utilização e resolução de problemas](https://docs.ilariarvc.shop/pt/other-rvcs/training/mangio/usage.md): GitHub · Versão consultada
 
+#### AICoverMaker
+
+- [AICoverMaker · Instalação](https://docs.ilariarvc.shop/pt/other-rvcs/training/aicovermaker/installation.md): O AICoverMaker é uma versão do Applio mantida por Eddycrack864 para criar covers com conversão de voz. Este guia usa a versão v1.0.5. Comece com uma gravação e um modelo de voz que você tenha permissão para usar.
+- [AICoverMaker · Primeiro cover](https://docs.ilariarvc.shop/pt/other-rvcs/training/aicovermaker/usage.md): O separador isola a faixa vocal da gravação, o RVC converte a voz e o resultado é mixado com o acompanhamento. Use uma música que você tenha autorização para usar.
+
 #### Replay
 
 - [Replay · Instalação e disponibilidade](https://docs.ilariarvc.shop/pt/other-rvcs/training/replay/installation.md): O Replay foi descontinuado após o encerramento do Weights.gg. O arquivo conserva os instaladores da versão 8.7.0. A instalação pode falhar ao descarregar dependências que estavam alojadas no Weights.
@@ -232,7 +237,9 @@
 - [VoiceStudio · Transcrição e ditado](https://docs.ilariarvc.shop/pt/non-rvc/tts/voicestudio/transcription.md): VoiceStudio v0.5.8 · Transcrição e ditado
 - [VoiceStudio · Narração e projetos longos](https://docs.ilariarvc.shop/pt/non-rvc/tts/voicestudio/long-projects.md): VoiceStudio v0.5.8 · Narração e projetos longos
 - [VoiceStudio · Resolução de problemas](https://docs.ilariarvc.shop/pt/non-rvc/tts/voicestudio/troubleshooting.md): VoiceStudio v0.5.8 · Resolução de problemas
-- [GPT-SoVITS](https://docs.ilariarvc.shop/pt/non-rvc/tts/gpt-sovits.md): Começa com síntese zero-shot usando uma gravação, a sua transcrição e uma frase nova. O ajuste fino usa excertos anotados e produz pesos GPT e SoVITS. Usa vozes autorizadas e escolhe pesos da mesma família.
+- [Microsoft Edge TTS](https://docs.ilariarvc.shop/pt/non-rvc/tts/edge.md): Abra uma página no Microsoft Edge e escolha Ler em voz alta no menu quando a opção estiver disponível. Use Opções de voz para escolher o idioma, a voz e a velocidade.
+- [Kokoro TTS](https://docs.ilariarvc.shop/pt/non-rvc/tts/kokoro.md): A ferramenta independente de nazdridoy gera fala a partir de texto com vozes predefinidas. Instale em um ambiente Python isolado ou use uv tool install kokoro-tts.
+- [GPT-SoVITS](https://docs.ilariarvc.shop/pt/non-rvc/tts/gpt-sovits.md): O GPT-SoVITS transforma texto em fala a partir de uma voz de referência. Começa pela inferência zero-shot com uma gravação, a sua transcrição e o texto a sintetizar.
 - [Piper](https://docs.ilariarvc.shop/pt/non-rvc/tts/piper.md): O Piper gera fala em modo local e funciona offline após descarregar a voz.
 - [Qwen3-TTS](https://docs.ilariarvc.shop/pt/non-rvc/tts/qwen3-tts.md): CustomVoice usa vozes predefinidas, VoiceDesign usa uma descrição e Base usa uma gravação autorizada.
 
@@ -256,9 +263,9 @@
 
 #### Ilaria Music
 
-- [Ilaria Music · Instalação e primeiro arranque](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Pesquisa e correspondência de faixas](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Exportar e organizar música](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v1 · Windows ZIP
+- [Ilaria Music · Instalação e primeiro arranque](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Pesquisa e correspondência de faixas](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Exportar e organizar música](https://docs.ilariarvc.shop/pt/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v2 · Windows ZIP
 
 #### So-VITS-SVC
 

@@ -20,4 +20,18 @@ La normalisation cible −20 LUFS par défaut et la fréquence reste à 32 kHz. 
 
 Le redémarrage s’appelle **Restart NoRegretsRVC**. Les champs numériques synchronisent les curseurs et les noms précédents ne sont plus suggérés.
 
+## Configurer et lancer l’entraînement
+
+Dans **Model Settings**, choisissez le nom, 32, 40 ou 48 kHz, le vocodeur et le GPU. Dans **Prepare Dataset**, choisissez le dossier et lancez le prétraitement. Dans **Extract Features**, sélectionnez l’extracteur et l’encodeur. Dans **Train Model**, vérifiez lot, époques, fréquence de sauvegarde et algorithme d’index. Sur Kaggle, **Export Model** télécharge le `.pth` et le `.index` facultatif. Reprenez avec des checkpoints compatibles. Les réglages locaux restent liés au navigateur et à l’adresse. Vérifiez le tunnel et la sauvegarde à l’export.
+
+## Essayer les extraits et les modèles
+
+**Samples** accepte WAV, MP3, FLAC, OGG et M4A. Appliquez les réglages partagés ou adaptez-les par extrait. Commencez à 0, sur une plage de −32 à +32 demi-tons. Essayez les six extraits parlés sans effets à 32 kHz. Le nettoyage propose un passe-haut de 65 à 95 Hz et une expansion douce du bruit de 1 à 30 dB, avec export WAV PCM-16. Comparez les fichiers et vérifiez la commande `core.py` dans l’aperçu.
+
+**Models** prépare les poids de départ via le Boot Manifest avec une URL Hugging Face ou Pixeldrain. Vérifiez la paire avant d’activer **Custom Pretrains**. Legacy Core 1.5 V2 existe à 32 kHz. Voice Blender guide le choix, le mélange et l’export. TTS applique RVC aux voix Microsoft Edge en ligne avec réglages de hauteur, débit, index et protection des consonnes.
+
+## Lire les diagnostics
+
+**Diagnostics** lit les données Kaggle en direct ou les fichiers `.ipynb`, `.log` et `.txt`. Examinez perte Mel, divergence KL, correspondance des caractéristiques, équilibre du discriminateur et stabilité des gradients. Comparez les checkpoints avec le même son. Settings utilise FP32 par défaut et propose RMVPE `true_pitch` et `fold` avec un plafond F0 de 1000 à 2000 Hz. L’interface comprend dix langues, dont l’arabe de droite à gauche.
+
 [Installation](installation.md) · [Cloud](cloud.md)

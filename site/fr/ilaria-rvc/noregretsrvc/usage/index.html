@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160896473">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564685527">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849160896473" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849564685527" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849160896473" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849160896473" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -186,6 +186,13 @@
 <span id="samples-and-audio-cleanup" class="docs-anchor"></span><h2 id="entraînement-et-diagnostic-en-010">Entraînement et diagnostic en 0.1.0</h2>
 <p>La normalisation cible −20 LUFS par défaut et la fréquence reste à 32 kHz. EMA, perte Mel avec des fenêtres 512/1024/2048, écrêtage des gradients et réglage de FAISS <code translate="no" v-pre>nprobe</code> sont ajoutés. Vérifiez les checkpoints à l’écoute.</p>
 <p>Le redémarrage s’appelle <strong>Restart NoRegretsRVC</strong>. Les champs numériques synchronisent les curseurs et les noms précédents ne sont plus suggérés.</p>
+<span id="models-voice-blender-and-tts" class="docs-anchor"></span><h2 id="configurer-et-lancer-lentraînement">Configurer et lancer l’entraînement</h2>
+<p>Dans <strong>Model Settings</strong>, choisissez le nom, 32, 40 ou 48 kHz, le vocodeur et le GPU. Dans <strong>Prepare Dataset</strong>, choisissez le dossier et lancez le prétraitement. Dans <strong>Extract Features</strong>, sélectionnez l’extracteur et l’encodeur. Dans <strong>Train Model</strong>, vérifiez lot, époques, fréquence de sauvegarde et algorithme d’index. Sur Kaggle, <strong>Export Model</strong> télécharge le <code translate="no" v-pre>.pth</code> et le <code translate="no" v-pre>.index</code> facultatif. Reprenez avec des checkpoints compatibles. Les réglages locaux restent liés au navigateur et à l’adresse. Vérifiez le tunnel et la sauvegarde à l’export.</p>
+<span id="diagnostics-and-settings" class="docs-anchor"></span><h2 id="essayer-les-extraits-et-les-modèles">Essayer les extraits et les modèles</h2>
+<p><strong>Samples</strong> accepte WAV, MP3, FLAC, OGG et M4A. Appliquez les réglages partagés ou adaptez-les par extrait. Commencez à 0, sur une plage de −32 à +32 demi-tons. Essayez les six extraits parlés sans effets à 32 kHz. Le nettoyage propose un passe-haut de 65 à 95 Hz et une expansion douce du bruit de 1 à 30 dB, avec export WAV PCM-16. Comparez les fichiers et vérifiez la commande <code translate="no" v-pre>core.py</code> dans l’aperçu.</p>
+<p><strong>Models</strong> prépare les poids de départ via le Boot Manifest avec une URL Hugging Face ou Pixeldrain. Vérifiez la paire avant d’activer <strong>Custom Pretrains</strong>. Legacy Core 1.5 V2 existe à 32 kHz. Voice Blender guide le choix, le mélange et l’export. TTS applique RVC aux voix Microsoft Edge en ligne avec réglages de hauteur, débit, index et protection des consonnes.</p>
+<span id="training-and-diagnostics-in-010" class="docs-anchor"></span><h2 id="lire-les-diagnostics">Lire les diagnostics</h2>
+<p><strong>Diagnostics</strong> lit les données Kaggle en direct ou les fichiers <code translate="no" v-pre>.ipynb</code>, <code translate="no" v-pre>.log</code> et <code translate="no" v-pre>.txt</code>. Examinez perte Mel, divergence KL, correspondance des caractéristiques, équilibre du discriminateur et stabilité des gradients. Comparez les checkpoints avec le même son. Settings utilise FP32 par défaut et propose RMVPE <code translate="no" v-pre>true_pitch</code> et <code translate="no" v-pre>fold</code> avec un plafond F0 de 1000 à 2000 Hz. L’interface comprend dix langues, dont l’arabe de droite à gauche.</p>
 <p><a href="../installation/">Installation</a> · <a href="../cloud/">Cloud</a></p>
 
                 
@@ -221,7 +228,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-11-28T01:53:19.000Z">28/11/2026 · 02:53</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

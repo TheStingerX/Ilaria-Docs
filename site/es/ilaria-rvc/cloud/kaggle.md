@@ -1,8 +1,6 @@
 # Kaggle
 
-[Abra el cuaderno oficial de Kaggle](https://www.kaggle.com/code/ilarialopez/ilaria-rvc) · [Obtenga el archivo del cuaderno de GitHub](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb)
-
-> **2.4.0** · Windows mueve la aplicación y el entorno a app/, y los modelos a models/ en la raíz. Añade Colab, Lightning AI Studio, ayuda para descargar embedders y Lyery’s Legacy Core V1.5v2 (32 kHz, HiFi-GAN, ContentVec). Se repara pip y se incluye pywin32.
+[Descarga el cuaderno de Kaggle desde GitHub](https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb)
 
 [Kaggle](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb) · [Google Colab](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Colab.ipynb) · [Lightning AI Studio](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-LightningAI.ipynb)
 
@@ -15,8 +13,8 @@
 
 ## 2. Haga una copia editable y encienda la GPU
 
-1. Abra el [cuaderno publicado](https://www.kaggle.com/code/ilarialopez/ilaria-rvc). Inicie sesión si se le solicita. Utilice **Copiar y editar** o la acción de copia equivalente para abrir su propia versión editable.
-2. Si, en cambio, está comenzando desde GitHub, descargue el archivo `Ilaria-RVC-Kaggle.ipynb` sin formato, cree un cuaderno en Kaggle e importe el archivo a través del editor del cuaderno. Abra el cuaderno resultante en Kaggle en lugar de ejecutarlo en su propia máquina.
+1. Inicia sesión en Kaggle y crea un cuaderno. [Descarga el cuaderno de Kaggle desde GitHub](https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb).
+2. Importa el archivo en el editor de Kaggle y ejecuta allí la copia importada.
 3. Abra la configuración de la sesión en el editor. Para **Acelerador**, seleccione una opción de **GPU** disponible. Si Kaggle solicita reiniciar la sesión después del cambio, acepte antes de agregar archivos o iniciar una ejecución.
 4. Habilite **Internet** en la misma configuración de sesión. El notebook necesita conectividad para descargar el código, dependencias y pesos, y luego abrir su enlace Gradio.
 5. Si alguna de las configuraciones no está disponible, lea la explicación que muestra Kaggle. Verifique la elegibilidad de su cuenta y la disponibilidad actual de la aceleradora. Vuelva a intentarlo cuando pueda habilitar ambas configuraciones.

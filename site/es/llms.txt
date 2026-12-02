@@ -122,6 +122,11 @@
 - [Mangio RVC Fork · Instalación](https://docs.ilariarvc.shop/es/other-rvcs/training/mangio/installation.md): GitHub · Versión consultada
 - [Mangio RVC Fork · Uso y resolución de problemas](https://docs.ilariarvc.shop/es/other-rvcs/training/mangio/usage.md): GitHub · Versión consultada
 
+#### AICoverMaker
+
+- [AICoverMaker · Instalación](https://docs.ilariarvc.shop/es/other-rvcs/training/aicovermaker/installation.md): AICoverMaker es una variante de Applio de Eddycrack864 para crear versiones de canciones mediante conversión de voz. Esta guía se basa en la versión v1.0.5. Usa una grabación y un modelo de voz que tengas permiso para utilizar.
+- [AICoverMaker · Primera versión](https://docs.ilariarvc.shop/es/other-rvcs/training/aicovermaker/usage.md): Parte de un audio grabado. El separador extrae la pista vocal, RVC convierte la voz y la salida se mezcla con el acompañamiento. Usa una canción que tengas permiso para utilizar.
+
 #### Replay
 
 - [Replay · Instalación y disponibilidad](https://docs.ilariarvc.shop/es/other-rvcs/training/replay/installation.md): Replay se discontinuó tras el cierre de Weights.gg. El archivo conserva los instaladores 8.7.0. La instalación puede fallar al descargar dependencias alojadas por Weights.
@@ -232,7 +237,9 @@
 - [VoiceStudio · Transcripción y dictado](https://docs.ilariarvc.shop/es/non-rvc/tts/voicestudio/transcription.md): VoiceStudio v0.5.8 · Transcripción y dictado
 - [VoiceStudio · Narración y proyectos largos](https://docs.ilariarvc.shop/es/non-rvc/tts/voicestudio/long-projects.md): VoiceStudio v0.5.8 · Narración y proyectos largos
 - [VoiceStudio · Solución de problemas](https://docs.ilariarvc.shop/es/non-rvc/tts/voicestudio/troubleshooting.md): VoiceStudio v0.5.8 · Solución de problemas
-- [GPT-SoVITS](https://docs.ilariarvc.shop/es/non-rvc/tts/gpt-sovits.md): Empieza con síntesis zero-shot usando una grabación, su transcripción y una frase nueva. El ajuste fino requiere clips etiquetados y produce dos archivos de pesos, GPT y SoVITS.
+- [Microsoft Edge TTS](https://docs.ilariarvc.shop/es/non-rvc/tts/edge.md): Abre una página en Microsoft Edge y selecciona Leer en voz alta en el menú, si está disponible. Usa Opciones de voz para elegir el idioma, la voz y la velocidad.
+- [Kokoro TTS](https://docs.ilariarvc.shop/es/non-rvc/tts/kokoro.md): La herramienta independiente de nazdridoy convierte texto en voz con voces predefinidas. Instálala en un entorno aislado de Python o mediante uv tool install kokoro-tts.
+- [GPT-SoVITS](https://docs.ilariarvc.shop/es/non-rvc/tts/gpt-sovits.md): GPT-SoVITS sintetiza texto usando una voz de referencia. Empieza con la inferencia zero-shot mediante una grabación, su transcripción y el texto que quieres generar.
 - [Piper](https://docs.ilariarvc.shop/es/non-rvc/tts/piper.md): Piper sintetiza voz localmente y funciona sin conexión tras descargar la voz.
 - [Qwen3-TTS](https://docs.ilariarvc.shop/es/non-rvc/tts/qwen3-tts.md): CustomVoice usa voces predefinidas, VoiceDesign recibe una descripción y Base usa una grabación autorizada.
 
@@ -256,9 +263,9 @@
 
 #### Ilaria Music
 
-- [Ilaria Music · Instalación y primer inicio](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Búsqueda y coincidencias](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Exportar y organizar música](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v1 · Windows ZIP
+- [Ilaria Music · Instalación y primer inicio](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Búsqueda y coincidencias](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Exportar y organizar música](https://docs.ilariarvc.shop/es/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v2 · Windows ZIP
 
 #### So-VITS-SVC
 

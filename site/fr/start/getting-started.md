@@ -71,7 +71,7 @@ Utilisez les enregistrements et les modèles vocaux que vous êtes autorisé à 
 
 Redpanda VC propose entraînement, inférence sur fichier et conversion en temps réel pour RVC et Causal Voice Changer, sur le bureau et dans la WebUI. Utilisez `.pth` avec RVC et `.cvc` avec CVC.
 
-[Version précompilée pour Windows x64](https://github.com/redpanda343/Redpanda-vc/releases/tag/release) · [Installer Redpanda VC](../other-rvcs/training/redpanda/first-run.md) · [Inférence sur fichier](../other-rvcs/training/redpanda/inference.md)
+[Windows x64 ZIP](https://huggingface.co/lyery/redpanda-vc/resolve/main/Redpanda-VC-Windows-x64.zip?download=true) · [Installer Redpanda VC](../other-rvcs/training/redpanda/first-run.md) · [Inférence sur fichier](../other-rvcs/training/redpanda/inference.md)
 
 ## RVC Blue
 

@@ -16,4 +16,10 @@ Para ditar, autoriza o microfone, escolhe o modelo e testa num documento em bran
 2. Confirma ambos e verifica as etiquetas dos falantes.
 3. Experimenta o ditado num documento em branco e consulta a área de transferência se o texto não for inserido.
 
+## Verificar o texto e a entrada de áudio
+
+Se a deteção automática falhar, define o idioma quando o modo o permitir. Compara nomes, datas, números e negações com o áudio. As etiquetas de orador são estimativas. Se forem importantes, verifica cada mudança de voz num excerto com duas pessoas.
+
+Alguns modelos mostram texto enquanto falas e outros processam quando paras. Em **Transcriptions**, escolhe um modelo conforme a precisão ou latência desejada, inicia **Start dictation** e testa num documento vazio. Se não surgir texto, verifica o acesso ao microfone e o nível de entrada do sistema.
+
 [Primeira síntese](first-run.md) · [Resolução de problemas](troubleshooting.md)

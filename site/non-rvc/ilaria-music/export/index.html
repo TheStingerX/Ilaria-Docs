@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160859208">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564652958">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Ilaria Music · Export and organise music">
-    <meta name="description" content="GitHub · v1 · Windows ZIP">
+    <meta name="description" content="GitHub · v2 · Windows ZIP">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/non-rvc/ilaria-music/export/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849160859208" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849564652958" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849160859208" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849160859208" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="GitHub · v1 · Windows ZIP">
+    <meta property="og:description" content="GitHub · v2 · Windows ZIP">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="GitHub · v1 · Windows ZIP">
+    <meta name="twitter:description" content="GitHub · v2 · Windows ZIP">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/ilaria-music/export/">
@@ -175,13 +175,16 @@
 
                 <!-- Page content  -->
 <h1 id="ilaria-music--export-and-organise-music">Ilaria Music · Export and organise music</h1>
-<p><a href="https://github.com/TheStingerX/Ilaria-Music">GitHub</a> · <a href="https://github.com/TheStingerX/Ilaria-Music/releases/tag/v1">v1</a> · <a href="https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v1.zip?download=true">Windows ZIP</a></p>
+<p><a href="https://github.com/TheStingerX/Ilaria-Music">GitHub</a> · <a href="https://github.com/TheStingerX/Ilaria-Music/releases/tag/v2">v2</a> · <a href="https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v2.zip?download=true">Windows ZIP</a></p>
 <p><a href="../">Installation and first run</a> · <a href="../search/">Search and match tracks</a> · <a href="">Export and organise music</a></p>
+<h2 id="download-a-track-or-use-the-queue">Download a track or use the queue</h2>
+<p>From the search results, right-click a track and choose <strong>Download Now</strong> or <strong>Add to Queue</strong>. To download one item from the queue, right-click it and choose <strong>Download This Track</strong>. Use <strong>General &amp; Audio</strong> to choose the audio format.</p>
 <h2 id="choose-a-format-and-check-the-result">Choose a format and check the result</h2>
 <p>Start with MP3 for playback compatibility or FLAC/WAV for editing without another lossy encode. Compare the duration and listen to the opening and ending. Converting a lossy source to FLAC preserves the decoded signal. It cannot restore missing detail.</p>
 <h2 id="tags-artwork-and-lyrics">Tags, artwork and lyrics</h2>
 <p>Check title, artist, album and track number in your player after export. Enable cover art if you want it embedded. Synced lyrics use LRCLIB when available and can be saved as an <code translate="no" v-pre>.lrc</code> file. Test any loudness normalisation or silence trimming on one track first because it changes the signal or timing.</p>
 <h2 id="folders-and-duplicate-handling">Folders and duplicate handling</h2>
+<p>By default, the app saves individual tracks directly to the Windows Downloads folder with the name <code translate="no" v-pre>{artist} - {title}</code>. To organise downloads into folders, open <strong>Advanced Settings</strong> → <strong>Files &amp; Playlists</strong> and set a template.</p>
 <p>Use a template such as <code translate="no" v-pre>{artist}/{album}/{track_number:02d} - {title}</code>. Check the path on one track before a batch. Choose skip, overwrite or rename deliberately. The duplicate archive remembers completed items, while collision behaviour applies when a file already exists at the target path. Export <code translate="no" v-pre>.m3u8</code> if you need a playlist file.</p>
 
                 
@@ -217,7 +220,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-28T06:00:00.000Z">28/11/2026 · 07:00</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-02T22:04:32.000Z">02/12/2026 · 23:04</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

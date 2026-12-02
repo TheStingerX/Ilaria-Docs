@@ -17,4 +17,12 @@ Warte beim ersten Start auf das Backend. Lade im Modellmanager nur die benötigt
 3. Erzeuge einen Testsatz.
 4. Bei einem GPU-Fehler teste erneut auf der CPU.
 
+## Installation je nach Betriebssystem prüfen
+
+Unter Windows 10 oder 11 steht der Systemtyp unter **Einstellungen → System → Info**. ARM64 ist experimentell und kann das x64-Backend per CPU-Emulation ausführen. Vergleiche bei Bedarf die Prüfsumme mit `SHA256SUMS.txt`. Programm und Modellcache können auf verschiedenen Laufwerken liegen.
+
+Öffne auf Apple Silicon das arm64-DMG und ziehe VoiceStudio in **Programme**. Prüfe bei einer Warnung von macOS die Herkunft und Signatur des Pakets. Installiere unter Linux das DEB aus seinem Verzeichnis mit `sudo apt install ./package-name.deb` und dem heruntergeladenen Dateinamen oder mache das AppImage ausführbar und starte es.
+
+Prüfe bei Startproblemen zuerst das Fenster, dann das Backend und zuletzt das Modell. Schlägt die Beschleunigung fehl, teste eine CPU-kompatible Engine und notiere den ersten Fehler. Wiederhole eine erfolgreiche Synthese nach einem Neustart.
+
 [Erste Synthese](first-run.md) · [Modelle und Beschleunigung](engines.md)

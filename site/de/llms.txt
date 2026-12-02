@@ -122,6 +122,11 @@
 - [Mangio RVC Fork · Installation](https://docs.ilariarvc.shop/de/other-rvcs/training/mangio/installation.md): GitHub · Geprüfte Version
 - [Mangio RVC Fork · Nutzung und Fehlerbehebung](https://docs.ilariarvc.shop/de/other-rvcs/training/mangio/usage.md): GitHub · Geprüfte Version
 
+#### AICoverMaker
+
+- [AICoverMaker · Installation](https://docs.ilariarvc.shop/de/other-rvcs/training/aicovermaker/installation.md): AICoverMaker ist Eddycrack864s Applio-Fork für Coverversionen mit Stimmumwandlung. Diese Anleitung bezieht sich auf Version v1.0.5. Verwende eine Aufnahme und ein Stimmmodell, die du nutzen darfst.
+- [AICoverMaker · Erstes Cover](https://docs.ilariarvc.shop/de/other-rvcs/training/aicovermaker/usage.md): Ein Trennmodell isoliert die Gesangsspur aus einer Aufnahme. RVC wandelt die Stimme um und das Ergebnis wird mit der Begleitspur gemischt. Verwende ein Lied, das du bearbeiten darfst, und beginne mit einem Ausschnitt mit klarer Hauptstimme.
+
 #### Replay
 
 - [Replay · Installation und Verfügbarkeit](https://docs.ilariarvc.shop/de/other-rvcs/training/replay/installation.md): Replay wurde nach der Schließung von Weights.gg eingestellt. Das Archiv enthält die Installer für 8.7.0. Die Installation kann scheitern, wenn sie ehemals von Weights bereitgestellte Abhängigkeiten herunterladen muss.
@@ -232,7 +237,9 @@
 - [VoiceStudio · Transkription und Diktat](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/transcription.md): VoiceStudio v0.5.8 · Transkription und Diktat
 - [VoiceStudio · Erzählungen und lange Projekte](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/long-projects.md): VoiceStudio v0.5.8 · Erzählungen und lange Projekte
 - [VoiceStudio · Fehlerbehebung](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/troubleshooting.md): VoiceStudio v0.5.8 · Fehlerbehebung
-- [GPT-SoVITS](https://docs.ilariarvc.shop/de/non-rvc/tts/gpt-sovits.md): Beginne mit Zero-Shot-Synthese aus einer Referenzaufnahme, ihrem Transkript und einem neuen Satz. Für das Fine-Tuning brauchst du beschriftete Clips. Es entstehen GPT- und SoVITS-Gewichte.
+- [Microsoft Edge TTS](https://docs.ilariarvc.shop/de/non-rvc/tts/edge.md): Öffne eine Seite in Microsoft Edge und wähle im Menü Laut vorlesen, sofern verfügbar. Über Sprachoptionen stellst du Sprache, Stimme und Lesegeschwindigkeit ein.
+- [Kokoro TTS](https://docs.ilariarvc.shop/de/non-rvc/tts/kokoro.md): Das eigenständige Werkzeug von nazdridoy erzeugt Sprache mit vorgegebenen Stimmen. Installiere es in einer isolierten Python-Umgebung oder verwende uv tool install kokoro-tts.
+- [GPT-SoVITS](https://docs.ilariarvc.shop/de/non-rvc/tts/gpt-sovits.md): GPT-SoVITS erzeugt Sprache aus Text und einer Stimmreferenz. Beginne mit Zero-Shot-Inferenz aus einer Aufnahme, ihrem Transkript und einem neuen Text. Wenn die Stimme über verschiedene Texte hinweg gleichmäßiger klingen soll, probiere Fine-Tuning mit mehreren beschrifteten Clips.
 - [Piper](https://docs.ilariarvc.shop/de/non-rvc/tts/piper.md): Piper erzeugt Sprache lokal und läuft nach dem Stimmen-Download offline.
 - [Qwen3-TTS](https://docs.ilariarvc.shop/de/non-rvc/tts/qwen3-tts.md): CustomVoice nutzt vorgegebene Stimmen, VoiceDesign eine Beschreibung, Base eine genehmigte Referenzaufnahme.
 
@@ -256,9 +263,9 @@
 
 #### Ilaria Music
 
-- [Ilaria Music · Installation und erster Start](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Titel suchen und zuordnen](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v1 · Windows ZIP
-- [Ilaria Music · Musik exportieren und organisieren](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v1 · Windows ZIP
+- [Ilaria Music · Installation und erster Start](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/installation.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Titel suchen und zuordnen](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/search.md): GitHub · v2 · Windows ZIP
+- [Ilaria Music · Musik exportieren und organisieren](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-music/export.md): GitHub · v2 · Windows ZIP
 
 #### So-VITS-SVC
 

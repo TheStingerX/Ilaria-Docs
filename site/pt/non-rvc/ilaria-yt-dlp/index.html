@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/pt">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160920794">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564707349">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/ilaria-rvc-icon.png" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849160920794" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849564707349" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849160920794" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849564707349" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849160920794" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849564707349" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/pt/static/ilaria-pink.css?v=7">
     <script defer src="/pt/static/toc-active.js?v=1"></script>
@@ -188,6 +188,12 @@
 <p>Em <strong>Subtitles, Thumbnails &amp; Files</strong>, escolhe os idiomas e decide se queres guardar as legendas à parte ou incorporá-las. Em <strong>Playlist, Filters &amp; Cuts</strong>, escolhe capítulos ou um intervalo e testa primeiro com um excerto curto. <strong>SponsorBlock</strong> permite marcar segmentos como capítulos ou removê-los do ficheiro final.</p>
 <span id="use-a-queue-and-presets" class="docs-anchor"></span><h2 id="fila-perfis-e-resolução-de-problemas">Fila, perfis e resolução de problemas</h2>
 <p>Cola um URL por linha ou importa uma lista <code translate="no" v-pre>.txt</code>. Testa um URL antes de iniciar toda a fila. Exporta um perfil JSON para reutilizar as definições. Se ocorrer um erro, consulta <strong>Log &amp; History</strong>. Se o FFmpeg não for encontrado, verifica <code translate="no" v-pre>App\bin</code> ou indica o caminho em <strong>Advanced &amp; CLI</strong>. Se falhar ao gravar, confirma as permissões e o espaço livre.</p>
+<span id="troubleshooting" class="docs-anchor"></span><h2 id="configurar-a-partir-do-código-fonte">Configurar a partir do código-fonte</h2>
+<p>Instala Python 3.10 ou posterior e FFmpeg. Se precisares de um ambiente JavaScript, instala Deno. Executa <code translate="no" v-pre>App\Setup.cmd</code> para criar <code translate="no" v-pre>App\.venv</code> e compilar o lançador. Se o terminal não encontrar uma ferramenta instalada, reabre-o e verifica PATH. O ZIP portátil inclui também Qt.</p>
+<h2 id="verificar-a-primeira-transferência">Verificar a primeira transferência</h2>
+<p>Espera pela análise completa mesmo que apareça uma miniatura. Em <strong>General &amp; Formats</strong>, usa <strong>Output Folder</strong> e experimenta <strong>Compatible MP4 1080p</strong> para privilegiar H.264/AAC. Desativa <strong>Simulate</strong> antes de <strong>Start Download</strong>. Após o pós-processamento, abre o resultado em <strong>Log &amp; History</strong> ou encontra o ficheiro com <strong>Show in Explorer</strong>.</p>
+<p>Em <strong>Audio Only</strong>, testa MP3 VBR ou CBR. Usa WAV ou FLAC para editar sem nova compressão com perdas. Verifica metadados e capa no leitor. Distingue legendas manuais de automáticas. Após um corte, verifica os dois limites e a sincronização das legendas.</p>
+<p>Se o extrator falhar, atualiza yt-dlp em <strong>Advanced &amp; CLI → Update yt-dlp</strong> e volta a analisar. Se iniciares uma lista por engano, carrega em <strong>Cancel</strong> e restringe a seleção. Ao reutilizar um perfil, verifica destino, formato e legendas. Remove ligações privadas, credenciais e caminhos locais dos perfis e registos partilhados. Compara uma definição de cada vez na pré-visualização do comando.</p>
 
                 
                 <!-- Required only on API pages -->
@@ -222,7 +228,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-11-28T06:00:00.000Z">28/11/2026 · 07:00</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

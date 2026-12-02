@@ -11,3 +11,7 @@ Aguarda a análise completa. `Max:` indica a maior resolução detetada na fonte
 ## Codecs e áudio
 
 Experimenta **Compatible MP4 1080p** para H.264/AAC. O remux troca o contentor e preserva os fluxos. A recodificação muda o codec. Em **Audio Only**, VBR ajusta o débito e CBR define um alvo fixo.
+
+## Comparar fluxos e testar o resultado
+
+O fluxo escolhido pode ter resolução inferior a `Max:` consoante as preferências de codec, formato ou resolução. Após a análise completa, verifica resolução, FPS, codec e idioma. Seleciona um fluxo combinado ou fluxos separados de vídeo e áudio para o FFmpeg juntar. Recodificar demora mais que remultiplexar. Experimenta um ficheiro no dispositivo de destino.

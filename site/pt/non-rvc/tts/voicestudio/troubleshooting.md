@@ -16,4 +16,10 @@ Regista versão, sistema, GPU, motor e passos exatos. Remove dados privados dos 
 2. Testa na CPU e com áudio curto.
 3. Regista a versão, o motor e a primeira mensagem de erro.
 
+## Isolar a falha e preparar um exemplo
+
+Se a janela abrir mas o backend não responder, verifica o estado e experimenta um motor compatível com CPU. Se a geração falhar, usa uma frase curta ou um WAV reproduzível num idioma suportado. Se a exportação falhar, confirma que o ficheiro tem conteúdo, abre-o noutro leitor e tenta exportar um só segmento.
+
+Indica o pacote exato, o resultado esperado, se a CPU funciona e se outro modelo ou um clip mais curto altera o resultado. Usa texto de teste ou áudio autorizado e guarda o primeiro erro. Retira tokens, caminhos pessoais e excertos privados do material partilhado.
+
 [Instalação](installation.md) · [Modelos e aceleração](engines.md)

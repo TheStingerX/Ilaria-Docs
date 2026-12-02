@@ -16,4 +16,10 @@ Die CPU dient als Referenz. CUDA ist für NVIDIA. Bei AMD hängt ROCm von Karte 
 2. Prüfe Sprache und Gerät der Engine vor dem Download.
 3. Vergleiche CPU und GPU nach einem Probelauf mit demselben Text.
 
+## Modus wählen und Leistung messen
+
+Prüfe für Referenzstimmen oder Voice Design, ob die Engine den Modus unterstützt. Eine ASR-Sprache kann bei TTS fehlen. Warte, bis die Modellverwaltung das Modell als bereit meldet.
+
+Notiere die Engine und erzeuge einen Referenzsatz auf dem kompatiblen Gerät. Wiederhole den Versuch mit demselben Text, derselben Stimme und denselben Einstellungen und wechsle nur das Backend. Kehre bei einem GPU-Fehler zum funktionierenden Backend zurück, notiere den ersten Fehler und prüfe Engine und Treiber vor einem weiteren Download.
+
 [Erste Synthese](first-run.md) · [Fehlerbehebung](troubleshooting.md)

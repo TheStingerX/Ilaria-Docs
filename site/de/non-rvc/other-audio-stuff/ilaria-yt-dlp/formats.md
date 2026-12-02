@@ -11,3 +11,7 @@ Warte auf die vollständige Analyse. `Max:` zeigt die größte erkannte Quellauf
 ## Codecs und Audio
 
 Probiere **Compatible MP4 1080p** für H.264/AAC. Beim Remux bleiben die Streams erhalten. Eine Neukodierung ändert den Codec. Unter **Audio Only** passt VBR die Bitrate an, während CBR einen festen Zielwert nutzt.
+
+## Streams vergleichen und Ausgabe prüfen
+
+Die Auflösung des gewählten Streams kann wegen Codec-, Format- oder Auflösungsvorgaben unter `Max:` liegen. Prüfe nach der vollständigen Analyse Auflösung, FPS, Codec und Sprache. Wähle einen kombinierten Stream oder getrennte Video- und Audiostreams, die FFmpeg zusammenführt. Neukodieren dauert länger als Remuxen. Teste eine Datei auf dem Zielgerät.

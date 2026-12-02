@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160884224">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564674755">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/ilaria-rvc-icon.png" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849160884224" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849564674755" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849160884224" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
@@ -177,10 +177,7 @@
                 <!-- Page content  -->
 <h1 id="kaggle">Kaggle</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Haga clic en Ejecutar todo en el editor. También puedes ejecutar las cuatro celdas de código una a la vez, de arriba a abajo.</div>
-<p><a href="https://www.kaggle.com/code/ilarialopez/ilaria-rvc">Abra el cuaderno oficial de Kaggle</a> · <a href="https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb">Obtenga el archivo del cuaderno de GitHub</a></p>
-<blockquote>
-<p><strong>2.4.0</strong> · Windows mueve la aplicación y el entorno a app/, y los modelos a models/ en la raíz. Añade Colab, Lightning AI Studio, ayuda para descargar embedders y Lyery’s Legacy Core V1.5v2 (32 kHz, HiFi-GAN, ContentVec). Se repara pip y se incluye pywin32.</p>
-</blockquote>
+<p><a href="https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb">Descarga el cuaderno de Kaggle desde GitHub</a></p>
 <p><a href="https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb">Kaggle</a> · <a href="https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Colab.ipynb">Google Colab</a> · <a href="https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-LightningAI.ipynb">Lightning AI Studio</a></p>
 <span id="1-prepare-a-short-test" class="docs-anchor"></span><h2 id="1-prepara-una-prueba-corta">1. Prepara una prueba corta</h2>
 <ul>
@@ -191,8 +188,8 @@
 </ul>
 <span id="2-make-an-editable-copy-and-turn-on-the-gpu" class="docs-anchor"></span><h2 id="2-haga-una-copia-editable-y-encienda-la-gpu">2. Haga una copia editable y encienda la GPU</h2>
 <ol>
-<li>Abra el <a href="https://www.kaggle.com/code/ilarialopez/ilaria-rvc">cuaderno publicado</a>. Inicie sesión si se le solicita. Utilice <strong>Copiar y editar</strong> o la acción de copia equivalente para abrir su propia versión editable.</li>
-<li>Si, en cambio, está comenzando desde GitHub, descargue el archivo <code translate="no" v-pre>Ilaria-RVC-Kaggle.ipynb</code> sin formato, cree un cuaderno en Kaggle e importe el archivo a través del editor del cuaderno. Abra el cuaderno resultante en Kaggle en lugar de ejecutarlo en su propia máquina.</li>
+<li>Inicia sesión en Kaggle y crea un cuaderno. <a href="https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb">Descarga el cuaderno de Kaggle desde GitHub</a>.</li>
+<li>Importa el archivo en el editor de Kaggle y ejecuta allí la copia importada.</li>
 <li>Abra la configuración de la sesión en el editor. Para <strong>Acelerador</strong>, seleccione una opción de <strong>GPU</strong> disponible. Si Kaggle solicita reiniciar la sesión después del cambio, acepte antes de agregar archivos o iniciar una ejecución.</li>
 <li>Habilite <strong>Internet</strong> en la misma configuración de sesión. El notebook necesita conectividad para descargar el código, dependencias y pesos, y luego abrir su enlace Gradio.</li>
 <li>Si alguna de las configuraciones no está disponible, lea la explicación que muestra Kaggle. Verifique la elegibilidad de su cuenta y la disponibilidad actual de la aceleradora. Vuelva a intentarlo cuando pueda habilitar ambas configuraciones.</li>
@@ -524,7 +521,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-11-21T22:12:26.000Z">21/11/2026 · 23:12</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-02T22:03:44.000Z">02/12/2026 · 23:03</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160908388">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564696506">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849160908388" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849564696506" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849160908388" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849160908388" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -187,6 +187,10 @@
 <span id="turbo-preflight-and-checkpoint-recovery" class="docs-anchor"></span><h2 id="dual-t4-und-effektive-batchgröße">Dual T4 und effektive Batchgröße</h2>
 <p>Beta 0.1.0 entfernt den Applio-Paritätsschalter für eine GPU. Bei zwei GPUs werden aus 2 oder 4 pro GPU effektiv 4 oder 8.</p>
 <p>Ohne erkannten Datensatz bleibt der Pfad leer. Die ETA filtert Aufwärm- und Speicherzeiten. Die Anzeige korrigiert die Epochenzahl und doppelte Speichermarker. Interne <code translate="no" v-pre>.nr_*</code>-Dateien liegen außerhalb von <code translate="no" v-pre>logs/</code>.</p>
+<span id="progress-and-updates" class="docs-anchor"></span><h2 id="ressourcen-planen-und-ergebnisse-sichern">Ressourcen planen und Ergebnisse sichern</h2>
+<p>Sind mehrere Datensätze eingebunden, wähle den richtigen und prüfe den Pfad vor der Vorverarbeitung. Der Ressourcenberater vergleicht Schätzungen mit 16 GB VRAM, 20 GB Speicherplatz und 12 Stunden. Prüfe die tatsächlichen Kontingente und die Laufzeit in Kaggle. Prüfe bei einem Zellfehler die erste Fehlermeldung und den Pfad und wiederhole den betroffenen Schritt.</p>
+<p><strong>Lossless Turbo Training</strong> ist standardmäßig aktiv. Das Projekt nennt Änderungen an AdamW-Batching, cuDNN, Datenladen, DDP, Cache, Protokollierung und Speichern. Miss die Ergebnisse des eigenen Laufs. Fehlen die finalen Gewichte, versucht die Laufzeit einen Export über <code translate="no" v-pre>extract_model</code>. Öffne die Datei und bewahre Checkpoints zur Wiederaufnahme separat auf.</p>
+<p>Die ETA glättet Epochenzeiten und verwendet die Browseruhr. Die angezeigte Genauigkeit ist eine Schätzung. Exportiere Dateien vor Update und Neustart der WebUI. <code translate="no" v-pre>NR_BUILD_REV</code> verhindert die versehentliche Rückkehr zu einem älteren Stand.</p>
 <p><a href="../installation/">Installation</a> · <a href="../usage/">Nutzung</a></p>
 
                 
@@ -222,7 +226,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-28T01:53:19.000Z">28/11/2026 · 02:53</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -288,7 +288,7 @@ Non. La reprise nécessite une paire correspondante de checkpoints `G_*.pth` et 
 - **Dépôt Redpanda-vc :** [github.com/redpanda343/Redpanda-vc](https://github.com/redpanda343/Redpanda-vc)
 - **Implémentation de `GeneratorEMA` :** [`rvc/train/train.py` (lignes 179-217)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/train.py#L179-L217)
 - **Sauvegarde par pas, reprise et état d'export :** [`rvc/train/train.py` (lignes 420-436, 526-579, 763-853, 902-921, 1044-1097, 1146-1195)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/train.py#L1146-L1195)
-- **Contrôles WebUI d'entraînement :** [`tabs/train/rvc.py` (lignes 663-880)](https://github.com/redpanda343/Redpanda-vc/blob/main/tabs/train/rvc.py#L663-L880)
+- **Contrôles WebUI d'entraînement :** [`tabs/train/rvc.py` (lignes 663-880)](https://github.com/redpanda343/Redpanda-vc/blob/577f020665abbdaf730bd453a9c7d45cc7fdc10d/tabs/train/rvc.py#L663-L880)
 - **Exportateur manuel de checkpoints :** [`rvc/train/process/checkpoint_exporter.py` (lignes 44-117)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/process/checkpoint_exporter.py#L44-L117)
 - **E/S des checkpoints et contrôle des processus :** [`rvc/train/utils.py`](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/utils.py) · [`rvc/train/process/training_control.py`](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/process/training_control.py)
 - **Documentation officielle PyTorch :** [Weight Averaging (SWA and EMA)](https://docs.pytorch.org/docs/stable/optim.html#weight-averaging-swa-and-ema) · [`torch.optim.swa_utils.AveragedModel`](https://docs.pytorch.org/docs/stable/generated/torch.optim.swa_utils.AveragedModel.html)

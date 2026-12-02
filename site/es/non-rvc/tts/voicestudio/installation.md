@@ -16,4 +16,12 @@ Tras abrir la aplicación, espera a que se prepare el backend. Descarga en el ge
 2. Abre la app, comprueba el backend, instala un solo motor y genera una frase.
 3. Si un acelerador falla, repite con CPU.
 
+## Instalar y comprobar por sistema
+
+En Windows 10 u 11, consulta **Configuración → Sistema → Acerca de → Tipo de sistema**. ARM64 es experimental y puede ejecutar el backend x64 por emulación de CPU. Si quieres verificar la descarga, compara su suma con `SHA256SUMS.txt`. La carpeta de instalación y la caché de modelos pueden estar en unidades distintas.
+
+En Apple Silicon, abre el DMG arm64 y mueve VoiceStudio a **Aplicaciones**. Si macOS impide abrirlo, comprueba el origen y la firma del paquete. En Linux instala el DEB desde su carpeta con `sudo apt install ./package-name.deb` usando el nombre descargado, o marca el AppImage como ejecutable y ábrelo.
+
+Si el inicio se atasca, verifica primero la ventana, después el backend y por último el modelo. Ante un fallo de aceleración prueba un motor compatible con CPU y conserva el primer error. Si funciona, reinicia y repite la síntesis.
+
 [Primera síntesis](first-run.md) · [Modelos y aceleración](engines.md)

@@ -16,4 +16,10 @@ Le CPU sert de référence. CUDA concerne NVIDIA, ROCm dépend du GPU AMD et du 
 2. Vérifiez langue et matériel avant l’installation.
 3. Comparez le CPU et le GPU avec le même texte après un premier essai.
 
+## Choisir le mode et mesurer les performances
+
+Pour une voix de référence ou Voice Design, vérifiez que le moteur prend en charge ce mode. Une langue proposée en ASR peut manquer en TTS. Attendez que le gestionnaire indique que le modèle est prêt.
+
+Notez le moteur et générez une phrase de référence avec le périphérique compatible. Reprenez le même texte, la même voix et les mêmes réglages en changeant uniquement le backend. Si le GPU échoue, revenez au backend fonctionnel, relevez la première erreur et vérifiez la compatibilité du moteur et du pilote avant de télécharger un autre paquet.
+
 [Première synthèse](first-run.md) · [Dépannage](troubleshooting.md)

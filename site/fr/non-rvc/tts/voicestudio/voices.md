@@ -17,4 +17,10 @@ Dans Voice Design, décrivez le rythme, le registre et le ton. Comparez deux des
 3. Comparez une nouvelle phrase avec les deux références.
 4. Dans Voice Design, modifiez un seul trait de la description à la fois.
 
+## Comparer les enregistrements à l’écoute
+
+Choisissez deux extraits de la même personne, l’un neutre et l’autre avec l’interprétation souhaitée. Écoutez au casque et écartez musique, voix superposées, réverbération forte et distorsion. Si un texte de référence est demandé, corrigez-le avant la génération.
+
+Utilisez le même moteur et la même nouvelle phrase avec les deux références. Comparez la ressemblance, l’intelligibilité et les pauses. Pour un long projet, testez aussi une question, un nombre et un nom propre. Si la prononciation se dégrade, vérifiez la langue et la clarté du texte. Enregistrez la voix ou le résultat selon les possibilités du moteur.
+
 [Première synthèse](first-run.md) · [Dépannage](troubleshooting.md)

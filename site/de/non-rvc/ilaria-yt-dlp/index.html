@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849160908388">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564696506">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/ilaria-rvc-icon.png" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849160908388" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849564696506" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849160908388" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849160908388" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -188,6 +188,12 @@
 <p>Wähle unter <strong>Subtitles, Thumbnails &amp; Files</strong> die Sprachen und speichere Untertitel separat oder bette sie ein. Unter <strong>Playlist, Filters &amp; Cuts</strong> kannst du Kapitel oder einen Zeitbereich wählen. Teste Schnitte zuerst mit einem kurzen Ausschnitt. <strong>SponsorBlock</strong> kann Abschnitte als Kapitel markieren oder aus der Datei entfernen.</p>
 <span id="use-a-queue-and-presets" class="docs-anchor"></span><h2 id="warteschlange-profile-und-fehlersuche">Warteschlange, Profile und Fehlersuche</h2>
 <p>Füge eine URL pro Zeile ein oder importiere eine <code translate="no" v-pre>.txt</code>-Liste. Teste zuerst einen Link und starte dann die Warteschlange. Einstellungen lassen sich als JSON-Profil exportieren. Prüfe bei Fehlern <strong>Log &amp; History</strong>. Ist FFmpeg nicht verfügbar, überprüfe <code translate="no" v-pre>App\bin</code> oder lege den Pfad unter <strong>Advanced &amp; CLI</strong> fest. Überprüfe bei Speicherfehlern die Schreibrechte und den freien Platz.</p>
+<span id="troubleshooting" class="docs-anchor"></span><h2 id="einrichtung-aus-dem-quellcode">Einrichtung aus dem Quellcode</h2>
+<p>Installiere Python ab 3.10 und FFmpeg. Installiere bei Bedarf Deno als JavaScript-Laufzeit. Führe <code translate="no" v-pre>App\Setup.cmd</code> aus, um <code translate="no" v-pre>App\.venv</code> und das Startprogramm zu erstellen. Öffne das Terminal neu und prüfe PATH, wenn ein installiertes Werkzeug fehlt. Das portable ZIP enthält auch Qt.</p>
+<h2 id="ersten-download-prüfen">Ersten Download prüfen</h2>
+<p>Warte trotz sichtbarer Vorschau auf die vollständige Analyse. Wähle unter <strong>General &amp; Formats</strong> den <strong>Output Folder</strong> und teste <strong>Compatible MP4 1080p</strong>, um H.264/AAC zu bevorzugen. Deaktiviere <strong>Simulate</strong> vor <strong>Start Download</strong>. Öffne nach der Nachbearbeitung die Ausgabe über <strong>Log &amp; History</strong> oder verwende <strong>Show in Explorer</strong>.</p>
+<p>Teste unter <strong>Audio Only</strong> MP3 mit VBR oder CBR. Verwende WAV oder FLAC für die Bearbeitung ohne weiteren verlustbehafteten Schritt. Prüfe Metadaten und Cover im Player. Wähle manuelle oder automatische Untertitel. Prüfe nach einem Schnitt beide Grenzen und die Synchronität.</p>
+<p>Scheitert die Extraktion, aktualisiere yt-dlp über <strong>Advanced &amp; CLI → Update yt-dlp</strong> und starte die Analyse erneut. Brich eine versehentlich gestartete Liste mit <strong>Cancel</strong> ab und begrenze die Auswahl. Prüfe bei einem geladenen Profil Ziel, Format und Untertitel. Entferne private Links, Zugangsdaten und lokale Pfade vor der Weitergabe. Vergleiche einzelne Einstellungen in der Befehlsvorschau.</p>
 
                 
                 <!-- Required only on API pages -->
@@ -222,7 +228,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-28T06:00:00.000Z">28/11/2026 · 07:00</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:07:05.000Z">02/12/2026 · 23:07</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

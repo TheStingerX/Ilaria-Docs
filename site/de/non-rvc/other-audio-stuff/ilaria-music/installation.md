@@ -1,20 +1,15 @@
 # Ilaria Music · Installation und erster Start
 
-[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v1](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v1) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v1.zip?download=true)
+[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v2](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v2) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v2.zip?download=true)
 
 [Installation und erster Start](installation.md) · [Titel suchen und zuordnen](search.md) · [Musik exportieren und organisieren](export.md)
 
 ## Windows-x64-ZIP installieren
 
-Entpacke das gesamte Archiv in einen Ordner mit Schreibrechten. Lass `App` neben dem Launcher. Für den Quellcode starte `App\Setup.cmd`. Öffnet sich die EXE nicht, zeigt das Startskript in `App` den Fehler.
+Entpacke die vollständige Windows-x64-ZIP-Datei in einen Ordner, in dem du Dateien speichern kannst, und öffne `Ilaria Music.exe`. Das Paket enthält Python 3.11.9, PySide6 Essentials, yt-dlp und die Python-Abhängigkeiten. Hinweise zur Einrichtung findest du in der mitgelieferten README-Datei.
 
 ## Werkzeuge prüfen
 
-Ilaria Music enthält Python 3.11, Qt und yt-dlp. Installiere FFmpeg für die Konvertierung. Deno wird für YouTube Music empfohlen. Starte die App neu oder lege die Programme unter `App/bin/` ab.
+Öffne **Advanced Settings** → **Presets & System**, um FFmpeg und FFplay, die Deno-Laufzeitumgebung und yt-dlp zu installieren oder zu aktualisieren. Mit **Update All Tools** aktualisierst du alle Werkzeuge zusammen. FFmpeg übernimmt die Konvertierung und Nachbearbeitung von Audiodateien. FFplay spielt Hörproben ab.
 
-```powershell
-winget install yt-dlp.FFmpeg
-winget install DenoLand.Deno
-```
-
-`Ilaria Music.exe` · `App\Start Ilaria Music.cmd`
+Die App hat drei Registerkarten. In **General & Audio** findest du die Audioeinstellungen. In **Search** kannst du Titel suchen und anhören. Unter **Advanced Settings** verwaltest du Werkzeuge und stellst Trefferabgleich, Tags und Ausgabe ein.

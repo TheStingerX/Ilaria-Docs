@@ -16,4 +16,10 @@ Avant de signaler le problème, notez version, système, GPU, moteur et étapes.
 2. Testez sur CPU et avec un fichier court.
 3. Notez version, moteur et première erreur.
 
+## Isoler le problème et préparer un exemple
+
+Si la fenêtre s’ouvre mais que le backend ne répond pas, vérifiez son état et essayez un moteur compatible CPU. Si la génération échoue, utilisez une phrase courte ou un WAV lisible dans une langue prise en charge. Si l’export échoue, vérifiez que le fichier contient des données, ouvrez-le dans un autre lecteur et essayez d’exporter un seul segment.
+
+Indiquez le paquet exact, le résultat attendu, si le CPU fonctionne et si un autre modèle ou un extrait plus court change le résultat. Utilisez un texte de test ou un audio autorisé et relevez la première erreur. Retirez les jetons, chemins personnels et extraits privés des éléments partagés.
+
 [Installation](installation.md) · [Modèles et accélération](engines.md)

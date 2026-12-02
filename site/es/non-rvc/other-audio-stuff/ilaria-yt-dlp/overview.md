@@ -23,3 +23,15 @@ En **Subtitles, Thumbnails & Files**, elige los idiomas y decide si quieres guar
 ## Cola, perfiles y diagnóstico
 
 Pega una URL por línea o importa una lista `.txt`. Comprueba la selección con una sola URL antes de iniciar toda la cola. Exporta un perfil JSON para reutilizar los ajustes. Si falla una descarga, revisa **Log & History**. Si falta FFmpeg, verifica que `App\bin` esté intacta o indica la ruta en **Advanced & CLI**. Si el archivo no se guarda, prueba otra carpeta y comprueba el espacio libre.
+
+## Configurar desde el código fuente
+
+Instala Python 3.10 o posterior y FFmpeg. Instala Deno si lo necesitas como entorno JavaScript. Ejecuta `App\Setup.cmd` para crear `App\.venv` y compilar el lanzador. Si la terminal no encuentra una herramienta recién instalada, vuelve a abrirla y comprueba PATH. El ZIP portátil también incluye Qt.
+
+## Comprobar la primera descarga
+
+Espera al análisis completo aunque ya veas una miniatura. En **General & Formats**, usa **Output Folder** y prueba **Compatible MP4 1080p** para dar prioridad a H.264/AAC. Desactiva **Simulate** antes de pulsar **Start Download**. Cuando termine el posprocesado, abre el resultado desde **Log & History** o busca el archivo con **Show in Explorer**.
+
+En **Audio Only**, prueba MP3 VBR o CBR y usa WAV o FLAC para editar sin otra compresión con pérdida. Comprueba los metadatos y la carátula en tu reproductor. En el selector distingue subtítulos manuales y automáticos. Tras un recorte, revisa ambos límites y la sincronía de los subtítulos.
+
+Si falla el extractor, actualiza yt-dlp en **Advanced & CLI → Update yt-dlp** y vuelve a analizar. Si empieza una lista por error, pulsa **Cancel** y limita la selección. Al reutilizar un perfil, revisa destino, formato y subtítulos. Quita enlaces privados, credenciales y rutas locales de los perfiles y registros compartidos. Usa la vista previa del comando para comparar un ajuste cada vez.

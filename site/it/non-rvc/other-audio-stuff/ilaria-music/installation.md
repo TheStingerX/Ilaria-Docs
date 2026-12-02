@@ -1,20 +1,15 @@
 # Ilaria Music · Installazione e primo avvio
 
-[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v1](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v1) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v1.zip?download=true)
+[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v2](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v2) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v2.zip?download=true)
 
 [Installazione e primo avvio](installation.md) · [Ricerca e abbinamento dei brani](search.md) · [Esportazione e organizzazione della musica](export.md)
 
 ## Installa lo ZIP per Windows x64
 
-Estrai tutto in una cartella in cui puoi salvare file. Lascia `App` accanto al launcher. Per la versione dal sorgente, esegui `App\Setup.cmd` per preparare l’ambiente Python locale. Se l’EXE non si apre, usa il file `App\Start … .cmd` del programma per leggere l’errore.
+Estrai tutto lo ZIP per Windows x64 in una cartella in cui puoi salvare file e apri `Ilaria Music.exe`. Il pacchetto include Python 3.11.9, PySide6 Essentials, yt-dlp e le dipendenze Python. Per i dettagli sulla configurazione, consulta il README incluso.
 
 ## Controlla gli strumenti prima di cominciare
 
-Ilaria Music include Python 3.11, Qt e yt-dlp. Installa FFmpeg per conversione e post-elaborazione. Deno è consigliato per YouTube Music. Riavvia l’app dopo l’installazione oppure inserisci `ffmpeg.exe`, `ffprobe.exe` e `deno.exe` in `App/bin/`. Il sorgente supporta Python 3.11, 3.12 e 3.13 a 64 bit.
+Apri **Advanced Settings** → **Presets & System** per installare o aggiornare FFmpeg e FFplay, il runtime Deno e yt-dlp. Usa **Update All Tools** per aggiornarli insieme. FFmpeg gestisce la conversione e la post-elaborazione dell’audio. FFplay serve per le anteprime.
 
-```powershell
-winget install yt-dlp.FFmpeg
-winget install DenoLand.Deno
-```
-
-`Ilaria Music.exe` · `App\Start Ilaria Music.cmd`
+L’app ha tre schede. Usa **General & Audio** per le impostazioni audio, **Search** per cercare e ascoltare i brani e **Advanced Settings** per gestire gli strumenti e regolare abbinamenti, tag e salvataggio.
