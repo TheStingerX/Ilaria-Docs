@@ -7,7 +7,7 @@ description: "Causal Voice Changer (CVC) é um alterador de voz por IA em tempo 
 ---
 # Causal Voice Changer (CVC)
 
-**Última versão estável** · [v0.4.2.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1)
+**Última versão estável** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
 
 [GitHub](https://github.com/mojowozo/Causal-Voice-Changer) · [Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases) · [Redpanda VC · Treino com Causal Voice Changer](../../../other-rvcs/training/redpanda/causal-training.md)
 

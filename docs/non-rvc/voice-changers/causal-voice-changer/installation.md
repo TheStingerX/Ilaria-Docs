@@ -7,7 +7,7 @@ description: "This guide walks you through installing Causal Voice Changer on Wi
 ---
 # Installing Causal Voice Changer
 
-**Latest stable release** · [v0.4.2.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-linux-x86_64.tar.gz)
+**Latest stable release** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-linux-x86_64.tar.gz)
 
 This guide walks you through installing Causal Voice Changer on **Windows** or **Linux**, even if you have never used Python or Git before.
 
@@ -45,6 +45,8 @@ If you clone the repository with `git clone https://github.com/mojowozo/Causal-V
    - It installs the matching **PyTorch** build for your graphics card.
    - It downloads the **base model and RMVPE weights** (about **900 MB**) into the `weights/` folder.
 4. Once finished, the **Training window** will open. You can now close it or start building a voice!
+
+On Windows, v0.4.4.1 and later use the local Python environment even when Microsoft Store Python is installed.
 
 ## 3. Selecting your GPU on Windows (if needed)
 

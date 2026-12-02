@@ -11,7 +11,7 @@ description: "Nimm Sitzungen direkt in CausalVC Realtime auf (zuerst Konvertieru
 
 ### Buffering
 
-- **Chunk** (ab `10 ms` / `20 ms`): wie viel Audio jeweils auf einmal konvertiert wird. Gesamtlatenz = feste **50 ms** Lookahead auf der 100-Hz-v4-Basis (`60 ms` bei alten 50-Hz-Stimmen) + **1 Chunk** + Soundkarten-/Virtual-Cable-Puffer.
+- **Chunk** (ab `10 ms` / `20 ms`): wie viel Audio jeweils auf einmal konvertiert wird. Gesamtlatenz = feste **50 ms** Lookahead auf der 100-Hz-v4-Basis (`60 ms` bei alten 50-Hz-Stimmen) + **1 Chunk** + Soundkarten-/Virtual-Cable-Puffer. Der Standardwert beträgt `20 ms`.
   - Kleinere Chunks = geringere Latenz, erfordern aber eine schnellere GPU.
   - Bei Knacksern oder Aussetzern (oder auf CPU bei älteren AMD-Karten) **Chunk** auf `40 ms` oder `60 ms+` erhöhen.
 - **Extra inference buffer**: wie weit das Modell pro Chunk zurückblickt. Mehr Kontext stabilisiert Klang und Tonhöhe bei geringem GPU-Aufwand **ohne zusätzliche Latenz**.
@@ -34,7 +34,7 @@ description: "Nimm Sitzungen direkt in CausalVC Realtime auf (zuerst Konvertieru
 ## 2. Klangbereinigung (`Noise Reduction`)
 
 - **Input noise reduction**: entfernt Tastatur, Lüfter oder Raumgeräusche vor der Konvertierung:
-  - **Hushwire (Amazon Voice Focus)** *(Standard)*: stärkste Bereinigung und natürlichste Stimme; fügt ca. **55 ms** Latenz hinzu. Das Modell wird erst nach deiner Zustimmung einmalig von Amazon heruntergeladen.
+  - **Hushwire (Amazon Voice Focus)** *(Standard)*: stärkste Bereinigung und natürlichste Stimme; fügt ca. **31 ms** Latenz hinzu. Das Modell wird erst nach deiner Zustimmung einmalig von Amazon heruntergeladen.
   - **RNNoise**: leichtere Bereinigung mit weniger Latenz (**20 ms**).
 - **Output noise reduction**: entfernt Rauschen aus der konvertierten Stimme per Spectral Gating. Aus lassen, solange kein Rauschen hörbar ist.
 

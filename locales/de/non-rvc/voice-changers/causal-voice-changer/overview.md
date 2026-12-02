@@ -7,7 +7,7 @@ description: "Causal Voice Changer (CVC) ist ein 48-kHz-Echtzeit-KI-Stimmenverze
 ---
 # Causal Voice Changer (CVC)
 
-**Neueste stabile Version** · [v0.4.2.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1)
+**Neueste stabile Version** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
 
 [GitHub](https://github.com/mojowozo/Causal-Voice-Changer) · [Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases) · [Redpanda VC · Training mit Causal Voice Changer](../../../other-rvcs/training/redpanda/causal-training.md)
 

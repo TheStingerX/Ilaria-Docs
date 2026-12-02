@@ -3,11 +3,51 @@ label: "Changelog"
 icon: ":memo:"
 order: 94
 permalink: /non-rvc/causal-voice-changer/changelog/
-description: "Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.2.1, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes."
+description: "Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.5, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes."
 ---
 # Causal Voice Changer Changelog
 
 [GitHub Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases)
+
+## v0.4.5 (2026-12-02)
+
+Adds an optional v4.5 training base with reduced high-frequency harmonic aliasing and changes aimed at improving breaths. The Library shows which voices can be updated or retrained. Realtime adds a monitoring hotkey and Windows audio device filtering, handles overly bright microphones better, and fixes intermittent silence in recordings, an extra 10 ms of latency, and block-size persistence. The Library adds a folder icon.
+
+[GitHub: v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
+
+---
+
+## v0.4.4.1 (2026-11-30)
+
+Makes Windows startup and setup more robust by using local Python, adds a Realtime smoothing toggle, and fixes text overflow when no models are available. Improved training frame loudness can reduce volume fluctuations with quiet inputs after retraining.
+
+[GitHub: v0.4.4.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1)
+
+---
+
+## v0.4.4 (2026-11-29)
+
+Fixes a memory leak when switching voices live, crossfades buffer underruns, and reduces v4 harmonic aliasing. The Library can delete whole voices, Hushwire adds about 31 ms of latency, and the default block size is 20 ms.
+
+[GitHub: v0.4.4](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4)
+
+---
+
+## v0.4.3.1 (2026-11-29)
+
+Fixes a `ResBlock.soft` error on Windows and release builds and adds support for four-part versions in the updater.
+
+[GitHub: v0.4.3.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1)
+
+---
+
+## v0.4.3 (2026-11-29)
+
+Adds a low-pass filter enabled by default to reduce v4 aliasing and a pitch curve with presets and a custom graph.
+
+[GitHub: v0.4.3](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3)
+
+---
 
 ## v0.4.2.1 (2026-11-24)
 

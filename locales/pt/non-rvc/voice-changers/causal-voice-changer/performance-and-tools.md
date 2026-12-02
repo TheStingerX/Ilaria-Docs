@@ -11,7 +11,7 @@ description: "Grava sessões diretamente no CausalVC Realtime (inicia primeiro a
 
 ### Buffering
 
-- **Chunk** (até `10 ms` / `20 ms`): quanto áudio é convertido de cada vez. O atraso total é o lookahead fixo de **50 ms** na base 100 Hz v4 (`60 ms` em vozes antigas de 50 Hz) + **1 chunk** + buffers da placa de som/cabo virtual.
+- **Chunk** (até `10 ms` / `20 ms`): quanto áudio é convertido de cada vez. O atraso total é o lookahead fixo de **50 ms** na base 100 Hz v4 (`60 ms` em vozes antigas de 50 Hz) + **1 chunk** + buffers da placa de som/cabo virtual. O valor predefinido é `20 ms`.
   - Chunks menores = menor latência, mas exigem GPU mais rápida.
   - Se o áudio estalar ou falhar (ou se estiveres na CPU numa AMD antiga), sobe **Chunk** para `40 ms` ou `60 ms+`.
 - **Extra inference buffer**: quanto da fala recente o modelo observa para trás em cada bloco. Mais contexto dá tom e afinação mais estáveis com pequeno custo de GPU, **sem adicionar atraso**.
@@ -34,7 +34,7 @@ description: "Grava sessões diretamente no CausalVC Realtime (inicia primeiro a
 ## 2. Limpeza de som (`Noise Reduction`)
 
 - **Input noise reduction**: remove teclado, ventoinhas e ruído ambiente antes da conversão:
-  - **Hushwire (Amazon Voice Focus)** *(predefinição)*: limpeza mais forte e voz mais natural; adiciona cerca de **55 ms** de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso.
+  - **Hushwire (Amazon Voice Focus)** *(predefinição)*: limpeza mais forte e voz mais natural; adiciona cerca de **31 ms** de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso.
   - **RNNoise**: limpeza mais leve com menor atraso (**20 ms**).
 - **Output noise reduction**: limpa chiado na saída com spectral gating. Deixa **desligado** a menos que ouças chiado.
 

@@ -3,11 +3,51 @@ label: "Changelog"
 icon: ":memo:"
 order: 94
 permalink: /non-rvc/causal-voice-changer/changelog/
-description: "Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.2.1, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel."
+description: "Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.5, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel."
 ---
 # Changelog de Causal Voice Changer
 
 [Releases sur GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
+
+## v0.4.5 (02/12/2026)
+
+Ajoute la base d’entraînement optionnelle v4.5, qui réduit le repliement des harmoniques aiguës et vise à améliorer les respirations. La bibliothèque indique quelles voix peuvent être mises à jour ou réentraînées. Realtime ajoute un raccourci de retour audio et le filtrage des périphériques sous Windows, traite mieux les micros trop brillants et corrige les silences intermittents dans les enregistrements, 10 ms de latence supplémentaire et la mémorisation de la taille des blocs. La bibliothèque ajoute une icône de dossier.
+
+[GitHub: v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
+
+---
+
+## v0.4.4.1 (30/11/2026)
+
+Fiabilise le démarrage et la configuration sous Windows en utilisant Python local, ajoute une option de lissage dans Realtime et corrige un débordement de texte en l’absence de modèles. La gestion du volume des trames à l’entraînement peut réduire les variations de volume avec les entrées faibles après réentraînement.
+
+[GitHub: v0.4.4.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1)
+
+---
+
+## v0.4.4 (29/11/2026)
+
+Corrige une fuite mémoire lors des changements de voix en direct, atténue les ruptures de tampon par fondu et réduit le repliement des harmoniques des modèles v4. La bibliothèque permet de supprimer des voix entières, Hushwire ajoute environ 31 ms de latence et la taille de bloc par défaut est de 20 ms.
+
+[GitHub: v0.4.4](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4)
+
+---
+
+## v0.4.3.1 (29/11/2026)
+
+Corrige une erreur `ResBlock.soft` sous Windows et dans les versions distribuées. L’outil de mise à jour gère désormais les numéros de version à quatre composantes.
+
+[GitHub: v0.4.3.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1)
+
+---
+
+## v0.4.3 (29/11/2026)
+
+Ajoute un filtre passe-bas activé par défaut pour réduire le repliement spectral des modèles v4 et une courbe de hauteur avec des préréglages et un graphique personnalisable.
+
+[GitHub: v0.4.3](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3)
+
+---
 
 ## v0.4.2.1 (24/11/2026)
 

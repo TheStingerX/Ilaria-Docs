@@ -11,6 +11,8 @@ Creare una voce in Causal Voice Changer significa fare fine-tuning del decoder b
 
 > **Promemoria licenza**: le voci addestrate sul modello base pre-addestrato incluso non possono essere usate per scopi commerciali.
 
+La **base v4.5** è opzionale. Selezionala nel menu a tendina delle basi quando addestri una voce. Riduce l’aliasing delle armoniche acute e include modifiche pensate per migliorare i respiri. La Libreria di Realtime indica quali voci puoi aggiornare o riaddestrare. Riaddestra la voce per applicare le modifiche al volume dei frame introdotte nella v0.4.4.1.
+
 ## 1. Prepara l'audio
 
 - Raccogli registrazioni pulite di **un solo parlante** (senza musica di sottofondo, riverbero forte o voci sovrapposte).
