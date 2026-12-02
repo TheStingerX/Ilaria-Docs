@@ -7,21 +7,16 @@ permalink: /non-rvc/ilaria-music/
 
 # Ilaria Music · Installation et premier lancement
 
-[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v1](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v1) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v1.zip?download=true)
+[GitHub](https://github.com/TheStingerX/Ilaria-Music) · [v2](https://github.com/TheStingerX/Ilaria-Music/releases/tag/v2) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-Music/resolve/main/Ilaria-Music%20v2.zip?download=true)
 
 [Installation et premier lancement](installation.md) · [Recherche et correspondance des titres](search.md) · [Exporter et organiser la musique](export.md)
 
 ## Installer le ZIP Windows x64
 
-Extrayez toute l’archive dans un dossier accessible en écriture. Gardez `App` à côté du lanceur. Depuis les sources, lancez `App\Setup.cmd`. Si l’EXE ne s’ouvre pas, utilisez le script `Start` dans `App` pour lire l’erreur.
+Décompressez l’intégralité du ZIP Windows x64 dans un dossier où vous pouvez enregistrer des fichiers, puis ouvrez `Ilaria Music.exe`. L’archive inclut Python 3.11.9, PySide6 Essentials, yt-dlp et les dépendances Python. Consultez le fichier README fourni pour les détails de configuration.
 
 ## Vérifier les outils
 
-Ilaria Music inclut Python 3.11, Qt et yt-dlp. Installez FFmpeg pour la conversion. Deno est conseillé pour YouTube Music. Relancez l’application ou placez les exécutables dans `App/bin/`.
+Ouvrez **Advanced Settings** → **Presets & System** pour installer ou mettre à jour FFmpeg et FFplay, l’environnement d’exécution Deno et yt-dlp. Utilisez **Update All Tools** pour les mettre à jour ensemble. FFmpeg gère la conversion et le post-traitement audio. FFplay sert à lire les extraits.
 
-```powershell
-winget install yt-dlp.FFmpeg
-winget install DenoLand.Deno
-```
-
-`Ilaria Music.exe` · `App\Start Ilaria Music.cmd`
+L’application comporte trois onglets. Utilisez **General & Audio** pour les réglages audio, **Search** pour rechercher des titres et écouter des extraits, et **Advanced Settings** pour gérer les outils et affiner les correspondances, les tags et la sortie.
