@@ -82,7 +82,7 @@ Use the navigation to find setup, conversion, training, and troubleshooting guid
 ## Documentation at a glance
 
 - **Pages in total:** **149** pages (`148` guides + Home)
-- **Total pages across all 6 languages (`en`, `it`, `es`, `fr`, `de`, `pt`):** **878** pages (`en: 149`, `it: 149`, `es: 145`, `fr: 145`, `de: 145`, `pt: 145`)
+- **Total pages across all 6 languages (`en`, `it`, `es`, `fr`, `de`, `pt`):** **894** pages (`en: 149`, `it: 149`, `es: 149`, `fr: 149`, `de: 149`, `pt: 149`)
 
 ## A few fun facts about the site and Ilaria
 
