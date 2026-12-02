@@ -4,6 +4,8 @@ Building a voice in Causal Voice Changer fine-tunes the base decoder on your tar
 
 > **License reminder**: Voices trained on the included pretrained base model cannot be used for commercial purposes.
 
+**Training base v4.5** is optional. Select it from the base dropdown when training a voice. It reduces high-frequency harmonic aliasing and includes changes aimed at improving breaths. The Realtime Library shows which existing voices can be updated or retrained. Retrain a voice to benefit from the frame loudness changes introduced in v0.4.4.1.
+
 ## 1. Prepare your audio
 
 - Gather clean recordings of **one speaker** (no background music, heavy reverb, or overlapping voices).

@@ -4,6 +4,8 @@ Beim Erstellen einer Stimme in Causal Voice Changer wird der Basis-Decoder auf d
 
 > **Lizenzhinweis**: Stimmen, die auf dem enthaltenen Basismodell trainiert wurden, dürfen nicht kommerziell genutzt werden.
 
+Die **Basis v4.5** ist optional. Wähle sie beim Training einer Stimme im Dropdown für die Basis aus. Sie reduziert Aliasing hoher Obertöne und soll Atemgeräusche verbessern. Die Realtime-Bibliothek zeigt, welche Stimmen sich aktualisieren oder neu trainieren lassen. Trainiere eine Stimme erneut, um die Änderungen an der Frame-Lautstärke aus v0.4.4.1 zu nutzen.
+
 ## 1. Audio vorbereiten
 
 - Sammle saubere Aufnahmen **eines einzelnen Sprechers** (ohne Hintergrundmusik, starken Hall oder überlappende Stimmen).

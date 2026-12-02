@@ -2,6 +2,46 @@
 
 [Lanzamientos en GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.4.5 (02/12/2026)
+
+Añade la base opcional v4.5 para el entrenamiento, con menos aliasing en los armónicos altos y cambios para mejorar las respiraciones. La biblioteca indica qué voces se pueden actualizar o volver a entrenar. Realtime añade un atajo para la monitorización y filtros para dispositivos de audio en Windows, gestiona mejor los micrófonos demasiado brillantes y corrige silencios intermitentes en las grabaciones, 10 ms de latencia extra y el guardado del tamaño de bloque. La biblioteca añade un icono de carpeta.
+
+[GitHub: v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
+
+---
+
+## v0.4.4.1 (30/11/2026)
+
+Refuerza el inicio y la configuración de Windows con Python local, añade un control de suavizado en Realtime y corrige un desbordamiento de texto cuando no hay modelos. La gestión del volumen por trama durante el entrenamiento puede reducir las oscilaciones con entradas débiles tras volver a entrenar.
+
+[GitHub: v0.4.4.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1)
+
+---
+
+## v0.4.4 (29/11/2026)
+
+Corrige una fuga de memoria al cambiar de voz en directo, aplica fundidos para atenuar los cortes del búfer y reduce el aliasing de los armónicos de v4. La biblioteca permite borrar voces completas, Hushwire añade unos 31 ms de latencia y el tamaño de bloque predeterminado es de 20 ms.
+
+[GitHub: v0.4.4](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4)
+
+---
+
+## v0.4.3.1 (29/11/2026)
+
+Corrige un error de `ResBlock.soft` en Windows y en las compilaciones de distribución. El actualizador admite versiones de cuatro componentes.
+
+[GitHub: v0.4.3.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1)
+
+---
+
+## v0.4.3 (29/11/2026)
+
+Añade un filtro de paso bajo activo por defecto para reducir el aliasing de v4 y una curva de tono con ajustes predefinidos y un gráfico personalizado.
+
+[GitHub: v0.4.3](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3)
+
+---
+
 ## v0.4.2.1 (24/11/2026)
 
 Corrige la degradación breve del audio tras cambiar de voz en directo.

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564696506">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565265696">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564696506" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565265696" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565265696" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565265696" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -177,7 +177,7 @@
                 <!-- Page content  -->
 <span id="installing-causal-voice-changer" class="docs-anchor"></span><h1 id="causal-voice-changer-installieren">Causal Voice Changer installieren</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Diese Anleitung führt dich Schritt für Schritt durch die Installation auf Windows oder Linux, auch wenn du noch nie Python oder Git benutzt hast.</div>
-<p><strong>Neueste stabile Version</strong> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1">v0.4.2.1</a> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-windows-x64.zip">Windows x64 ZIP</a> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-linux-x86_64.tar.gz">Linux x86_64 TAR.GZ</a></p>
+<p><strong>Neueste stabile Version</strong> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5">v0.4.5</a> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-windows-x64.zip">Windows x64 ZIP</a> · <a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-linux-x86_64.tar.gz">Linux x86_64 TAR.GZ</a></p>
 <p>Diese Anleitung führt dich Schritt für Schritt durch die Installation auf <strong>Windows</strong> oder <strong>Linux</strong>, auch wenn du noch nie Python oder Git benutzt hast.</p>
 <blockquote>
 <p><strong>Wichtige Regel beim ersten Start</strong>: Starte immer <strong>zuerst</strong> den Training-Launcher (<code translate="no" v-pre>run-training.bat</code> unter Windows oder <code translate="no" v-pre>run-training.sh</code> unter Linux), selbst wenn du nur den Live-Stimmenverzerrer nutzen möchtest. Er installiert Python, PyTorch für deine GPU und die ~900 MB vortrainierten Gewichte für beide Programme.</p>
@@ -228,6 +228,7 @@
 </li>
 <li>Danach öffnet sich das <strong>Training-Fenster</strong>. Du kannst es jetzt schließen oder direkt eine Stimme erstellen!</li>
 </ol>
+<p>Ab v0.4.4.1 verwendet die App unter Windows die lokale Python-Umgebung, auch wenn Python aus dem Microsoft Store installiert ist.</p>
 <span id="3-selecting-your-gpu-on-windows-if-needed" class="docs-anchor"></span><h2 id="3-gpu-auswahl-unter-windows-falls-nötig">3. GPU-Auswahl unter Windows (falls nötig)</h2>
 <p>Unter Windows erkennt <code translate="no" v-pre>scripts/gpu-extra.ps1</code> deine GPU automatisch:</p>
 <ul>
@@ -295,7 +296,7 @@ un-training-gtx10.bat)</p>
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-28T02:57:48.000Z">28/11/2026 · 03:57</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

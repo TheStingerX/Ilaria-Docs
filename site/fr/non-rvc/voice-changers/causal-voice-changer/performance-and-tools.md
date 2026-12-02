@@ -4,7 +4,7 @@
 
 ### Buffering
 
-- **Chunk** (jusqu'à `10 ms` / `20 ms`) : quantité d'audio convertie à la fois. Le délai total correspond au lookahead fixe de **50 ms** sur la base 100 Hz v4 (`60 ms` sur les anciennes voix 50 Hz) + **1 chunk** + les tampons de la carte son/du câble virtuel.
+- **Chunk** (jusqu'à `10 ms` / `20 ms`) : quantité d'audio convertie à la fois. Le délai total correspond au lookahead fixe de **50 ms** sur la base 100 Hz v4 (`60 ms` sur les anciennes voix 50 Hz) + **1 chunk** + les tampons de la carte son/du câble virtuel. La valeur par défaut est de `20 ms`.
   - Chunks plus courts = latence plus faible, mais GPU plus sollicité.
   - En cas de craquements ou de coupures (ou sur CPU avec une ancienne carte AMD), montez **Chunk** à `40 ms` ou `60 ms+`.
 - **Extra inference buffer** : quantité de parole récente examinée en arrière pour chaque bloc. Plus de contexte stabilise le timbre et la hauteur à faible coût GPU, **sans ajouter de délai**.
@@ -27,7 +27,7 @@
 ## 2. Nettoyage du son (`Noise Reduction`)
 
 - **Input noise reduction** : supprime clavier, ventilateurs et bruits ambiants avant conversion :
-  - **Hushwire (Amazon Voice Focus)** *(par défaut)* : nettoyage le plus efficace et naturel ; ajoute environ **55 ms** de délai. Son modèle est téléchargé une fois depuis les serveurs d'Amazon après votre acceptation.
+  - **Hushwire (Amazon Voice Focus)** *(par défaut)* : nettoyage le plus efficace et naturel ; ajoute environ **31 ms** de délai. Son modèle est téléchargé une fois depuis les serveurs d'Amazon après votre acceptation.
   - **RNNoise** : nettoyage plus léger avec moins de délai (**20 ms**).
 - **Output noise reduction** : atténue le souffle en sortie par porte spectrale. Laissez **désactivé** sauf si vous entendez du souffle, car cela peut ternir légèrement la voix.
 

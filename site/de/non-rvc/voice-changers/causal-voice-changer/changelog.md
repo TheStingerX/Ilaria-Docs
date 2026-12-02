@@ -2,6 +2,46 @@
 
 [GitHub-Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.4.5 (02/12/2026)
+
+Ergänzt die optionale Trainingsbasis v4.5, die Aliasing hoher Obertöne verringert und Atemgeräusche verbessern soll. Die Bibliothek zeigt, welche Stimmen sich aktualisieren oder neu trainieren lassen. Realtime erhält einen Hotkey für das Monitoring und eine Filterung für Audiogeräte unter Windows, verarbeitet zu höhenreiche Mikrofonsignale besser und behebt gelegentliche Stille in Aufnahmen, zusätzliche 10 ms Latenz und Probleme beim Speichern der Blockgröße. Die Bibliothek erhält ein Ordnersymbol.
+
+[GitHub: v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
+
+---
+
+## v0.4.4.1 (30/11/2026)
+
+Verbessert den Start und die Einrichtung unter Windows durch die Verwendung von lokalem Python, ergänzt einen Schalter für die Glättung in Realtime und behebt einen Textüberlauf bei fehlenden Modellen. Die bessere Lautstärkeverarbeitung einzelner Frames beim Training kann bei leisen Eingaben nach erneutem Training Lautstärkeschwankungen verringern.
+
+[GitHub: v0.4.4.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1)
+
+---
+
+## v0.4.4 (29/11/2026)
+
+Behebt ein Speicherleck beim Live-Wechseln von Stimmen, mildert Pufferunterläufe durch Überblendung und reduziert Oberton-Aliasing bei v4-Modellen. Ganze Stimmen lassen sich in der Bibliothek löschen. Hushwire verursacht etwa 31 ms zusätzliche Latenz und die Standardblockgröße beträgt 20 ms.
+
+[GitHub: v0.4.4](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4)
+
+---
+
+## v0.4.3.1 (29/11/2026)
+
+Behebt einen `ResBlock.soft`-Fehler unter Windows und in Release-Builds. Der Updater unterstützt vierteilige Versionsnummern.
+
+[GitHub: v0.4.3.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1)
+
+---
+
+## v0.4.3 (29/11/2026)
+
+Ergänzt einen standardmäßig aktiven Tiefpassfilter gegen Aliasing bei v4-Modellen und eine Tonhöhenkurve mit Voreinstellungen und bearbeitbarer Kurve.
+
+[GitHub: v0.4.3](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3)
+
+---
+
 ## v0.4.2.1 (24/11/2026)
 
 Behebt kurze Audioeinbußen nach einem Stimmenwechsel im laufenden Betrieb.

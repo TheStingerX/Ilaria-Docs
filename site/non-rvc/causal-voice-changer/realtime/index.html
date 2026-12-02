@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564652958">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565214025">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -35,11 +35,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564652958" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565214025" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565214025" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565214025" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
@@ -201,6 +201,7 @@
 <li><strong>Monitor device</strong> <em>(optional)</em>: select your <strong>headphones</strong> if you want to hear your own converted voice. Leave <strong>Disabled</strong> if you don&#x27;t want to hear yourself.</li>
 <li><em>(Linux tip)</em>: <code translate="no" v-pre>[JACK]</code> devices give the lowest latency. You can set the PipeWire period with <code translate="no" v-pre>PIPEWIRE_QUANTUM</code>, e.g. <code translate="no" v-pre>128/48000</code>.</li>
 </ol>
+<p><strong>Noise gate</strong> is shared across voices and runs after input noise reduction. Adjust it on the <strong>Audio</strong> page. Set it to <code translate="no" v-pre>-60 dB</code> to turn it off.</p>
 <blockquote>
 <p><strong>Correct Audio Routing</strong></p>
 <p><strong>1. Inside the Voice Changer</strong></p>
@@ -223,6 +224,7 @@
 <li><strong>Monitoring:</strong> Hearing your own converted voice in your headphones is a separate optional feature to enable only when needed. Avoid duplicate audio paths, echo, and loopback.</li>
 </ul>
 </blockquote>
+<p><strong>Monitoring and audio devices</strong>. From v0.4.5, you can toggle self-monitoring with a hotkey and filter the audio device list on Windows. Realtime also offers a smoothing toggle and a low-pass filter enabled by default to reduce aliasing on v4 voices.</p>
 <h2 id="2-select--tune-your-voice-model-page">2. Select &amp; tune your voice (<code translate="no" v-pre>Model</code> page)</h2>
 <ol>
 <li>Pick your <strong>Model</strong> (and <strong>Checkpoint</strong> if the voice has multiple saved steps).</li>
@@ -235,6 +237,7 @@
 <ul>
 <li><strong>Pitch offset (Hz)</strong>: adds a fixed Hz offset after the semitone shift. Positive values raise low notes more than high notes (narrowing range); negative values widen it.</li>
 <li><strong>Pitch ceiling (Hz)</strong> &amp; <strong>Above the ceiling (%)</strong>: pulls down squeaky high peaks above the ceiling while keeping notes below it in tune (great for singing; <code translate="no" v-pre>0%</code> stops strictly at the ceiling).</li>
+<li><strong>Pitch curve</strong> shapes pitch across the vocal range. Choose a preset or edit the custom graph.</li>
 </ul>
 </li>
 <li><strong>Formant</strong>: shifts vocal resonance (how &quot;big&quot; or &quot;small&quot; the speaker sounds) without changing pitch (<code translate="no" v-pre>0</code> = model&#x27;s natural formant).</li>
@@ -249,7 +252,6 @@
 <li><strong>Input gain</strong>: boosts or cuts your microphone before conversion.</li>
 <li><strong>Output gain</strong>: controls the volume sent to Discord/OBS/games.</li>
 <li><strong>Monitor gain</strong>: controls only what you hear in your headphones.</li>
-<li><strong>Noise gate</strong>: mutes your mic when you&#x27;re quieter than the threshold (<code translate="no" v-pre>-60 dB</code> = off).</li>
 <li><strong>Output level (LUFS)</strong>: talk while converting to see your loudness and click <strong>Apply</strong> to auto-adjust Output gain toward <strong>Voice chat (<code translate="no" v-pre>-21 LUFS</code>)</strong> or <strong>Streaming (<code translate="no" v-pre>-16 LUFS</code>)</strong>.</li>
 </ul>
 <h2 id="4-start-converting-bottom-control-bar">4. Start converting (Bottom Control Bar)</h2>
@@ -296,7 +298,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

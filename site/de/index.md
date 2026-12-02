@@ -76,8 +76,8 @@ Verwenden Sie die Navigation, um Anleitungen zur Einrichtung, Umrüstung, Schulu
 
 ## Die Dokumentation in Zahlen
 
-- **Seiten insgesamt:** **149** Seiten (`148` Anleitungen + Startseite)
-- **Gesamtzahl über alle 6 Sprachen (`en`, `it`, `es`, `fr`, `de`, `pt`):** **894** Seiten (`en: 149`, `it: 149`, `es: 149`, `fr: 149`, `de: 149`, `pt: 149`)
+- **Seiten insgesamt:** **153** Seiten (`152` Anleitungen + Startseite)
+- **Gesamtzahl über alle 6 Sprachen (`en`, `it`, `es`, `fr`, `de`, `pt`):** **918** Seiten (`en: 153`, `it: 153`, `es: 153`, `fr: 153`, `de: 153`, `pt: 153`)
 
 ## Kleine Fakten über die Website und Ilaria
 

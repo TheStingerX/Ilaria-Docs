@@ -205,7 +205,7 @@
 - [Eine Stimme in CVC trainieren](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/training.md): Beim Erstellen einer Stimme in Causal Voice Changer wird der Basis-Decoder auf dein Ziel-Audio feinabgestimmt.
 - [CausalVC Realtime verwenden](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/realtime.md): Sobald du run-training mindestens einmal ausgeführt hast und eine .cvc-Stimme bereitliegt, startest du den Live-Stimmenverzerrer mit:
 - [Leistung, Klangbereinigung & weitere Tools](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/performance-and-tools.md): Nimm Sitzungen direkt in CausalVC Realtime auf (zuerst Konvertierung starten):
-- [Causal Voice Changer Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/changelog.md): Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.4.2.1 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes.
+- [Causal Voice Changer Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/changelog.md): Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.4.5 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes.
 - [Kompatible GPUs für Causal Voice Changer](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/gpu-compatibility.md): Vollständige Liste kompatibler NVIDIA-, AMD-Radeon-Grafikkarten und CPU-Setups für Causal Voice Changer (CVC), inklusive v0.3.3.1-Support für GTX 900/10.
 
 ### Audio Separation Tools
@@ -271,3 +271,16 @@
 
 - [So-VITS-SVC · Installation](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/so-vits-svc/installation.md): So‑VITS‑SVC 4.1 Stable konvertiert Gesang. Das Repository ist seit November 2023 archiviert. Diese Version eignet sich für bestehende Modelle und ältere Projekte.
 - [So-VITS-SVC · Nutzung und Training](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/so-vits-svc/usage.md): Installation · GitHub · 4.1 Stable
+
+### Image & GIF Tools
+
+
+#### Ilaria Image Upscaler
+
+- [Installation](https://docs.ilariarvc.shop/de/non-rvc/visual-tools/ilaria-image-upscaler/installation.md): Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.
+- [Ilaria Image Upscaler verwenden](https://docs.ilariarvc.shop/de/non-rvc/visual-tools/ilaria-image-upscaler/usage.md): Klicke auf Open image… oder ziehe ein Bild in das Fenster. Unterstützt werden PNG, JPEG, WebP, BMP und TIFF.
+
+#### Ilaria GIF Maker
+
+- [Ilaria GIF Maker · Installation und erster Start](https://docs.ilariarvc.shop/de/non-rvc/visual-tools/ilaria-gif-maker/installation.md): Konvertieren, komprimieren und bearbeiten · GitHub · v1.0.0 · Windows ZIP
+- [Ilaria GIF Maker · Konvertieren, komprimieren und bearbeiten](https://docs.ilariarvc.shop/de/non-rvc/visual-tools/ilaria-gif-maker/usage.md): Installation und erster Start · GitHub · v1.0.0

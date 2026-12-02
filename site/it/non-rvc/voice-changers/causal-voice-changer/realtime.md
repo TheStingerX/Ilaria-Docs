@@ -17,6 +17,8 @@ Dopo aver eseguito almeno una volta `run-training` e aver preparato una voce `.c
 4. **Monitor device** *(opzionale)*: seleziona le tue **cuffie** se vuoi ascoltare la tua voce convertita. Lascia **Disabled** se non vuoi sentirti.
 5. *(Consiglio Linux)*: i dispositivi `[JACK]` offrono la latenza più bassa. Puoi impostare il periodo di PipeWire con `PIPEWIRE_QUANTUM`, es. `128/48000`.
 
+Il **Noise gate** è condiviso tra le voci e interviene dopo la riduzione del rumore in ingresso. Regolalo nella pagina **Audio**. Impostalo a `-60 dB` per disattivarlo.
+
 > **Correct Audio Routing**
 >
 > **1. Nel Voice Changer**
@@ -37,6 +39,8 @@ Dopo aver eseguito almeno una volta `run-training` e aver preparato una voce `.c
 > - **Altoparlanti e rientro dalle cuffie:** Evita gli altoparlanti: il suono può rientrare nel microfono generando audio doppio, eco o facendo convertire anche le voci degli altri presenti in chiamata. Può succedere persino con le cuffie se il volume è troppo alto o se i padiglioni non sono abbastanza chiusi e isolati.
 > - **Monitoraggio:** Ascoltare la propria voce convertita in cuffia è una funzione separata opzionale da attivare solo quando serve. Evita percorsi audio duplicati, eco e loopback.
 
+**Monitoraggio e dispositivi audio**. Dalla v0.4.5 puoi attivare o disattivare il monitoraggio con una scorciatoia e filtrare l’elenco dei dispositivi audio su Windows. Realtime offre anche un interruttore per lo smoothing e un filtro passa-basso attivo di default per ridurre l’aliasing delle voci v4.
+
 ## 2. Scegli e regola la voce (pagina `Model`)
 
 1. Seleziona **Model** (e **Checkpoint** se la voce ha più step salvati).
@@ -45,6 +49,7 @@ Dopo aver eseguito almeno una volta `run-training` e aver preparato una voce `.c
 3. **Advanced pitch** *(chiuso di default - la maggior parte delle voci non ne ha bisogno)*:
    - **Pitch offset (Hz)**: aggiunge un offset fisso in Hz dopo lo shift in semitoni. Valori positivi alzano le note basse più delle alte (restringendo l'estensione); valori negativi la ampliano.
    - **Pitch ceiling (Hz)** e **Above the ceiling (%)**: abbassa i picchi troppo acuti sopra la soglia mantenendo intonate le note sotto di essa (ottimo per il canto; `0%` blocca esattamente alla soglia).
+   - **Pitch curve** modifica il pitch lungo l’estensione vocale. Scegli un preset o modifica il grafico personalizzato.
 4. **Formant**: sposta la risonanza vocale (quanto "grande" o "piccola" suona la voce) senza cambiare l'intonazione (`0` = formante naturale del modello).
 5. **Index (%)** *(disattivato di default)*: fonde ogni 20 ms di parlato verso i momenti più simili dell'audio di addestramento. Valori alti avvicinano al timbro originale, ma troppo alti impastano le parole.
    - **Consonant protection** *(attivo solo con Index > 0)*: mantiene respiri e consonanti (`s`, `t`, `k`) più vicini ai tuoi per non impastare la dizione.
@@ -54,7 +59,6 @@ Dopo aver eseguito almeno una volta `run-training` e aver preparato una voce `.c
 - **Input gain**: alza o abbassa il microfono prima della conversione.
 - **Output gain**: regola il volume inviato a Discord/OBS/giochi.
 - **Monitor gain**: regola solo il volume che senti nelle tue cuffie.
-- **Noise gate**: silenzia il microfono quando scendi sotto questa soglia (`-60 dB` = disattivato).
 - **Output level (LUFS)**: parla durante la conversione per misurare il volume e clicca **Apply** per regolare automaticamente Output gain verso **Voice chat (`-21 LUFS`)** o **Streaming (`-16 LUFS`)**.
 
 ## 4. Avvia la conversione (barra in basso)

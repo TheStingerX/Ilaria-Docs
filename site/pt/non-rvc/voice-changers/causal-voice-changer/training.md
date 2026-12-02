@@ -4,6 +4,8 @@ Criar uma voz no Causal Voice Changer faz o ajuste fino (fine-tuning) do descodi
 
 > **Lembrete de licença**: vozes treinadas no modelo base pré-treinado incluído não podem ser usadas para fins comerciais.
 
+A **base v4.5** é opcional. Seleciona-a no menu de bases ao treinar uma voz. Reduz o aliasing nos harmónicos agudos e inclui alterações para melhorar as respirações. A biblioteca do Realtime indica que vozes podem ser atualizadas ou treinadas de novo. Volta a treinar a voz para aplicar as alterações de volume por trama introduzidas na v0.4.4.1.
+
 ## 1. Prepara o teu áudio
 
 - Reúne gravações limpas de **apenas um locutor** (sem música de fundo, reverberação forte nem vozes sobrepostas).

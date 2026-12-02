@@ -70,13 +70,16 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/amd-preview/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/requirements/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/gpu-compatibility/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/requirements/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/inference/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/inference-buttons/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/model-library/</loc>
@@ -85,22 +88,22 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/troubleshooting/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/inference-buttons/</loc>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/version-history/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/lightning-ai/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/training-workflow/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/voice-conversion/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/audio-quality/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/version-history/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/colab/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/lightning-ai/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/tts/</loc>
@@ -113,9 +116,6 @@
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/training-buttons/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/voice-conversion/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/real-time/</loc>
@@ -133,6 +133,9 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/other-buttons/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/training/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/embedders/</loc>
   </url>
   <url>
@@ -142,13 +145,10 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/voice-blender/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/audio-analyzer/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/training/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/onnx-converter/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/audio-analyzer/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/dataset-preparation/</loc>
@@ -160,16 +160,22 @@
     <loc>https://docs.ilariarvc.shop/stems-and-mixing/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/installation/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/inference/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/installation/</loc>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/redpanda/first-run/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/realtime/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/redpanda/first-run/</loc>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/mainline/installation/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/mainline/inference/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/models/</loc>
@@ -187,12 +193,6 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/applio/android/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/mainline/installation/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/mainline/inference/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/mainline/training/</loc>
   </url>
   <url>
@@ -208,13 +208,13 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/redpanda/training/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-model-merger/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/redpanda/causal-training/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/redpanda/comparison/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-model-merger/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-cli/installation/</loc>
@@ -244,25 +244,16 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/replay/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/installation/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/vonovox/live-audio/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/replay/usage/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/aicovergen/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/aicovergen/usage/</loc>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/installation/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/usage/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/cloud/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/</loc>
@@ -271,10 +262,25 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/vonovox/installation/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/vonovox/live-audio/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/aicovergen/usage/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/cloud/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/vonovox/advanced-performance-optimization/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/okada/installation/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/tgr/cloud/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-blue/installation/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/okada/live-audio/</loc>
@@ -283,28 +289,19 @@
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/tgr/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/tgr/cloud/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/deiteris/cloud/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-blue/installation/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/overview/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/tgr/live-audio/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/deiteris/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/ilaria-rvc/deiteris/live-audio/</loc>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/deiteris/cloud/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/ilaria-rvc/rvc-gui/file-conversion/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/overview/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/tts/edge/</loc>
@@ -322,6 +319,9 @@
     <loc>https://docs.ilariarvc.shop/non-rvc/tts/qwen3-tts/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/ilaria-rvc/deiteris/live-audio/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/usage/</loc>
   </url>
   <url>
@@ -334,13 +334,13 @@
     <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/song-cover-karaoke/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/overview/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/premium-and-troubleshooting/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/yunevoix/changelog/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/overview/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/installation/</loc>
@@ -373,9 +373,6 @@
     <loc>https://docs.ilariarvc.shop/non-rvc/mvsep/overview/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/tts/voicestudio/installation/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/tts/voicestudio/first-run/</loc>
   </url>
   <url>
@@ -389,6 +386,9 @@
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/mvsep/usage-and-models/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/tts/voicestudio/installation/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/tts/voicestudio/engines/</loc>
@@ -412,13 +412,13 @@
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/sidon/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/ap-bwe/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/export/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/sidon/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-audio-upscaler/apollo/</loc>
@@ -427,24 +427,36 @@
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-yt-dlp/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-yt-dlp/formats/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-yt-dlp/playlists/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-music/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-music/export/</loc>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-yt-dlp/formats/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-music/search/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-music/export/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/so-vits-svc/installation/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/non-rvc/so-vits-svc/usage/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-image-upscaler/installation/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-image-upscaler/usage/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-gif-maker/installation/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/non-rvc/ilaria-gif-maker/usage/</loc>
   </url>
 </urlset>

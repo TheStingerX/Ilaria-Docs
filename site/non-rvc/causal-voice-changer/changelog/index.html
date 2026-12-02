@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564652958">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565214025">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Causal Voice Changer Changelog">
-    <meta name="description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.2.1, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
+    <meta name="description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.5, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/changelog/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564652958" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565214025" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565214025" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564652958" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565214025" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.2.1, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
+    <meta property="og:description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.5, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.2.1, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
+    <meta name="twitter:description" content="Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.5, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/changelog/">
@@ -175,8 +175,28 @@
 
                 <!-- Page content  -->
 <h1 id="causal-voice-changer-changelog">Causal Voice Changer Changelog</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.2.1, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Complete Causal Voice Changer (CVC) release history and changelog from v0.1.0 through v0.4.5, covering older NVIDIA GPU support, 100 Hz v4 base, and realtime fixes.</div>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases">GitHub Releases</a></p>
+<h2 id="v045-2026-12-02">v0.4.5 (2026-12-02)</h2>
+<p>Adds an optional v4.5 training base with reduced high-frequency harmonic aliasing and changes aimed at improving breaths. The Library shows which voices can be updated or retrained. Realtime adds a monitoring hotkey and Windows audio device filtering, handles overly bright microphones better, and fixes intermittent silence in recordings, an extra 10 ms of latency, and block-size persistence. The Library adds a folder icon.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5">GitHub: v0.4.5</a></p>
+<hr>
+<h2 id="v0441-2026-11-30">v0.4.4.1 (2026-11-30)</h2>
+<p>Makes Windows startup and setup more robust by using local Python, adds a Realtime smoothing toggle, and fixes text overflow when no models are available. Improved training frame loudness can reduce volume fluctuations with quiet inputs after retraining.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1">GitHub: v0.4.4.1</a></p>
+<hr>
+<h2 id="v044-2026-11-29">v0.4.4 (2026-11-29)</h2>
+<p>Fixes a memory leak when switching voices live, crossfades buffer underruns, and reduces v4 harmonic aliasing. The Library can delete whole voices, Hushwire adds about 31 ms of latency, and the default block size is 20 ms.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4">GitHub: v0.4.4</a></p>
+<hr>
+<h2 id="v0431-2026-11-29">v0.4.3.1 (2026-11-29)</h2>
+<p>Fixes a <code translate="no" v-pre>ResBlock.soft</code> error on Windows and release builds and adds support for four-part versions in the updater.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1">GitHub: v0.4.3.1</a></p>
+<hr>
+<h2 id="v043-2026-11-29">v0.4.3 (2026-11-29)</h2>
+<p>Adds a low-pass filter enabled by default to reduce v4 aliasing and a pitch curve with presets and a custom graph.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3">GitHub: v0.4.3</a></p>
+<hr>
 <h2 id="v0421-2026-11-24">v0.4.2.1 (2026-11-24)</h2>
 <p>Fixes brief audio degradation after switching voices live.</p>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1">GitHub: v0.4.2.1</a></p>
@@ -290,7 +310,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-28T02:57:48.000Z">28/11/2026 · 03:57</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

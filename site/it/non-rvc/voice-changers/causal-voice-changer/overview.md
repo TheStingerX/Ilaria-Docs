@@ -1,6 +1,6 @@
 # Causal Voice Changer (CVC)
 
-**Ultima versione stabile** · [v0.4.2.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1)
+**Ultima versione stabile** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5)
 
 [GitHub](https://github.com/mojowozo/Causal-Voice-Changer) · [Release](https://github.com/mojowozo/Causal-Voice-Changer/releases) · [Redpanda VC · Training con Causal Voice Changer](../../../other-rvcs/training/redpanda/causal-training.md)
 

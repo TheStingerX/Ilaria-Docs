@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564674755">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565240417">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564674755" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565240417" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565240417" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564674755" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565240417" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
@@ -202,6 +202,7 @@
 <li><strong>Monitor device</strong> <em>(opcional)</em>: selecciona tus <strong>auriculares</strong> si quieres oír tu propia voz convertida. Déjalo en <strong>Disabled</strong> si no quieres escucharte.</li>
 <li><em>(Consejo Linux)</em>: los dispositivos <code translate="no" v-pre>[JACK]</code> ofrecen la latencia más baja. Puedes ajustar el periodo de PipeWire con <code translate="no" v-pre>PIPEWIRE_QUANTUM</code>, ej. <code translate="no" v-pre>128/48000</code>.</li>
 </ol>
+<p>El <strong>Noise gate</strong> es común a todas las voces y se aplica después de la reducción de ruido de entrada. Ajústalo en la página <strong>Audio</strong>. Para desactivarlo, ajústalo a <code translate="no" v-pre>-60 dB</code>.</p>
 <blockquote>
 <p><strong>Correct Audio Routing</strong></p>
 <p><strong>1. Dentro del Voice Changer</strong></p>
@@ -224,6 +225,7 @@
 <li><strong>Monitoreo:</strong> Escuchar tu propia voz convertida en los auriculares es una función opcional aparte que solo debe activarse cuando haga falta. Evita rutas de audio duplicadas, eco y loopback.</li>
 </ul>
 </blockquote>
+<p><strong>Monitorización y dispositivos de audio</strong>. Desde la v0.4.5 puedes activar o desactivar la monitorización con un atajo y filtrar la lista de dispositivos de audio en Windows. Realtime también tiene un control de suavizado y un filtro de paso bajo activo por defecto para reducir el aliasing de las voces v4.</p>
 <span id="2-select--tune-your-voice-model-page" class="docs-anchor"></span><h2 id="2-elige-y-ajusta-tu-voz-página-model">2. Elige y ajusta tu voz (página <code translate="no" v-pre>Model</code>)</h2>
 <ol>
 <li>Elige <strong>Model</strong> (y <strong>Checkpoint</strong> si la voz tiene varios pasos guardados).</li>
@@ -236,6 +238,7 @@
 <ul>
 <li><strong>Pitch offset (Hz)</strong>: suma un desplazamiento fijo en Hz tras el cambio en semitonos. Valores positivos suben más las notas graves que las agudas (estrechan el rango); los negativos lo amplían.</li>
 <li><strong>Pitch ceiling (Hz)</strong> y <strong>Above the ceiling (%)</strong>: frena los picos agudos por encima del techo manteniendo afinadas las notas por debajo (ideal para cantar; <code translate="no" v-pre>0%</code> se detiene en el techo).</li>
+<li><strong>Pitch curve</strong> modifica el tono a lo largo del registro vocal. Elige un ajuste predefinido o edita el gráfico personalizado.</li>
 </ul>
 </li>
 <li><strong>Formant</strong>: cambia la resonancia vocal (qué tan &quot;grande&quot; o &quot;pequeño&quot; suena el hablante) sin cambiar el tono (<code translate="no" v-pre>0</code> = formante natural del modelo).</li>
@@ -250,7 +253,6 @@
 <li><strong>Input gain</strong>: sube o baja tu micrófono antes de la conversión.</li>
 <li><strong>Output gain</strong>: controla el volumen enviado a Discord/OBS/juegos.</li>
 <li><strong>Monitor gain</strong>: controla solo lo que oyes en tus auriculares.</li>
-<li><strong>Noise gate</strong>: silencia el micrófono cuando estás por debajo del umbral (<code translate="no" v-pre>-60 dB</code> = desactivado).</li>
 <li><strong>Output level (LUFS)</strong>: habla mientras conviertes para ver tu sonoridad y pulsa <strong>Apply</strong> para ajustar Output gain hacia <strong>Voice chat (<code translate="no" v-pre>-21 LUFS</code>)</strong> o <strong>Streaming (<code translate="no" v-pre>-16 LUFS</code>)</strong>.</li>
 </ul>
 <span id="4-start-converting-bottom-control-bar" class="docs-anchor"></span><h2 id="4-inicia-la-conversión-barra-inferior">4. Inicia la conversión (barra inferior)</h2>
@@ -297,7 +299,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

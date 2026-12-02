@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564696506">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565265696">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564696506" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565265696" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565265696" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564696506" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565265696" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -202,6 +202,7 @@
 <li><strong>Monitor device</strong> <em>(optional)</em>: wähle deine <strong>Kopfhörer</strong>, um dich selbst zu hören, oder lasse <strong>Disabled</strong>.</li>
 <li><em>(Linux-Tipp)</em>: <code translate="no" v-pre>[JACK]</code>-Geräte bieten die geringste Latenz. Setze die PipeWire-Periode mit <code translate="no" v-pre>PIPEWIRE_QUANTUM</code>, z. B. <code translate="no" v-pre>128/48000</code>.</li>
 </ol>
+<p>Das <strong>Noise gate</strong> gilt für alle Stimmen und greift nach der Eingangsrauschunterdrückung. Stelle es auf der Seite <strong>Audio</strong> ein. Bei <code translate="no" v-pre>-60 dB</code> ist es ausgeschaltet.</p>
 <blockquote>
 <p><strong>Correct Audio Routing</strong></p>
 <p><strong>1. Im Voice Changer</strong></p>
@@ -224,6 +225,7 @@
 <li><strong>Monitoring:</strong> Das Mithören der eigenen konvertierten Stimme im Kopfhörer ist eine separate optionale Funktion, die nur bei Bedarf aktiviert werden sollte. Vermeide doppelte Audiowege, Echo und Loopback.</li>
 </ul>
 </blockquote>
+<p><strong>Monitoring und Audiogeräte</strong>. Ab v0.4.5 kannst du das Monitoring per Hotkey umschalten und unter Windows die Audiogeräteliste filtern. Realtime bietet außerdem einen Schalter für die Glättung und einen standardmäßig aktiven Tiefpassfilter gegen Aliasing bei v4-Stimmen.</p>
 <span id="2-select--tune-your-voice-model-page" class="docs-anchor"></span><h2 id="2-stimme-wählen--abstimmen-seite-model">2. Stimme wählen &amp; abstimmen (Seite <code translate="no" v-pre>Model</code>)</h2>
 <ol>
 <li>Wähle <strong>Model</strong> (und <strong>Checkpoint</strong>, falls mehrere Steps gespeichert sind).</li>
@@ -236,6 +238,7 @@
 <ul>
 <li><strong>Pitch offset (Hz)</strong>: addiert nach dem Halbton-Shift einen festen Hz-Offset. Positiv engt den Tonumfang ein; negativ weitet ihn.</li>
 <li><strong>Pitch ceiling (Hz)</strong> &amp; <strong>Above the ceiling (%)</strong>: zieht schrille Spitzen oberhalb der Grenze herunter, während Töne darunter sauber gestimmt bleiben (ideal für Gesang; <code translate="no" v-pre>0%</code> stoppt exakt an der Grenze).</li>
+<li><strong>Pitch curve</strong> verändert die Tonhöhe über den Stimmbereich hinweg. Wähle eine Voreinstellung oder passe die Kurve an.</li>
 </ul>
 </li>
 <li><strong>Formant</strong>: verschiebt die Stimmresonanz ohne Tonhöhenänderung (<code translate="no" v-pre>0</code> = natürlicher Formant des Modells).</li>
@@ -250,7 +253,6 @@
 <li><strong>Input gain</strong>: verstärkt oder senkt dein Mikrofon vor der Konvertierung.</li>
 <li><strong>Output gain</strong>: Lautstärke für Discord/OBS/Spiele.</li>
 <li><strong>Monitor gain</strong>: Lautstärke nur auf deinen Kopfhörern.</li>
-<li><strong>Noise gate</strong>: schaltet das Mikrofon unterhalb des Schwellwerts stumm (<code translate="no" v-pre>-60 dB</code> = aus).</li>
 <li><strong>Output level (LUFS)</strong>: sprich beim Konvertieren und klicke auf <strong>Apply</strong>, um automatisch auf <strong>Voice chat (<code translate="no" v-pre>-21 LUFS</code>)</strong> oder <strong>Streaming (<code translate="no" v-pre>-16 LUFS</code>)</strong> einzupegeln.</li>
 </ul>
 <span id="4-start-converting-bottom-control-bar" class="docs-anchor"></span><h2 id="4-konvertierung-starten-untere-leiste">4. Konvertierung starten (untere Leiste)</h2>
@@ -297,7 +299,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

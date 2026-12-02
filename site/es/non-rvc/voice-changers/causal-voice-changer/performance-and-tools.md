@@ -4,7 +4,7 @@
 
 ### Búfer (Buffering)
 
-- **Chunk** (hasta `10 ms` / `20 ms`): cuánto audio se convierte cada vez. El retardo total es el lookahead fijo de **50 ms** en la base 100 Hz v4 (`60 ms` en voces antiguas a 50 Hz) + **1 chunk** + los búferes de la tarjeta de sonido/cable virtual.
+- **Chunk** (hasta `10 ms` / `20 ms`): cuánto audio se convierte cada vez. El retardo total es el lookahead fijo de **50 ms** en la base 100 Hz v4 (`60 ms` en voces antiguas a 50 Hz) + **1 chunk** + los búferes de la tarjeta de sonido/cable virtual. El valor predeterminado es de `20 ms`.
   - Chunks menores = menor latencia, pero exigen una GPU más rápida.
   - Si hay chasquidos o cortes (o si usas CPU en una AMD antigua), sube **Chunk** a `40 ms` o `60 ms+`.
 - **Extra inference buffer**: cuánto habla reciente mira hacia atrás el modelo para cada bloque. Más contexto da tono y afinación más estables con un pequeño coste de GPU, **sin añadir retardo**.
@@ -27,7 +27,7 @@
 ## 2. Limpieza de sonido (`Noise Reduction`)
 
 - **Input noise reduction**: elimina teclado, ventiladores o ruido ambiental antes de convertir:
-  - **Hushwire (Amazon Voice Focus)** *(por defecto)*: limpieza más potente y voz más natural; añade unos **55 ms** de retardo. Su modelo se descarga una vez desde los servidores de Amazon solo tras aceptar el aviso.
+  - **Hushwire (Amazon Voice Focus)** *(por defecto)*: limpieza más potente y voz más natural; añade unos **31 ms** de retardo. Su modelo se descarga una vez desde los servidores de Amazon solo tras aceptar el aviso.
   - **RNNoise**: limpieza más ligera con menor retardo (**20 ms**).
 - **Output noise reduction**: limpia siseos de la voz convertida con puerta espectral. Déjalo **desactivado** salvo que oigas siseo, ya que puede apagar ligeramente la voz.
 

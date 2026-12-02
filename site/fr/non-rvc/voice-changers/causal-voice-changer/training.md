@@ -4,6 +4,8 @@ Créer une voix dans Causal Voice Changer consiste à affiner (fine-tune) le dé
 
 > **Rappel de licence** : les voix entraînées sur le modèle de base pré-entraîné inclus ne peuvent pas être utilisées à des fins commerciales.
 
+La **base v4.5** est facultative. Sélectionnez-la dans le menu déroulant des bases lors de l’entraînement. Elle réduit le repliement des harmoniques aiguës et comprend des modifications visant à améliorer les respirations. La bibliothèque Realtime indique quelles voix peuvent être mises à jour ou réentraînées. Réentraînez une voix pour appliquer les changements de volume des trames introduits dans la v0.4.4.1.
+
 ## 1. Préparer votre audio
 
 - Rassemblez des enregistrements propres d'**un seul locuteur** (sans musique de fond, forte réverbération ni voix superposées).

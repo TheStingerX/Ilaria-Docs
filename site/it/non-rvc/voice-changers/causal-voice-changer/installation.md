@@ -1,6 +1,6 @@
 # Installare Causal Voice Changer
 
-**Ultima versione stabile** · [v0.4.2.1](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.2.1/Causal-Voice-Changer-v0.4.2.1-linux-x86_64.tar.gz)
+**Ultima versione stabile** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-linux-x86_64.tar.gz)
 
 Questa guida ti accompagna passo dopo passo nell'installazione di Causal Voice Changer su **Windows** o **Linux**, anche se non hai mai usato Python o Git.
 
@@ -38,6 +38,8 @@ Se cloni la repository con `git clone https://github.com/mojowozo/Causal-Voice-C
    - Installa la build di **PyTorch** adatta alla tua scheda grafica.
    - Scarica il **modello base e i pesi RMVPE** (circa **900 MB**) nella cartella `weights/`.
 4. Al termine si aprirà la **finestra di Training**. Ora puoi chiuderla oppure iniziare subito a creare una voce!
+
+Su Windows, dalla v0.4.4.1 l’app usa l’ambiente Python locale anche se hai installato Python dal Microsoft Store.
 
 ## 3. Scelta manuale della GPU su Windows (se necessario)
 

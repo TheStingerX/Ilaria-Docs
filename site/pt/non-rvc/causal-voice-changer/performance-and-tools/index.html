@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/pt">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564707349">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565278614">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,12 +36,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564707349" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565278614" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564707349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565278614" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564707349" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.849564707349" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565278614" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.849565278614" defer></script>
 
     <link rel="stylesheet" href="/pt/static/ilaria-pink.css?v=7">
     <script defer src="/pt/static/toc-active.js?v=1"></script>
@@ -181,7 +181,7 @@
 <span id="1-performance--latency-performance-page" class="docs-anchor"></span><h2 id="1-desempenho-e-latência-página-performance">1. Desempenho e latência (página <code translate="no" v-pre>Performance</code>)</h2>
 <h3 id="buffering">Buffering</h3>
 <ul>
-<li><strong>Chunk</strong> (até <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): quanto áudio é convertido de cada vez. O atraso total é o lookahead fixo de <strong>50 ms</strong> na base 100 Hz v4 (<code translate="no" v-pre>60 ms</code> em vozes antigas de 50 Hz) + <strong>1 chunk</strong> + buffers da placa de som/cabo virtual.
+<li><strong>Chunk</strong> (até <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): quanto áudio é convertido de cada vez. O atraso total é o lookahead fixo de <strong>50 ms</strong> na base 100 Hz v4 (<code translate="no" v-pre>60 ms</code> em vozes antigas de 50 Hz) + <strong>1 chunk</strong> + buffers da placa de som/cabo virtual. O valor predefinido é <code translate="no" v-pre>20 ms</code>.
 <ul>
 <li>Chunks menores = menor latência, mas exigem GPU mais rápida.</li>
 <li>Se o áudio estalar ou falhar (ou se estiveres na CPU numa AMD antiga), sobe <strong>Chunk</strong> para <code translate="no" v-pre>40 ms</code> ou <code translate="no" v-pre>60 ms+</code>.</li>
@@ -214,7 +214,7 @@
 <ul>
 <li><strong>Input noise reduction</strong>: remove teclado, ventoinhas e ruído ambiente antes da conversão:
 <ul>
-<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(predefinição)</em>: limpeza mais forte e voz mais natural; adiciona cerca de <strong>55 ms</strong> de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso.</li>
+<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(predefinição)</em>: limpeza mais forte e voz mais natural; adiciona cerca de <strong>31 ms</strong> de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso.</li>
 <li><strong>RNNoise</strong>: limpeza mais leve com menor atraso (<strong>20 ms</strong>).</li>
 </ul>
 </li>
@@ -271,7 +271,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

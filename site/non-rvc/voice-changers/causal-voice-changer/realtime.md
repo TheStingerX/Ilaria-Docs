@@ -17,6 +17,8 @@ Once you have run `run-training` at least once and have a `.cvc` voice ready, la
 4. **Monitor device** *(optional)*: select your **headphones** if you want to hear your own converted voice. Leave **Disabled** if you don't want to hear yourself.
 5. *(Linux tip)*: `[JACK]` devices give the lowest latency. You can set the PipeWire period with `PIPEWIRE_QUANTUM`, e.g. `128/48000`.
 
+**Noise gate** is shared across voices and runs after input noise reduction. Adjust it on the **Audio** page. Set it to `-60 dB` to turn it off.
+
 > **Correct Audio Routing**
 >
 > **1. Inside the Voice Changer**
@@ -37,6 +39,8 @@ Once you have run `run-training` at least once and have a `.cvc` voice ready, la
 > - **Speakers & Headset Bleed:** Avoid using speakers; sound from speakers can leak into your microphone and cause double audio, echo, or other people's voices being converted too. This can also happen with headsets if the volume is too loud or the earcups are not closed and isolated enough.
 > - **Monitoring:** Hearing your own converted voice in your headphones is a separate optional feature to enable only when needed. Avoid duplicate audio paths, echo, and loopback.
 
+**Monitoring and audio devices**. From v0.4.5, you can toggle self-monitoring with a hotkey and filter the audio device list on Windows. Realtime also offers a smoothing toggle and a low-pass filter enabled by default to reduce aliasing on v4 voices.
+
 ## 2. Select & tune your voice (`Model` page)
 
 1. Pick your **Model** (and **Checkpoint** if the voice has multiple saved steps).
@@ -45,6 +49,7 @@ Once you have run `run-training` at least once and have a `.cvc` voice ready, la
 3. **Advanced pitch** *(collapsed by default - most voices don't need it)*:
    - **Pitch offset (Hz)**: adds a fixed Hz offset after the semitone shift. Positive values raise low notes more than high notes (narrowing range); negative values widen it.
    - **Pitch ceiling (Hz)** & **Above the ceiling (%)**: pulls down squeaky high peaks above the ceiling while keeping notes below it in tune (great for singing; `0%` stops strictly at the ceiling).
+   - **Pitch curve** shapes pitch across the vocal range. Choose a preset or edit the custom graph.
 4. **Formant**: shifts vocal resonance (how "big" or "small" the speaker sounds) without changing pitch (`0` = model's natural formant).
 5. **Index (%)** *(off by default)*: blends each 20 ms of speech toward the closest moments in the voice's training audio. Higher sounds closer to the target speaker, but too high can blur words.
    - **Consonant protection** *(only applies when Index > 0)*: keeps breaths and consonants (`s`, `t`, `k`) closer to your own so words stay crisp.
@@ -54,7 +59,6 @@ Once you have run `run-training` at least once and have a `.cvc` voice ready, la
 - **Input gain**: boosts or cuts your microphone before conversion.
 - **Output gain**: controls the volume sent to Discord/OBS/games.
 - **Monitor gain**: controls only what you hear in your headphones.
-- **Noise gate**: mutes your mic when you're quieter than the threshold (`-60 dB` = off).
 - **Output level (LUFS)**: talk while converting to see your loudness and click **Apply** to auto-adjust Output gain toward **Voice chat (`-21 LUFS`)** or **Streaming (`-16 LUFS`)**.
 
 ## 4. Start converting (Bottom Control Bar)

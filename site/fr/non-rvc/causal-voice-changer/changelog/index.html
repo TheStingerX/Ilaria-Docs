@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849564685527">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849565253030">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Changelog de Causal Voice Changer">
-    <meta name="description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.2.1, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
+    <meta name="description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.5, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/fr/non-rvc/causal-voice-changer/changelog/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849564685527" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849565253030" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849565253030" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849564685527" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849565253030" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.2.1, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
+    <meta property="og:description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.5, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria et Mario jouent sur des consoles portables sur un fond violet foncé">
-    <meta name="twitter:description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.2.1, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
+    <meta name="twitter:description" content="Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.5, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria et Mario jouent sur des consoles portables sur un fond violet foncé">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/changelog/">
@@ -176,8 +176,28 @@
 
                 <!-- Page content  -->
 <span id="causal-voice-changer-changelog" class="docs-anchor"></span><h1 id="changelog-de-causal-voice-changer">Changelog de Causal Voice Changer</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.2.1, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Historique complet des versions et changelog de Causal Voice Changer (CVC) de la v0.1.0 à la v0.4.5, avec support d'anciens GPU NVIDIA, base 100 Hz v4 et correctifs temps réel.</div>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases">Releases sur GitHub</a></p>
+<span id="v045-2026-12-02" class="docs-anchor"></span><h2 id="v045-02122026">v0.4.5 (02/12/2026)</h2>
+<p>Ajoute la base d’entraînement optionnelle v4.5, qui réduit le repliement des harmoniques aiguës et vise à améliorer les respirations. La bibliothèque indique quelles voix peuvent être mises à jour ou réentraînées. Realtime ajoute un raccourci de retour audio et le filtrage des périphériques sous Windows, traite mieux les micros trop brillants et corrige les silences intermittents dans les enregistrements, 10 ms de latence supplémentaire et la mémorisation de la taille des blocs. La bibliothèque ajoute une icône de dossier.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5">GitHub: v0.4.5</a></p>
+<hr>
+<span id="v0441-2026-11-30" class="docs-anchor"></span><h2 id="v0441-30112026">v0.4.4.1 (30/11/2026)</h2>
+<p>Fiabilise le démarrage et la configuration sous Windows en utilisant Python local, ajoute une option de lissage dans Realtime et corrige un débordement de texte en l’absence de modèles. La gestion du volume des trames à l’entraînement peut réduire les variations de volume avec les entrées faibles après réentraînement.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4.1">GitHub: v0.4.4.1</a></p>
+<hr>
+<span id="v044-2026-11-29" class="docs-anchor"></span><h2 id="v044-29112026">v0.4.4 (29/11/2026)</h2>
+<p>Corrige une fuite mémoire lors des changements de voix en direct, atténue les ruptures de tampon par fondu et réduit le repliement des harmoniques des modèles v4. La bibliothèque permet de supprimer des voix entières, Hushwire ajoute environ 31 ms de latence et la taille de bloc par défaut est de 20 ms.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.4">GitHub: v0.4.4</a></p>
+<hr>
+<span id="v0431-2026-11-29" class="docs-anchor"></span><h2 id="v0431-29112026">v0.4.3.1 (29/11/2026)</h2>
+<p>Corrige une erreur <code translate="no" v-pre>ResBlock.soft</code> sous Windows et dans les versions distribuées. L’outil de mise à jour gère désormais les numéros de version à quatre composantes.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3.1">GitHub: v0.4.3.1</a></p>
+<hr>
+<span id="v043-2026-11-29" class="docs-anchor"></span><h2 id="v043-29112026">v0.4.3 (29/11/2026)</h2>
+<p>Ajoute un filtre passe-bas activé par défaut pour réduire le repliement spectral des modèles v4 et une courbe de hauteur avec des préréglages et un graphique personnalisable.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.3">GitHub: v0.4.3</a></p>
+<hr>
 <span id="v0421-2026-11-24" class="docs-anchor"></span><h2 id="v0421-24112026">v0.4.2.1 (24/11/2026)</h2>
 <p>Corrige la brève dégradation du son après un changement de voix en direct.</p>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.2.1">GitHub: v0.4.2.1</a></p>
@@ -291,7 +311,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-11-28T02:57:48.000Z">28/11/2026 · 03:57</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

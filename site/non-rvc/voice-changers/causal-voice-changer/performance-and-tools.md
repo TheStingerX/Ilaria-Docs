@@ -4,7 +4,7 @@
 
 ### Buffering
 
-- **Chunk** (down to `10 ms` / `20 ms`): how much audio is converted at a time. Total delay is CVC's fixed **50 ms** lookahead on the 100 Hz v4 base (`60 ms` on legacy 50 Hz voices) + **1 chunk** + your sound card/virtual cable buffers.
+- **Chunk** (down to `10 ms` / `20 ms`): how much audio is converted at a time. Total delay is CVC's fixed **50 ms** lookahead on the 100 Hz v4 base (`60 ms` on legacy 50 Hz voices) + **1 chunk** + your sound card/virtual cable buffers. The default is `20 ms`.
   - Lower chunks = lower latency, but require a faster GPU.
   - If audio crackles or stutters (or if you are running on CPU on an older AMD card), raise **Chunk** to `40 ms` or `60 ms+`.
 - **Extra inference buffer**: how much recent speech the model looks back at for each chunk. More context gives steadier tone and pitch at a small GPU cost, **with zero added delay**.
@@ -27,7 +27,7 @@
 ## 2. Sound Cleanup (`Noise Reduction`)
 
 - **Input noise reduction**: removes keyboard, fan, or room noise before conversion:
-  - **Hushwire (Amazon Voice Focus)** *(default)*: strongest cleanup and most natural voice; adds about **55 ms** delay. Its model is downloaded once from Amazon's servers only after you accept the prompt.
+  - **Hushwire (Amazon Voice Focus)** *(default)*: strongest cleanup and most natural voice; adds about **31 ms** delay. Its model is downloaded once from Amazon's servers only after you accept the prompt.
   - **RNNoise**: lighter cleanup with lower delay (**20 ms**).
 - **Output noise reduction**: cleans hiss from the converted voice using spectral gating. Leave **off** unless you hear hiss, as it can make the voice slightly duller.
 
