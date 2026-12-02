@@ -1,6 +1,6 @@
 ---
 label: "Conversão, compressão e edição"
-icon: ":film_projector:"
+icon: ":movie_camera:"
 order: 98
 permalink: /non-rvc/ilaria-gif-maker/usage/
 ---

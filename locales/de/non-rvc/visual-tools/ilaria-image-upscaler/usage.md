@@ -1,6 +1,6 @@
 ---
 label: "Ilaria Image Upscaler verwenden"
-icon: ":framed_picture:"
+icon: ":mag:"
 order: 97
 permalink: /non-rvc/ilaria-image-upscaler/usage/
 ---
