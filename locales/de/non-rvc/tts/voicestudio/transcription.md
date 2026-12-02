@@ -23,4 +23,10 @@ Erlaube zum Diktieren den Mikrofonzugriff und teste in einem leeren Dokument. We
 2. Prüfe beides und bei Bedarf die Sprecherlabels.
 3. Teste Diktat in einem leeren Dokument und prüfe bei Einfügeproblemen die Zwischenablage.
 
+## Text und Audioeingang prüfen
+
+Wenn die Spracherkennung falsch liegt, stelle die Sprache manuell ein, sofern der Modus das erlaubt. Vergleiche Namen, Daten, Zahlen und Verneinungen mit dem Audio. Sprecherbezeichnungen sind Schätzungen. Prüfe bei Bedarf jeden Sprecherwechsel in einem Ausschnitt mit zwei Personen.
+
+Manche Modelle zeigen Text beim Sprechen an, andere verarbeiten erst nach dem Stopp. Wähle unter **Transcriptions** ein Modell nach Genauigkeit oder Latenz, starte **Start dictation** und teste in einem leeren Dokument. Erscheint kein Text, prüfe die Mikrofonfreigabe und den Eingangspegel des Systems.
+
 [Erste Synthese](first-run.md) · [Fehlerbehebung](troubleshooting.md)

@@ -18,3 +18,7 @@ Attendez l’analyse complète. `Max:` indique la résolution maximale de la sou
 ## Codecs et audio
 
 Essayez **Compatible MP4 1080p** pour H.264/AAC. Le remux change le conteneur en conservant les flux. Le réencodage change le codec. Dans **Audio Only**, VBR adapte le débit et CBR fixe une cible.
+
+## Comparer les flux et tester la sortie
+
+Le flux retenu peut avoir une résolution inférieure à `Max:` selon les préférences de codec, de format ou de résolution. Après l’analyse complète, vérifiez résolution, images par seconde, codec et langue. Choisissez un flux combiné ou des pistes vidéo et audio séparées que FFmpeg réunira. Le réencodage est plus lent que le remuxage. Testez un seul fichier sur l’appareil cible.

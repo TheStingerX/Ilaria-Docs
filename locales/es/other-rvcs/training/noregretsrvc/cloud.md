@@ -29,4 +29,12 @@ La beta 0.1.0 elimina la paridad con Applio en una GPU. Con dos GPU, los lotes d
 
 Si no se detecta un conjunto de datos, la ruta queda vacía. La ETA filtra calentamiento y guardado. El monitor corrige el total de épocas y las marcas duplicadas. Los archivos `.nr_*` salen de `logs/`.
 
+## Planificar el uso de recursos y recuperar resultados
+
+Si hay varios conjuntos de datos montados, elige el correcto y comprueba su ruta antes de preparar el audio. El asesor compara estimaciones con objetivos de 16 GB de VRAM, 20 GB de disco y 12 horas. Comprueba en Kaggle la cuota y la duración reales. Si falla una celda, revisa su primer error y la ruta y repite desde esa etapa.
+
+**Lossless Turbo Training** está activado de forma predeterminada. El proyecto describe cambios en el procesamiento de lotes de AdamW, cuDNN, carga de datos, DDP, caché, registros y guardado. Mide los resultados de tu propia sesión. Si faltan los pesos finales, el entorno intenta exportarlos mediante `extract_model`. Abre el resultado y conserva por separado los checkpoints de reanudación.
+
+La ETA suaviza los tiempos por época y usa el reloj del navegador. La precisión mostrada es una estimación. Exporta tus archivos antes de actualizar la WebUI y reiniciar. `NR_BUILD_REV` impide regresar por error a una revisión anterior.
+
 [Instalación](installation.md) · [Uso](usage.md)

@@ -18,3 +18,7 @@ Ein Videolink mit Playlist- oder Mix-Parameter wird als Einzelvideo behandelt. E
 ## Fehler finden
 
 Prüfe **Log & History**. Fehlen Streams, warte auf die Analyse oder prüfe yt-dlp und Deno. Fehlt die fertige Datei, prüfe FFmpeg, Zielordner und Speicherplatz. Unter **Advanced & CLI** kannst du yt-dlp aktualisieren.
+
+## Stapel begrenzen und Protokoll lesen
+
+Smart Auto kann bei einem direkten Album-, Set- oder Kanallink die gesamte Sammlung einreihen. Prüfe den Eintragsbereich, teste einen kleinen Stapel und nutze bei Bedarf ein Download-Archiv gegen Wiederholungen. Prüfe die Auswahl mit **Simulate**. Suche bei Fehlern den ersten Eintrag. Fehlen Streams, prüfe die JavaScript-Laufzeit. Fehlt nur die fertige Datei, prüfe die Nachbearbeitung mit FFmpeg.

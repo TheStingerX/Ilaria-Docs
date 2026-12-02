@@ -30,3 +30,15 @@ Em **Subtitles, Thumbnails & Files**, escolhe os idiomas e decide se queres guar
 ## Fila, perfis e resolução de problemas
 
 Cola um URL por linha ou importa uma lista `.txt`. Testa um URL antes de iniciar toda a fila. Exporta um perfil JSON para reutilizar as definições. Se ocorrer um erro, consulta **Log & History**. Se o FFmpeg não for encontrado, verifica `App\bin` ou indica o caminho em **Advanced & CLI**. Se falhar ao gravar, confirma as permissões e o espaço livre.
+
+## Configurar a partir do código-fonte
+
+Instala Python 3.10 ou posterior e FFmpeg. Se precisares de um ambiente JavaScript, instala Deno. Executa `App\Setup.cmd` para criar `App\.venv` e compilar o lançador. Se o terminal não encontrar uma ferramenta instalada, reabre-o e verifica PATH. O ZIP portátil inclui também Qt.
+
+## Verificar a primeira transferência
+
+Espera pela análise completa mesmo que apareça uma miniatura. Em **General & Formats**, usa **Output Folder** e experimenta **Compatible MP4 1080p** para privilegiar H.264/AAC. Desativa **Simulate** antes de **Start Download**. Após o pós-processamento, abre o resultado em **Log & History** ou encontra o ficheiro com **Show in Explorer**.
+
+Em **Audio Only**, testa MP3 VBR ou CBR. Usa WAV ou FLAC para editar sem nova compressão com perdas. Verifica metadados e capa no leitor. Distingue legendas manuais de automáticas. Após um corte, verifica os dois limites e a sincronização das legendas.
+
+Se o extrator falhar, atualiza yt-dlp em **Advanced & CLI → Update yt-dlp** e volta a analisar. Se iniciares uma lista por engano, carrega em **Cancel** e restringe a seleção. Ao reutilizar um perfil, verifica destino, formato e legendas. Remove ligações privadas, credenciais e caminhos locais dos perfis e registos partilhados. Compara uma definição de cada vez na pré-visualização do comando.

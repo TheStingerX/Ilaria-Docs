@@ -23,4 +23,10 @@ Gardez la même voix et le même texte pour comparer les réglages. Écrivez les
 2. Vérifiez l’attaque, la fin et les noms.
 3. Corrigez un élément à la fois, puis ouvrez le WAV dans un lecteur séparé.
 
+## Si une voix ou une langue manque
+
+Vérifiez que le modèle est installé et que le moteur propose cette combinaison. Essayez une voix prédéfinie dans une langue documentée pour isoler le problème. Notez le moteur, la voix et la langue avant de changer les réglages.
+
+Essayez « Ceci est un essai. Écoutez la pause entre les phrases ». Écoutez aussi les nombres et le dernier mot. Si un mot manque, placez-le dans une phrase courte et relancez avec la même voix. Enregistrez l’essai sous un nom distinct et contrôlez un paragraphe avant de traiter un long script.
+
 [Installation](installation.md) · [Voix de référence et création](voices.md) · [Transcription et dictée](transcription.md)

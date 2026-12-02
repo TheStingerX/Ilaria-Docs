@@ -29,4 +29,12 @@ Beta 0.1.0 entfernt den Applio-Paritätsschalter für eine GPU. Bei zwei GPUs we
 
 Ohne erkannten Datensatz bleibt der Pfad leer. Die ETA filtert Aufwärm- und Speicherzeiten. Die Anzeige korrigiert die Epochenzahl und doppelte Speichermarker. Interne `.nr_*`-Dateien liegen außerhalb von `logs/`.
 
+## Ressourcen planen und Ergebnisse sichern
+
+Sind mehrere Datensätze eingebunden, wähle den richtigen und prüfe den Pfad vor der Vorverarbeitung. Der Ressourcenberater vergleicht Schätzungen mit 16 GB VRAM, 20 GB Speicherplatz und 12 Stunden. Prüfe die tatsächlichen Kontingente und die Laufzeit in Kaggle. Prüfe bei einem Zellfehler die erste Fehlermeldung und den Pfad und wiederhole den betroffenen Schritt.
+
+**Lossless Turbo Training** ist standardmäßig aktiv. Das Projekt nennt Änderungen an AdamW-Batching, cuDNN, Datenladen, DDP, Cache, Protokollierung und Speichern. Miss die Ergebnisse des eigenen Laufs. Fehlen die finalen Gewichte, versucht die Laufzeit einen Export über `extract_model`. Öffne die Datei und bewahre Checkpoints zur Wiederaufnahme separat auf.
+
+Die ETA glättet Epochenzeiten und verwendet die Browseruhr. Die angezeigte Genauigkeit ist eine Schätzung. Exportiere Dateien vor Update und Neustart der WebUI. `NR_BUILD_REV` verhindert die versehentliche Rückkehr zu einem älteren Stand.
+
 [Installation](installation.md) · [Nutzung](usage.md)

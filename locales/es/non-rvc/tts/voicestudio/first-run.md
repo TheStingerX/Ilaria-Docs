@@ -24,4 +24,10 @@ Mantén texto y voz fijos cuando pruebes un ajuste. Escribe las abreviaturas y n
 3. Corrige un elemento cada vez y vuelve a generar.
 4. Abre el WAV con un reproductor independiente.
 
+## Si falta una voz o un idioma
+
+Comprueba el estado de la instalación del modelo y si el motor ofrece la combinación de voz e idioma. Prueba con una voz predefinida y un idioma documentado para aislar el problema. Anota el motor, la voz y el idioma antes de cambiar ajustes.
+
+Prueba «Esta es una prueba. Escucha la pausa entre las frases». Escucha también números y la última palabra. Si falta una palabra, ponla en una frase corta y vuelve a generar con la misma voz. Guarda la prueba con un nombre propio y revisa un párrafo antes de procesar un guion largo.
+
 [Instalación](installation.md) · [Voces de referencia y diseño](voices.md) · [Transcripción y dictado](transcription.md)

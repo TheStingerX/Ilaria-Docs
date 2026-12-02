@@ -23,4 +23,10 @@ Pour un doublage par lots, essayez deux vidéos et vérifiez chaque sortie avant
 2. Séparez texte, essais et livrables.
 3. Vérifiez le nombre de fichiers et régénérez uniquement les segments à corriger.
 
+## Tester un chapitre et contrôler la livraison
+
+Choisissez un paragraphe avec un dialogue, une pause et un nom difficile. Notez les corrections de prononciation à part du texte original. Gardez le même moteur, la même voix et la même langue pour deux passages successifs. Vérifiez le volume et la durée de la pause. Numérotez les sorties, par exemple `01-03` pour le troisième extrait du premier chapitre.
+
+Pour un lot de vidéos, validez langue, réglages et destination avec deux entrées. Avant la livraison, vérifiez que les fichiers s’ouvrent et sont complets. Écoutez le début et la fin de chaque chapitre ainsi que chaque transition régénérée. Conservez les fichiers intermédiaires pour reprendre uniquement les passages nécessaires.
+
 [Première synthèse](first-run.md) · [Dépannage](troubleshooting.md)

@@ -23,4 +23,12 @@ Attendez la préparation du backend. Dans le gestionnaire de modèles, installez
 2. Ouvrez l’application, vérifiez le backend, installez un seul moteur et synthétisez une phrase.
 3. En cas d’échec GPU, refaites l’essai sur CPU.
 
+## Vérifier l’installation selon le système
+
+Sous Windows 10 ou 11, ouvrez **Paramètres → Système → Informations système** et vérifiez le type de système. ARM64 est expérimental et peut exécuter le backend x64 en émulation CPU. Pour vérifier le téléchargement, comparez son empreinte avec `SHA256SUMS.txt`. Le programme et le cache des modèles peuvent se trouver sur des disques différents.
+
+Sur Apple Silicon, ouvrez le DMG arm64 et déplacez VoiceStudio dans **Applications**. Si macOS bloque le lancement, vérifiez l’origine et la signature du paquet. Sous Linux, installez le DEB depuis son dossier avec `sudo apt install ./package-name.deb` en utilisant le nom du fichier téléchargé, ou rendez l’AppImage exécutable et lancez-le.
+
+Si le démarrage bloque, vérifiez la fenêtre, puis le backend et enfin le modèle. En cas d’échec de l’accélération, essayez un moteur compatible CPU et conservez la première erreur. Si l’essai réussit, redémarrez et répétez la synthèse.
+
 [Première synthèse](first-run.md) · [Modèles et accélération](engines.md)

@@ -23,4 +23,10 @@ Mantém a voz e o texto iguais para comparar opções. Escreve por extenso núme
 2. Ouve o início, o fim e os nomes.
 3. Corrige um elemento de cada vez e abre o WAV noutro leitor.
 
+## Se faltar uma voz ou um idioma
+
+Verifica se o modelo está instalado e se o motor oferece essa combinação. Experimenta uma voz predefinida num idioma documentado para localizar a causa. Anota o motor, a voz e o idioma antes de mudar as definições.
+
+Experimenta «Isto é um teste. Ouve a pausa entre as frases». Escuta também os números e a última palavra. Se faltar uma palavra, coloca-a numa frase curta e gera novamente com a mesma voz. Guarda o teste com um nome distinto e verifica um parágrafo antes de processar um guião longo.
+
 [Instalação](installation.md) · [Vozes de referência e Voice Design](voices.md) · [Transcrição e ditado](transcription.md)

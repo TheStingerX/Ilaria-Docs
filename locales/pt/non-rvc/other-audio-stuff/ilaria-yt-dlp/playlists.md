@@ -18,3 +18,7 @@ Uma ligação de vídeo com parâmetro de lista ou Mix trata apenas desse vídeo
 ## Encontrar o erro
 
 Consulta **Log & History**. Se faltarem fluxos, aguarda a análise ou verifica yt-dlp e Deno. Se faltar o ficheiro final, verifica FFmpeg, a pasta e o espaço livre. Atualiza yt-dlp em **Advanced & CLI**.
+
+## Limitar um lote e rever o registo
+
+O Smart Auto pode colocar toda a coleção na fila através de uma ligação direta para um álbum, conjunto ou canal. Verifica o intervalo, testa um pequeno lote e considera um arquivo de transferências para evitar repetições. Confirma a seleção com **Simulate**. Se falhar, procura o primeiro erro. Se faltarem fluxos, verifica o ambiente JavaScript selecionado. Se faltar o resultado final, verifica o processamento pelo FFmpeg.

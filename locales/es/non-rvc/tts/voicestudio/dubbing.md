@@ -24,4 +24,10 @@ Genera unas pocas líneas, escucha la sincronización y ajusta traducciones dema
 3. Ajusta líneas largas y revisa solapamientos y subtítulos.
 4. Comprueba el archivo exportado fuera de la aplicación.
 
+## Revisar la línea de tiempo y exportar
+
+Conserva una copia del vídeo original. Corrige el idioma de origen y el de destino antes de generar. Reasigna las intervenciones atribuidas a otra persona y comprueba la voz asignada a cada hablante y las excepciones por línea. Escucha primero un fragmento con dos intervenciones. Revisa los silencios, los solapamientos y el volumen del fondo.
+
+Si una línea se sale de su intervalo, acorta la traducción sin perder el sentido y vuelve a generar con las líneas vecinas. Importar un `.srt` después de preparar la fuente sustituye el texto y los tiempos actuales. Revisa los subtítulos incrustados antes de exportar. En otro reproductor, escucha el inicio, el final y un cambio de hablante.
+
 [Primera síntesis](first-run.md) · [Solución de problemas](troubleshooting.md)

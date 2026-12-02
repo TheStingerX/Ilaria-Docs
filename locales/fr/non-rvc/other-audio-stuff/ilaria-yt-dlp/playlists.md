@@ -18,3 +18,7 @@ Un lien vidéo contenant un paramètre de liste ou de Mix reste un téléchargem
 ## Trouver l’erreur
 
 Consultez **Log & History**. Si les flux manquent, attendez l’analyse ou vérifiez yt-dlp et Deno. Si le fichier final manque, vérifiez FFmpeg, le dossier et l’espace libre. Mettez yt-dlp à jour depuis **Advanced & CLI**.
+
+## Limiter le lot et lire le journal
+
+Smart Auto peut ajouter toute la collection depuis un lien direct vers un album, un ensemble ou une chaîne. Vérifiez la plage, essayez un petit lot et envisagez une archive des téléchargements pour éviter les doublons. Utilisez **Simulate** pour contrôler la sélection. En cas d’échec, cherchez la première erreur. Si les flux manquent, vérifiez le moteur JavaScript sélectionné. Si le fichier final manque, examinez le traitement FFmpeg.

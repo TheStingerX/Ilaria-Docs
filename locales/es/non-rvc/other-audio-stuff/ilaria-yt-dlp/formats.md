@@ -18,3 +18,7 @@ Espera al análisis completo. `Max:` muestra la resolución máxima detectada en
 ## Códecs y audio
 
 Prueba **Compatible MP4 1080p** para H.264/AAC. Remultiplexar cambia el contenedor y conserva los flujos. Recodificar cambia el códec. En **Audio Only**, VBR permite que varíe la tasa y CBR fija un objetivo.
+
+## Comparar los flujos y probar el resultado
+
+El flujo seleccionado puede tener menos resolución que `Max:` por las preferencias de códec, formato o resolución. Tras el análisis completo, revisa resolución, FPS, códec e idioma. Elige un flujo combinado o vídeo y audio separados para que FFmpeg los una. Recodificar tarda más que remultiplexar. Prueba un solo archivo en el dispositivo donde lo reproducirás.

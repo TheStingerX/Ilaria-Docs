@@ -24,4 +24,10 @@ Générez quelques répliques, écoutez sur la timeline et raccourcissez les lig
 3. Ajustez les lignes longues et vérifiez chevauchements et sous-titres.
 4. Ouvrez l’export ailleurs.
 
+## Vérifier la piste de montage et exporter
+
+Conservez une copie de la vidéo originale. Choisissez les langues source et cible avant la génération. Réattribuez les répliques mal identifiées et vérifiez la voix de chaque intervenant ainsi que les réglages propres à une réplique. Écoutez d’abord un extrait à deux répliques. Vérifiez silences, chevauchements et volume du fond.
+
+Si une réplique dépasse son créneau, raccourcissez la traduction en préservant le sens, puis régénérez-la et écoutez les répliques voisines. Un `.srt` importé après la préparation de la source remplace le texte et les repères temporels actuels. Relisez les sous-titres incrustés avant l’export. Dans un autre lecteur, écoutez le début, la fin et un changement d’intervenant.
+
 [Première synthèse](first-run.md) · [Dépannage](troubleshooting.md)
