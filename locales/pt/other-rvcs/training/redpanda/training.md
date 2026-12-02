@@ -295,7 +295,7 @@ Não. Retomar exige um par correspondente de checkpoints `G_*.pth` e `D_*.pth` e
 - **Repositório do Redpanda-vc:** [github.com/redpanda343/Redpanda-vc](https://github.com/redpanda343/Redpanda-vc)
 - **Implementação de `GeneratorEMA`:** [`rvc/train/train.py` (linhas 179-217)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/train.py#L179-L217)
 - **Salvamento por passos, retomada e estado de exportação:** [`rvc/train/train.py` (linhas 420-436, 526-579, 763-853, 902-921, 1044-1097, 1146-1195)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/train.py#L1146-L1195)
-- **Controles WebUI de treinamento:** [`tabs/train/rvc.py` (linhas 663-880)](https://github.com/redpanda343/Redpanda-vc/blob/main/tabs/train/rvc.py#L663-L880)
+- **Controles WebUI de treinamento:** [`tabs/train/rvc.py` (linhas 663-880)](https://github.com/redpanda343/Redpanda-vc/blob/577f020665abbdaf730bd453a9c7d45cc7fdc10d/tabs/train/rvc.py#L663-L880)
 - **Exportador manual de checkpoints:** [`rvc/train/process/checkpoint_exporter.py` (linhas 44-117)](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/process/checkpoint_exporter.py#L44-L117)
 - **E/S de checkpoints e controle de processos:** [`rvc/train/utils.py`](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/utils.py) · [`rvc/train/process/training_control.py`](https://github.com/redpanda343/Redpanda-vc/blob/main/rvc/train/process/training_control.py)
 - **Documentação oficial do PyTorch:** [Weight Averaging (SWA and EMA)](https://docs.pytorch.org/docs/stable/optim.html#weight-averaging-swa-and-ema) · [`torch.optim.swa_utils.AveragedModel`](https://docs.pytorch.org/docs/stable/generated/torch.optim.swa_utils.AveragedModel.html)

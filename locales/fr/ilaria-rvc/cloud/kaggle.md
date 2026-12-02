@@ -7,9 +7,7 @@ description: "Cliquez sur Exécuter tout dans l'éditeur. Vous pouvez également
 ---
 # Kaggle
 
-[Ouvrez le notebook officiel de Kaggle](https://www.kaggle.com/code/ilarialopez/ilaria-rvc) · [Récupérez le fichier du notebook depuis GitHub](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb)
-
-> **2.4.0** · Le paquet Windows déplace l’application et le runtime dans app/. Les modèles restent à la racine dans models/. Ajout de Colab, Lightning AI Studio, des indications de téléchargement des embedders, et de Lyery’s Legacy Core V1.5v2 (32 kHz, HiFi-GAN, ContentVec). pip est réparé et pywin32 est inclus.
+[Télécharger le notebook Kaggle depuis GitHub](https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb)
 
 [Kaggle](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Kaggle.ipynb) · [Google Colab](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-Colab.ipynb) · [Lightning AI Studio](https://github.com/TheStingerX/Ilaria-RVC/blob/main/notebooks/Ilaria-RVC-LightningAI.ipynb)
 
@@ -22,8 +20,8 @@ description: "Cliquez sur Exécuter tout dans l'éditeur. Vous pouvez également
 
 ## 2. Faites une copie modifiable et allumez le GPU
 
-1. Ouvrez le [carnet publié](https://www.kaggle.com/code/ilarialopez/ilaria-rvc). Connectez-vous si vous y êtes invité. Utilisez **Copier et modifier** ou l'action de copie équivalente pour ouvrir votre propre version modifiable.
-2. Si vous démarrez plutôt depuis GitHub, téléchargez le fichier brut `Ilaria-RVC-Kaggle.ipynb`, créez un notebook dans Kaggle et importez le fichier via l'éditeur de notebook. Ouvrez le notebook obtenu sur Kaggle plutôt que de l'exécuter sur votre propre machine.
+1. Connectez-vous à Kaggle et créez un notebook. [Télécharger le notebook Kaggle depuis GitHub](https://raw.githubusercontent.com/TheStingerX/Ilaria-RVC/main/notebooks/Ilaria-RVC-Kaggle.ipynb).
+2. Importez le fichier dans l’éditeur de Kaggle et exécutez-y la copie importée.
 3. Ouvrez les paramètres de session dans l'éditeur. Pour **Accélérateur**, sélectionnez une option **GPU** disponible. Si Kaggle demande de redémarrer la session après le changement, acceptez avant d'ajouter des fichiers ou de démarrer une exécution.
 4. Activez **Internet** dans les mêmes paramètres de session. Le notebook a besoin d'une connectivité pour télécharger le code, les dépendances et les poids, puis ouvrir son lien Gradio.
 5. Si l'un des paramètres n'est pas disponible, lisez l'explication affichée par Kaggle. Vérifiez l’éligibilité de votre compte et la disponibilité actuelle de l’accélérateur. Réessayez lorsque vous pourrez activer les deux paramètres.
