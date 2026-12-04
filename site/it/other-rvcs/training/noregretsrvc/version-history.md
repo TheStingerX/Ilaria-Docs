@@ -4,19 +4,50 @@
 
 ## Beta 0.3.0
 
-**Training.** FP16 è la precisione predefinita. I riferimenti al clipping dei gradienti sono stati rimossi dall’interfaccia e dalla diagnostica. La normalizzazione misura il loudness in due passaggi secondo ITU-R BS.1770, punta a −23 LUFS e applica un limite true peak di −1,0 dBTP. Preprocessing, estrazione e download dei pretrained mostrano l’avanzamento.
+### Training, recupero ed esportazione
 
-**Recupero.** L’esportazione di emergenza controlla la firma di `extract_model`, associa le iterazioni e mantiene la configurazione richiesta dal `.pth`. Gli errori e le interruzioni a zero epoche vengono indicati come fallimenti. La WebUI si ricollega al training al refresh e blocca aggiornamenti e riavvii durante il lavoro.
+- FP16 è la precisione predefinita. I riferimenti al clipping dei gradienti sono stati rimossi dall’interfaccia, dai log diagnostici e dalla WebUI Streamlit generata.
+- La normalizzazione misura il loudness in due passaggi, con pesatura K e soglie secondo ITU-R BS.1770. Il livello obiettivo è −23 LUFS, con un limite true peak graduale di −1,0 dBTP.
+- Le barre di avanzamento compaiono sotto **Preprocess Dataset**, **Extract Features** e **Download Pretrained**.
+- L’esportazione di emergenza controlla la firma di `extract_model`, associa le iterazioni e carica i checkpoint con `weights_only=False`. È stato rimosso il ripiego che poteva generare un modello senza `config`.
+- Il training segnala correttamente gli arresti prima della prima epoca completata, i codici di uscita diversi da zero e i messaggi di errore come ✖ o “failed”.
+- Il processo di training scrive i log direttamente su file e parte in una sessione separata con `start_new_session=True`, evitando gli errori della pipe quando si riavvia l’interfaccia. Dopo un refresh la WebUI si ricollega al lavoro attivo. I pulsanti di riavvio e aggiornamento sono bloccati durante il training.
 
-**Kaggle e interfaccia.** Localtunnel aspetta che Streamlit risponda e la WebUI riprova a caricare le risorse mancanti. Lo spazio di lavoro è centrato a 1060 px, Step 3 ha quattro gruppi e le 12 voci di prova sono in un pannello richiudibile.
+### Kaggle e Streamlit
+
+- Localtunnel aspetta che rispondano sia `/_stcore/health` sia la pagina iniziale di Streamlit. Le risorse statiche vengono precaricate e, se mancano, l’app riprova a scaricarle. Questo riduce i controlli mancanti e gli errori di accesso e caricamento degli script.
+- CSS, intestazioni, pannelli di accesso e notifiche passano da `st.html()`. Questo corregge la visualizzazione di tag CSS e HTML come testo. L’installazione npm di Localtunnel usa `--silent --no-fund --no-audit` per ridurre i messaggi.
+- Localtunnel gratuito può chiedere una conferma dell’IP. Horizon e Ngrok non mostrano quella schermata.
+
+### Interfaccia
+
+- L’area di lavoro di Studio e Streamlit è centrata a 1060 px. L’intestazione e le schede restano più larghe, mentre pannelli e notifiche hanno bordi più morbidi.
+- L’aggiornamento corregge il lampeggio di opacità al ricaricamento e introduce scorrimento fluido e dissolvenze leggere per schede, pannelli, fisarmoniche e controlli.
+- **Samples** usa una barra di stato compatta e un pannello richiudibile per le 12 voci di prova. **Step 3** del training ha quattro gruppi. Le griglie di **Free Samples**, **Diagnostics**, **Models** e **Settings** sono state riviste sia nell’anteprima sia nella WebUI generata.
 
 [GitHub · Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
 
 ## Beta 0.2.0
 
-**Training.** La stima esclude il riscaldamento della GPU e tiene conto dei salvataggi. Avanzamento e orario stimato spariscono a fine training. La release descrive Mel multiscala (512/1024/2048), EMA 0,999, clipping con norma massima 50 e −23 LUFS. La diagnostica comprende saturazione, perdite Mel e KL, feature matching, equilibrio G/D, clipping ed EMA. Il post-processing riduce i rimbombi cercando di preservare respiri ed espressività. Migliora anche il recupero FAISS.
+### Training e diagnostica
 
-**Kaggle e campioni.** Il notebook scarica file leggibili da GitHub e offre Localtunnel, Horizon, Ngrok o Kaggle Inline. Le epoche sono sincronizzate, RMVPE e ContentVec vengono verificati e riparati e il Live Monitor permette di copiare gli errori. L’ispettore legge dataset, batch, epoche, step e pretrain dal checkpoint e mostra la confidenza per ciascuna voce. Proposed Apply suggerisce un cambio di semitoni verso 155 Hz a partire dall’F0 rilevata. Ci sono sei WAV britannici e cinque voci Edge UK. L’indice abbinato viene selezionato automaticamente e i file usano ModelName-SampleName, con numeri per i duplicati.
+- Per le sessioni lunghe, **Estimated Finish Time** esclude il riscaldamento della GPU e considera i salvataggi dei checkpoint. Avanzamento e stima spariscono all’ultima epoca o al salvataggio finale. Il monitor Kaggle mostra il numero effettivo di epoche completate.
+- La Mel loss multiscala usa 512, 1024 e 2048. L’EMA del generatore ha decadimento 0,999. In questa beta il limite della norma dei gradienti è 50 e il loudness predefinito è −23 LUFS.
+- La pulizia dei campioni cerca di mantenere respiri ed espressività e ridurre rimbombi e rumori gutturali nelle pause. La release migliora anche il recupero dei dati dall’indice FAISS.
+- La diagnostica segue saturazione, perdite Mel e KL, feature matching, equilibrio tra generatore e discriminatore, clipping ed EMA. Le note indicano un tetto del 24% per il rischio di sovraddestramento mostrato quando l’audio risulta pulito, salvo instabilità numeriche gravi. È una stima diagnostica. Per scegliere il checkpoint, confronta i risultati all’ascolto.
+
+### Kaggle e ispettore dei modelli
+
+- Il notebook scarica file leggibili da GitHub al posto del codice codificato incorporato e dei binari Cloudflare. Offre Localtunnel, Horizon, Ngrok e Kaggle Inline senza tunnel.
+- Corregge un arresto durante la generazione dei campioni e verifica o ripara automaticamente i file essenziali di RMVPE e ContentVec. Nel **Kaggle Live Monitor** c’è **Copy Errors**.
+- In **Samples → Step 1**, l’ispettore legge dal checkpoint dataset, batch, epoche, step e pretrain. Mostra una percentuale di confidenza per ciascun dato.
+
+### Campioni e controlli
+
+- Le schede dei campioni e **Master Pitch** mostrano la frequenza fondamentale rilevata e suggeriscono uno spostamento in semitoni verso 155 Hz. **Proposed Apply** applica la proposta. I controlli supportano incrementi di 0,1 semitoni.
+- Aggiunge tre WAV maschili e tre femminili con accento britannico a **Free Samples** e **Quick Test**, per 12 voci elencate contando entrambe le viste. Le voci Edge-TTS britanniche sono Ryan, Thomas, Sonia, Libby e Maisie.
+- I risultati usano `ModelName-SampleName`, con numerazione dei duplicati. Selezionando il `.pth`, l’app seleziona anche il relativo `.index` se lo trova.
+- Rimuove MRF HiFi-GAN e **Local UI URL**, conserva **NoRegretsRVC URL** e mostra **Training Resumed** in giallo.
 
 [GitHub · Beta 0.2.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0)
 

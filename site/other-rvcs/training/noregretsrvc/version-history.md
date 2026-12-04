@@ -4,19 +4,50 @@
 
 ## Beta 0.3.0
 
-**Training.** FP16 is the default. The release removes gradient-clipping references from the interface and diagnostics. Normalization uses two-stage gated LUFS measurement at −23 LUFS with a −1.0 dBTP ceiling. Preprocessing, feature extraction and pretrained downloads show progress.
+### Training, recovery and export
 
-**Recovery.** The rescue exporter checks the extraction function and preserves the required model configuration. Zero-epoch crashes and non-zero exits show failure. The WebUI reconnects to active jobs after refresh and blocks restart or update while training.
+- FP16 is the default. References to gradient clipping were removed from the interface, diagnostics and generated Streamlit WebUI.
+- Loudness normalization uses two-stage, K-weighted gated measurement (ITU-R BS.1770), a target of −23 LUFS and a smooth −1.0 dBTP true-peak ceiling.
+- Progress bars appear below **Preprocess Dataset**, **Extract Features** and **Download Pretrained**.
+- Rescue export inspects the `extract_model` signature, maps checkpoint iterations and loads checkpoints with `weights_only=False`. The fallback that could save a model without its required `config` was removed.
+- Non-zero exit codes, returned failure strings (including ✖ or “failed”) and crashes before the first completed epoch now preserve the failed status.
+- Training logs go directly to files and training starts in a separate process session using `start_new_session=True`. This avoids pipe failures on WebUI restart. Refresh reconnects to an active job. Restart and update buttons are blocked during training.
 
-**Kaggle and interface.** Localtunnel waits for Streamlit and retries missing assets. The workspace is centered at 1060 px, Step 3 has four groups and 12 quick picks are in a drawer.
+### Kaggle and Streamlit
+
+- Localtunnel waits for both Streamlit's `/_stcore/health` endpoint and the root page. Static chunks are preloaded and missing assets retried. The changes address incomplete inputs and related login and script-loading errors.
+- CSS, headers, login cards and toasts render through `st.html()`, fixing cases where style and div markup appeared as text. The Localtunnel install uses `--silent --no-fund --no-audit` to reduce npm log noise.
+- Localtunnel's free service may ask for IP confirmation. Horizon and Ngrok do not show that screen.
+
+### Interface
+
+- Studio and Streamlit center the workspace at 1060 px, keeping the wider header and tabs. Cards and toasts have softer borders.
+- The update removes rerun opacity flicker and adds smooth scrolling and lightweight fade-ins for tabs, cards, accordions, progress and controls.
+- Samples uses a compact readiness strip and a drawer for the 12 quick picks. Training Step 3 has four groups. Free Samples, Diagnostics, Models and Settings use rebalanced grids in the preview and generated WebUI.
 
 [GitHub · Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
 
 ## Beta 0.2.0
 
-**Training.** ETA excludes GPU warmup and includes checkpoint saves. Progress hides at completion. The release documents multiscale Mel (512/1024/2048), EMA 0.999, gradient norm limit 50 and −23 LUFS. Diagnostics cover saturation, Mel/KL/feature matching losses, G/D balance, clipping and EMA. Audio cleanup aims to preserve breaths and improve FAISS retrieval.
+### Training and diagnostics
 
-**Kaggle and samples.** Notebook files load from GitHub with Localtunnel, Horizon, Ngrok or Kaggle Inline. Epoch counts are synchronized. RMVPE and ContentVec are checked and repaired. Live Monitor can copy errors. The model inspector reports dataset, batch, epochs, steps and pretrain with individual confidence. Proposed Apply uses measured F0 to suggest a shift toward 155 Hz. Six UK WAVs and five UK Edge voices join the samples. Matching indexes are selected automatically and outputs use ModelName-SampleName with duplicate numbering.
+- For long runs, **Estimated Finish Time** excludes GPU warmup and includes checkpoint saves. The progress meter and ETA disappear at the final epoch or final checkpoint. Kaggle now displays the actual number of completed epochs.
+- Multi-scale Mel uses 512, 1024 and 2048. Generator EMA uses decay 0.999. The gradient norm limit is 50 and loudness defaults to −23 LUFS in this beta.
+- Sample cleanup aims to preserve natural breaths and expression while reducing rumble and grunts in pauses. FAISS index retrieval was improved.
+- Diagnostics track saturation, Mel and KL losses, feature matching, generator/discriminator balance, clipping and EMA. The release describes a 24% cap on the reported overtraining risk when the audio is clean, except in cases of serious numerical instability. This is a diagnostic heuristic. Evaluate checkpoints by listening.
+
+### Kaggle and model inspection
+
+- The notebook replaces embedded encoded code and Cloudflare binaries with readable GitHub files. UI access options are Localtunnel, Horizon, Ngrok and Kaggle Inline (No Tunnel).
+- Fixes a sample-generation crash and automatically verifies or repairs essential RMVPE and ContentVec files. **Copy Errors** is available in Kaggle Live Monitor.
+- In **Samples → Step 1**, the model inspector reads Dataset, Batch Size, Epochs, Steps and Pretrain Used from the checkpoint and reports confidence separately for each field.
+
+### Samples and controls
+
+- Sample cards and Master Pitch show detected F0 and a semitone proposal toward 155 Hz. **Proposed Apply** applies it. Pitch controls support 0.1-semitone steps.
+- Adds three British male and three British female WAVs to Free Samples and Quick Test, for 12 entries across the two views. The UK Edge-TTS voices are Ryan, Thomas, Sonia, Libby and Maisie.
+- Exports use `ModelName-SampleName` with numbering for duplicates. Selecting a `.pth` automatically selects its matching `.index` when found.
+- Removes MRF HiFi-GAN and **Local UI URL**, keeps **NoRegretsRVC URL** and shows **Training Resumed** in yellow.
 
 [GitHub · Beta 0.2.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0)
 
