@@ -52,7 +52,7 @@ For file conversion, compare the same input clip at the same output volume. For 
 | **RVC WebUI (Mainline - Original RVC)** | Upstream training & file inference (+ separate realtime launcher) | NVIDIA CUDA, CPU / DirectML | [Installation](training/mainline/installation.md) · [Inference](training/mainline/inference.md) · [Training](training/mainline/training.md) |
 | **Redpanda-vc** | RVC + Causal Voice Changer training, file inference & realtime | NVIDIA CUDA / CPU (Desktop & WebUI) | [First run](training/redpanda/first-run.md) · [Inference](training/redpanda/inference.md) · [Training](training/redpanda/training.md) |
 | **AICoverMaker** | Applio fork for covers, vocal separation and conversion | — | [Installation](training/aicovermaker/installation.md) · [First cover](training/aicovermaker/usage.md) |
-| **NoRegretsRVC** | Applio workflow setup for training and file inference | Beta 0.1.0 · Local studio and Kaggle / Applio runtime | [Installation](training/noregretsrvc/installation.md) · [Usage](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Release history](training/noregretsrvc/version-history.md) |
+| **NoRegretsRVC** | Applio workflow setup for training and file inference | Beta 0.3.0 · Local studio and Kaggle / Applio runtime | [Installation](training/noregretsrvc/installation.md) · [Usage](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Release history](training/noregretsrvc/version-history.md) |
 | **RVC Model Merger** | Model merging utility for RVC `.pth` files | Offline utility | [Usage](rvc-model-merger/usage.md) |
 
 ### Legacy / Not recommended

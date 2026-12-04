@@ -52,7 +52,7 @@ Compara ficheiros com a mesma fonte e o mesmo volume. No modo em tempo real, gra
 | **RVC WebUI (Mainline - Original RVC)** | Treino e inferência de ficheiros originais (+ módulo ao vivo separado) | NVIDIA CUDA, CPU / DirectML | [Instalação](training/mainline/installation.md) · [Inferência](training/mainline/inference.md) · [Treino](training/mainline/training.md) |
 | **Redpanda-vc** | Treino, inferência de ficheiros e tempo real para RVC + Causal Voice Changer | NVIDIA CUDA / CPU (Desktop e WebUI) | [Primeiro arranque](training/redpanda/first-run.md) · [Inferência](training/redpanda/inference.md) · [Treino](training/redpanda/training.md) |
 | **AICoverMaker** | Fork do Applio para versões musicais, separação e conversão | — | [Instalação (EN)](https://docs.ilariarvc.shop/ilaria-rvc/aicovermaker/installation/) · [Primeira versão (EN)](https://docs.ilariarvc.shop/ilaria-rvc/aicovermaker/usage/) |
-| **NoRegretsRVC** | Configuração de fluxos Applio para treino e inferência | Beta 0.1.0 · Estúdio local e ambiente Applio no Kaggle | [Instalação](training/noregretsrvc/installation.md) · [Utilização](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Histórico](training/noregretsrvc/version-history.md) |
+| **NoRegretsRVC** | Configuração de fluxos Applio para treino e inferência | Beta 0.3.0 · Estúdio local e ambiente Applio no Kaggle | [Instalação](training/noregretsrvc/installation.md) · [Utilização](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Histórico](training/noregretsrvc/version-history.md) |
 | **RVC Model Merger** | Utilitário para combinar modelos RVC `.pth` | Utilitário offline | [Utilização](rvc-model-merger/usage.md) |
 
 ### Legado / Desaconselhadas

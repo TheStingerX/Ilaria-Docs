@@ -1,6 +1,6 @@
 # NoRegretsRVC · Utilização
 
-O NoRegretsRVC Beta 0.1.0 prepara fluxos Applio numa interface web e gera notebooks.
+O NoRegretsRVC Beta 0.3.0 prepara fluxos Applio numa interface web e gera notebooks.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -14,9 +14,15 @@ Usa a interface para preparar definições. Executa o treino ou a conversão num
 
 Training tem quatro passos: configuração, preparação dos dados, extração de características e treino. O Kaggle acrescenta exportação de `.pth` e `.index`. Samples permite filas, definições por excerto, transposição, limpeza no browser e seis exemplos de 32 kHz. Models gere pretrains, Voice Blender combina modelos e o TTS usa Edge. Confirma de ouvido as sugestões de checkpoints de Diagnostics.
 
-## Treino e diagnóstico na 0.1.0
+## Treino e diagnóstico na 0.3.0
 
-A normalização aponta para −20 LUFS por predefinição e a frequência continua em 32 kHz. Foram adicionados EMA, perda Mel com janelas 512/1024/2048, clipping de gradientes e ajustes ao FAISS `nprobe`. Confirma checkpoints por audição.
+FP16 passa a ser a predefinição. As referências ao clipping de gradientes saem da interface. A normalização em dois passos usa −23 LUFS e um teto de −1,0 dBTP. O pré-processamento, a extração e as transferências mostram o progresso.
+
+A exportação de recuperação preserva a configuração do `.pth`. As falhas a zero épocas são detetadas. A interface volta a ligar-se ao atualizar e bloqueia reinícios e atualizações durante o treino.
+
+O Localtunnel aguarda pelo Streamlit e os recursos em falta voltam a ser pedidos. A área de trabalho tem 1060 px, Step 3 tem quatro grupos e as 12 vozes ficam numa secção recolhível.
+
+O Kaggle carrega ficheiros legíveis do GitHub, sincroniza épocas e verifica RMVPE e ContentVec. O inspetor lê o checkpoint e mostra a confiança. Proposed Apply sugere um ajuste para 155 Hz. Há WAV e vozes Edge britânicas, seleção automática do índice e numeração de duplicados.
 
 O botão chama-se **Restart NoRegretsRVC**. Os campos numéricos sincronizam os controlos e os nomes antigos deixam de ser sugeridos.
 

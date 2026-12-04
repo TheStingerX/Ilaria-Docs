@@ -1,8 +1,10 @@
 # NoRegretsRVC · Cloud
 
-NoRegretsRVC Beta 0.1.0 prepara flujos de Applio desde una interfaz web y genera notebooks.
+NoRegretsRVC Beta 0.3.0 prepara flujos de Applio desde una interfaz web y genera notebooks.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
+
+Elige Localtunnel, Horizon, Ngrok o Kaggle Inline (No Tunnel). En 0.3.0 Localtunnel espera a Streamlit. Su confirmación de IP pertenece al servicio gratuito. Horizon y Ngrok no la muestran.
 
 ## Kaggle
 

@@ -1,6 +1,6 @@
 # NoRegretsRVC · Utilisation
 
-NoRegretsRVC Beta 0.1.0 prépare des flux Applio via une interface web et génère des notebooks.
+NoRegretsRVC Beta 0.3.0 prépare des flux Applio via une interface web et génère des notebooks.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -14,9 +14,15 @@ L’interface prépare les réglages. Faites l’entraînement ou la conversion 
 
 Training propose quatre étapes: configuration, préparation des données, extraction de caractéristiques et entraînement. Kaggle ajoute l’export `.pth` et `.index`. Samples propose les files d’attente, réglages par clip, transposition, nettoyage dans le navigateur et six extraits à 32 kHz. Models gère les préentraînements, Voice Blender fusionne les voix et TTS utilise Edge. Vérifiez à l’écoute les suggestions de checkpoints de Diagnostics.
 
-## Entraînement et diagnostic en 0.1.0
+## Entraînement et diagnostic en 0.3.0
 
-La normalisation cible −20 LUFS par défaut et la fréquence reste à 32 kHz. EMA, perte Mel avec des fenêtres 512/1024/2048, écrêtage des gradients et réglage de FAISS `nprobe` sont ajoutés. Vérifiez les checkpoints à l’écoute.
+FP16 devient la précision par défaut. Les références à l’écrêtage des gradients disparaissent de l’interface. La normalisation en deux passes vise −23 LUFS avec un plafond de −1,0 dBTP. Le prétraitement, l’extraction et les téléchargements affichent une progression.
+
+L’export de secours conserve la configuration du `.pth`. Les échecs à zéro époque sont détectés. L’interface se reconnecte après actualisation et bloque les redémarrages et mises à jour pendant l’entraînement.
+
+Localtunnel attend Streamlit et les ressources manquantes sont rechargées. L’espace de travail mesure 1060 px, Step 3 se répartit en quatre groupes et les 12 voix sont dans un panneau repliable.
+
+Kaggle lit les fichiers GitHub, synchronise les époques et vérifie RMVPE et ContentVec. L’inspecteur lit le checkpoint et affiche la confiance. Proposed Apply propose un décalage vers 155 Hz. Des WAV et voix Edge britanniques, la sélection automatique de l’index et la numérotation des doublons sont ajoutés.
 
 Le redémarrage s’appelle **Restart NoRegretsRVC**. Les champs numériques synchronisent les curseurs et les noms précédents ne sont plus suggérés.
 

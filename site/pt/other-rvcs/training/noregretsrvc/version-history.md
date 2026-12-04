@@ -1,6 +1,24 @@
 # NoRegretsRVC · Histórico de versões
 
-> **Última versão** · [Beta 0.1.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.1.0)
+> **Última versão** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+
+## Beta 0.3.0
+
+FP16 passa a ser a predefinição. As referências ao clipping de gradientes saem da interface. A normalização em dois passos usa −23 LUFS e um teto de −1,0 dBTP. O pré-processamento, a extração e as transferências mostram o progresso.
+
+A exportação de recuperação preserva a configuração do `.pth`. As falhas a zero épocas são detetadas. A interface volta a ligar-se ao atualizar e bloqueia reinícios e atualizações durante o treino.
+
+O Localtunnel aguarda pelo Streamlit e os recursos em falta voltam a ser pedidos. A área de trabalho tem 1060 px, Step 3 tem quatro grupos e as 12 vozes ficam numa secção recolhível.
+
+[GitHub · Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+
+## Beta 0.2.0
+
+A estimativa exclui o aquecimento da GPU e inclui as gravações. A versão documenta Mel multiescala (512/1024/2048), EMA 0,999, norma máxima 50 e −23 LUFS. Melhoram o diagnóstico, a preservação da respiração e a recuperação FAISS.
+
+O Kaggle carrega ficheiros legíveis do GitHub, sincroniza épocas e verifica RMVPE e ContentVec. O inspetor lê o checkpoint e mostra a confiança. Proposed Apply sugere um ajuste para 155 Hz. Há WAV e vozes Edge britânicas, seleção automática do índice e numeração de duplicados.
+
+[GitHub · Beta 0.2.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0)
 
 ## Beta 0.1.0
 

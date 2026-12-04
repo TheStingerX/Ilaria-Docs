@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849706819657">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849707291376">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="NoRegretsRVC · Version history">
-    <meta name="description" content="Latest release · Beta 0.1.0">
+    <meta name="description" content="Latest release · Beta 0.3.0">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849706819657" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849707291376" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849706819657" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849707291376" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849706819657" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849707291376" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="Latest release · Beta 0.1.0">
+    <meta property="og:description" content="Latest release · Beta 0.3.0">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="Latest release · Beta 0.1.0">
+    <meta name="twitter:description" content="Latest release · Beta 0.3.0">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/">
@@ -176,8 +176,17 @@
                 <!-- Page content  -->
 <h1 id="noregretsrvc--version-history">NoRegretsRVC · Version history</h1>
 <blockquote>
-<p><strong>Latest release</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.1.0">Beta 0.1.0</a></p>
+<p><strong>Latest release</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0">Beta 0.3.0</a></p>
 </blockquote>
+<h2 id="beta-030">Beta 0.3.0</h2>
+<p><strong>Training.</strong> FP16 is the default. The release removes gradient-clipping references from the interface and diagnostics. Normalization uses two-stage gated LUFS measurement at −23 LUFS with a −1.0 dBTP ceiling. Preprocessing, feature extraction and pretrained downloads show progress.</p>
+<p><strong>Recovery.</strong> The rescue exporter checks the extraction function and preserves the required model configuration. Zero-epoch crashes and non-zero exits show failure. The WebUI reconnects to active jobs after refresh and blocks restart or update while training.</p>
+<p><strong>Kaggle and interface.</strong> Localtunnel waits for Streamlit and retries missing assets. The workspace is centered at 1060 px, Step 3 has four groups and 12 quick picks are in a drawer.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0">GitHub · Beta 0.3.0</a></p>
+<h2 id="beta-020">Beta 0.2.0</h2>
+<p><strong>Training.</strong> ETA excludes GPU warmup and includes checkpoint saves. Progress hides at completion. The release documents multiscale Mel (512/1024/2048), EMA 0.999, gradient norm limit 50 and −23 LUFS. Diagnostics cover saturation, Mel/KL/feature matching losses, G/D balance, clipping and EMA. Audio cleanup aims to preserve breaths and improve FAISS retrieval.</p>
+<p><strong>Kaggle and samples.</strong> Notebook files load from GitHub with Localtunnel, Horizon, Ngrok or Kaggle Inline. Epoch counts are synchronized. RMVPE and ContentVec are checked and repaired. Live Monitor can copy errors. The model inspector reports dataset, batch, epochs, steps and pretrain with individual confidence. Proposed Apply uses measured F0 to suggest a shift toward 155 Hz. Six UK WAVs and five UK Edge voices join the samples. Matching indexes are selected automatically and outputs use ModelName-SampleName with duplicate numbering.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0">GitHub · Beta 0.2.0</a></p>
 <h2 id="beta-010">Beta 0.1.0</h2>
 <p>Adds generator EMA, multi-scale Mel loss (512, 1024 and 2048), gradient clipping and FAISS <code translate="no" v-pre>nprobe</code> tuning. Dataset normalization defaults to −20 LUFS. The default sample rate remains 32 kHz.</p>
 <p>Removes the single-GPU Applio parity toggle. With Dual T4, per-GPU batches of 2 and 4 give effective batches of 4 and 8. ETA filtering, epoch totals and duplicate save markers are fixed. The dataset path stays blank when no dataset is detected.</p>
@@ -219,7 +228,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-28T01:53:19.000Z">28/11/2026 · 02:53</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-04T13:46:54.000Z">04/12/2026 · 14:46</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

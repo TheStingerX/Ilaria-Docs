@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849706861410">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849707332296">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="NoRegretsRVC · Versionsverlauf">
-    <meta name="description" content="Neueste Version · Beta 0.1.0">
+    <meta name="description" content="Neueste Version · Beta 0.3.0">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/de/ilaria-rvc/noregretsrvc/version-history/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849706861410" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849707332296" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849706861410" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849707332296" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849706861410" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849707332296" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="de_DE">
-    <meta property="og:description" content="Neueste Version · Beta 0.1.0">
+    <meta property="og:description" content="Neueste Version · Beta 0.3.0">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria und Mario spielen auf Handheld-Konsolen vor einem dunkelvioletten Hintergrund">
-    <meta name="twitter:description" content="Neueste Version · Beta 0.1.0">
+    <meta name="twitter:description" content="Neueste Version · Beta 0.3.0">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria und Mario spielen auf Handheld-Konsolen vor einem dunkelvioletten Hintergrund">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/">
@@ -177,8 +177,17 @@
                 <!-- Page content  -->
 <span id="noregretsrvc--version-history" class="docs-anchor"></span><h1 id="noregretsrvc--versionsverlauf">NoRegretsRVC · Versionsverlauf</h1>
 <blockquote>
-<p><strong>Neueste Version</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.1.0">Beta 0.1.0</a></p>
+<p><strong>Neueste Version</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0">Beta 0.3.0</a></p>
 </blockquote>
+<h2 id="beta-030">Beta 0.3.0</h2>
+<p>FP16 ist Standard. Hinweise zum Gradient Clipping werden aus der Oberfläche entfernt. Die zweistufige Normalisierung nutzt −23 LUFS und eine True-Peak-Grenze von −1,0 dBTP. Vorverarbeitung, Merkmalsextraktion und Downloads zeigen den Fortschritt.</p>
+<p>Der Notexport behält die Konfiguration der <code translate="no" v-pre>.pth</code> bei. Fehler bei null Epochen werden erkannt. Die Oberfläche verbindet sich nach dem Neuladen erneut und blockiert Neustarts und Updates während des Trainings.</p>
+<p>Localtunnel wartet auf Streamlit und fehlende Ressourcen werden erneut geladen. Der Arbeitsbereich ist 1060 px breit, Step 3 hat vier Gruppen und zwölf Teststimmen sind einklappbar.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0">GitHub · Beta 0.3.0</a></p>
+<h2 id="beta-020">Beta 0.2.0</h2>
+<p>Die Zeitprognose überspringt das GPU-Aufwärmen und berücksichtigt Speichervorgänge. Dokumentiert sind Mel-Skalen 512/1024/2048, EMA 0,999, maximale Gradientennorm 50 und −23 LUFS. Diagnose, Atemerhalt und FAISS-Suche wurden verbessert.</p>
+<p>Kaggle lädt lesbare GitHub-Dateien, synchronisiert Epochen und prüft RMVPE und ContentVec. Der Inspektor liest den Checkpoint und zeigt Konfidenzwerte. Proposed Apply schlägt eine Anpassung in Richtung 155 Hz vor. Neu sind britische WAVs und Edge-Stimmen, automatische Indexwahl und nummerierte Duplikate.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0">GitHub · Beta 0.2.0</a></p>
 <h2 id="beta-010">Beta 0.1.0</h2>
 <p>Ergänzt Generator-EMA, mehrskaligen Mel-Verlust (512, 1024 und 2048), Gradient Clipping und FAISS-<code translate="no" v-pre>nprobe</code>-Anpassung. Normalisierung auf −20 LUFS, Standardabtastrate 32 kHz.</p>
 <p>Entfernt den Applio-Paritätsschalter. Auf zwei T4 entsprechen Batchgrößen von 2 und 4 pro GPU effektiv 4 und 8. Korrigiert ETA, Epochenzahl und doppelte Speichermarker. Ohne Datensatz bleibt der Pfad leer.</p>
@@ -220,7 +229,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-28T01:53:19.000Z">28/11/2026 · 02:53</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-04T13:46:54.000Z">04/12/2026 · 14:46</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
