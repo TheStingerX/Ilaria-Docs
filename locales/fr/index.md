@@ -40,6 +40,11 @@ Si votre ordinateur ne dispose pas d’une carte NVIDIA adaptée, vous pouvez ut
 
 </div>
 
+## Outils pour images et GIF
+
+- [**Ilaria Image Upscaler**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Agrandissez des photos, des images d’anime et des illustrations en local sous Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler)
+- [**Ilaria GIF Maker**](non-rvc/visual-tools/ilaria-gif-maker/installation.md) · Convertissez des vidéos en GIF, modifiez les animations et réduisez la taille des fichiers. [GitHub](https://github.com/TheStingerX/Ilaria-Gif-Maker)
+
 ## Commencez par votre configuration
 
 ### Windows avec un GPU NVIDIA

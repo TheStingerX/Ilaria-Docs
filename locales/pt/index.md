@@ -40,6 +40,11 @@ Se o teu computador não tiver uma GPU NVIDIA adequada, podes usar o Ilaria RVC 
 
 </div>
 
+## Ferramentas para imagens e GIF
+
+- [**Ilaria Image Upscaler**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Amplia fotografias, anime e ilustrações localmente no Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler)
+- [**Ilaria GIF Maker**](non-rvc/visual-tools/ilaria-gif-maker/installation.md) · Converte vídeos em GIF, edita animações e reduz o tamanho dos ficheiros. [GitHub](https://github.com/TheStingerX/Ilaria-Gif-Maker)
+
 ## Comece com sua configuração
 
 ### Windows com GPU NVIDIA

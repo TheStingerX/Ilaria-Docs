@@ -40,6 +40,11 @@ Se il tuo computer non ha una GPU NVIDIA adatta, puoi usare Ilaria RVC su Kaggle
 
 </div>
 
+## Strumenti per immagini e GIF
+
+- [**Ilaria Image Upscaler**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Ingrandisci foto, anime e illustrazioni in locale su Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler)
+- [**Ilaria GIF Maker**](non-rvc/visual-tools/ilaria-gif-maker/installation.md) · Converti video in GIF, modifica le animazioni e riduci il peso dei file. [GitHub](https://github.com/TheStingerX/Ilaria-Gif-Maker)
+
 ## Inizia con la configurazione
 
 ### Windows con una GPU NVIDIA
