@@ -7,7 +7,7 @@ permalink: /ilaria-rvc/noregretsrvc/usage/
 
 # NoRegretsRVC · Uso
 
-NoRegretsRVC Beta 0.1.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook. L’installazione locale avvia lo studio nel browser.
+NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook. L’installazione locale avvia lo studio nel browser.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -33,9 +33,15 @@ In **Models** puoi accodare pretrain personalizzati nel Boot Manifest. Il gestor
 
 **Diagnostics** può leggere le metriche live di Kaggle o importare `.ipynb`, `.log` e `.txt`. Mostra l’andamento della Mel loss e analizza divergenza KL, feature matching, equilibrio del discriminatore, stabilità dei gradienti e variazioni verso fine training. Le percentuali di rischio e i checkpoint suggeriti sono stime. Ascolta la stessa clip con checkpoint diversi prima di scegliere. Nelle impostazioni trovi FP32 come valore iniziale, le modalità RMVPE High Register `true_pitch` e `fold` con limite F0 da 1000 a 2000 Hz e dieci lingue per l’interfaccia, tra cui l’arabo con layout da destra a sinistra.
 
-## Training e diagnostica nella 0.1.0
+## Training e diagnostica nella 0.3.0
 
-La normalizzazione del dataset punta a −20 LUFS per impostazione predefinita. Il sample rate predefinito resta 32 kHz. La media mobile EMA stabilizza i pesi del generatore, la Mel loss multiscala usa finestre FFT di 512, 1024 e 2048 campioni e il clipping dei gradienti limita gli aggiornamenti troppo grandi. La release ritocca `nprobe` di FAISS e monitora le nuove metriche. Verifica all’ascolto i checkpoint suggeriti.
+**Training.** FP16 è la precisione predefinita. I riferimenti al clipping dei gradienti sono stati rimossi dall’interfaccia e dalla diagnostica. La normalizzazione misura il loudness in due passaggi secondo ITU-R BS.1770, punta a −23 LUFS e applica un limite true peak di −1,0 dBTP. Preprocessing, estrazione e download dei pretrained mostrano l’avanzamento.
+
+**Recupero.** L’esportazione di emergenza controlla la firma di `extract_model`, associa le iterazioni e mantiene la configurazione richiesta dal `.pth`. Gli errori e le interruzioni a zero epoche vengono indicati come fallimenti. La WebUI si ricollega al training al refresh e blocca aggiornamenti e riavvii durante il lavoro.
+
+**Kaggle e interfaccia.** Localtunnel aspetta che Streamlit risponda e la WebUI riprova a caricare le risorse mancanti. Lo spazio di lavoro è centrato a 1060 px, Step 3 ha quattro gruppi e le 12 voci di prova sono in un pannello richiudibile.
+
+**Kaggle e campioni.** Il notebook scarica file leggibili da GitHub e offre Localtunnel, Horizon, Ngrok o Kaggle Inline. Le epoche sono sincronizzate, RMVPE e ContentVec vengono verificati e riparati e il Live Monitor permette di copiare gli errori. L’ispettore legge dataset, batch, epoche, step e pretrain dal checkpoint e mostra la confidenza per ciascuna voce. Proposed Apply suggerisce un cambio di semitoni verso 155 Hz a partire dall’F0 rilevata. Ci sono sei WAV britannici e cinque voci Edge UK. L’indice abbinato viene selezionato automaticamente e i file usano ModelName-SampleName, con numeri per i duplicati.
 
 In Settings il comando si chiama **Restart NoRegretsRVC**. I campi numerici aggiornano i cursori mentre scrivi. I nomi dei vecchi esperimenti non sono più suggeriti automaticamente.
 

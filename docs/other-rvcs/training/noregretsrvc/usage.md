@@ -7,7 +7,7 @@ permalink: /ilaria-rvc/noregretsrvc/usage/
 
 # NoRegretsRVC · Usage
 
-NoRegretsRVC Beta 0.1.0 is an independent web studio for configuring Applio workflows. This checkout provides the interface and notebook generator. The local setup runs the studio in your browser.
+NoRegretsRVC Beta 0.3.0 is an independent web studio for configuring Applio workflows. This checkout provides the interface and notebook generator. The local setup runs the studio in your browser.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -33,9 +33,15 @@ The Models workspace can queue custom pretrains through the Boot Manifest. It re
 
 Diagnostics can read live Kaggle metrics or imported `.ipynb`, `.log` and `.txt` files. It charts Mel loss and analyzes KL divergence, feature matching, discriminator balance, gradient stability and changes near the end of training. Risk meters and suggested checkpoints are heuristics. Listen to the same test audio across checkpoints before choosing one. Settings also provide FP32 by default, RMVPE high-register modes `true_pitch` and `fold` with a 1000–2000 Hz F0 ceiling, and ten UI languages including Arabic with right-to-left layout.
 
-## Training and diagnostics in 0.1.0
+## Training and diagnostics in 0.3.0
 
-Dataset normalization targets −20 LUFS by default. The default sample rate remains 32 kHz. Generator EMA smooths weight averages, multi-scale Mel loss uses FFT windows of 512, 1024 and 2048, and gradient clipping limits large updates. The release also tunes FAISS `nprobe` and tracks the new training metrics. Checkpoint suggestions still need listening tests.
+**Training.** FP16 is the default. The release removes gradient-clipping references from the interface and diagnostics. Normalization uses two-stage gated LUFS measurement at −23 LUFS with a −1.0 dBTP ceiling. Preprocessing, feature extraction and pretrained downloads show progress.
+
+**Recovery.** The rescue exporter checks the extraction function and preserves the required model configuration. Zero-epoch crashes and non-zero exits show failure. The WebUI reconnects to active jobs after refresh and blocks restart or update while training.
+
+**Kaggle and interface.** Localtunnel waits for Streamlit and retries missing assets. The workspace is centered at 1060 px, Step 3 has four groups and 12 quick picks are in a drawer.
+
+**Kaggle and samples.** Notebook files load from GitHub with Localtunnel, Horizon, Ngrok or Kaggle Inline. Epoch counts are synchronized. RMVPE and ContentVec are checked and repaired. Live Monitor can copy errors. The model inspector reports dataset, batch, epochs, steps and pretrain with individual confidence. Proposed Apply uses measured F0 to suggest a shift toward 155 Hz. Six UK WAVs and five UK Edge voices join the samples. Matching indexes are selected automatically and outputs use ModelName-SampleName with duplicate numbering.
 
 Settings now calls the restart action **Restart NoRegretsRVC**. Numeric inputs update paired sliders as you type, and model names are no longer suggested from previous runs.
 

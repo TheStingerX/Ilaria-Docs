@@ -7,7 +7,25 @@ permalink: /ilaria-rvc/noregretsrvc/version-history/
 
 # NoRegretsRVC · Historial de versiones
 
-> **Última versión** · [Beta 0.1.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.1.0)
+> **Última versión** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+
+## Beta 0.3.0
+
+FP16 es el valor predeterminado. La interfaz elimina referencias al recorte de gradientes. La normalización en dos etapas usa −23 LUFS y limita el pico real a −1,0 dBTP. Hay indicadores de progreso para preparación, extracción y descarga.
+
+El exportador de rescate conserva la configuración del `.pth`. Los fallos a cero épocas se detectan. La interfaz se reconecta al actualizar y bloquea reinicios y actualizaciones durante el entrenamiento.
+
+Localtunnel espera a Streamlit y reintenta recursos. El espacio de trabajo mide 1060 px, Step 3 tiene cuatro grupos y las 12 voces de prueba están en un panel plegable.
+
+[GitHub · Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+
+## Beta 0.2.0
+
+La ETA excluye el calentamiento GPU e incluye los guardados. Se documentan Mel multiescala (512/1024/2048), EMA 0,999, norma máxima 50 y −23 LUFS. Mejoran el diagnóstico, la conservación de respiraciones y la recuperación FAISS.
+
+Kaggle descarga archivos legibles de GitHub, sincroniza épocas y comprueba RMVPE y ContentVec. El inspector lee datos del checkpoint y muestra confianza. Proposed Apply sugiere un ajuste hacia 155 Hz. Se añaden WAV y voces Edge británicas, selección automática del índice y nombres numerados para duplicados.
+
+[GitHub · Beta 0.2.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.2.0)
 
 ## Beta 0.1.0
 

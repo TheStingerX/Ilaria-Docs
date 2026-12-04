@@ -7,9 +7,11 @@ permalink: /ilaria-rvc/noregretsrvc/cloud/
 
 # NoRegretsRVC · Cloud
 
-NoRegretsRVC Beta 0.1.0 is an independent web studio for configuring Applio workflows. This checkout provides the interface and notebook generator. The local setup runs the studio in your browser.
+NoRegretsRVC Beta 0.3.0 is an independent web studio for configuring Applio workflows. This checkout provides the interface and notebook generator. The local setup runs the studio in your browser.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
+
+Choose Localtunnel, Horizon, Ngrok or Kaggle Inline (No Tunnel) in the notebook. In 0.3.0 the Localtunnel link waits for Streamlit to respond. Its IP confirmation screen belongs to the free tunnel service. Horizon and Ngrok do not show that screen.
 
 ## Kaggle
 

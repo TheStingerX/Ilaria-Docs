@@ -59,7 +59,7 @@ Per i file, confronta lo stesso campione allo stesso volume. Per il tempo reale,
 | **RVC WebUI (Mainline - Original RVC)** | Training e inferenza da file originali (+ launcher live separato) | NVIDIA CUDA, CPU / DirectML | [Installazione](training/mainline/installation.md) · [Inferenza](training/mainline/inference.md) · [Training](training/mainline/training.md) |
 | **Redpanda-vc** | Training, inferenza da file e tempo reale per RVC + Causal Voice Changer | NVIDIA CUDA / CPU (Desktop e WebUI) | [Primo avvio](training/redpanda/first-run.md) · [Inferenza](training/redpanda/inference.md) · [Training](training/redpanda/training.md) |
 | **AICoverMaker** | Fork di Applio per cover, separazione e conversione vocale | — | [Installazione](training/aicovermaker/installation.md) · [Prima cover](training/aicovermaker/usage.md) |
-| **NoRegretsRVC** | Configurazione di workflow Applio per training e inferenza da file | Beta 0.1.0 · Studio locale e runtime Applio su Kaggle | [Installazione](training/noregretsrvc/installation.md) · [Uso](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Cronologia](training/noregretsrvc/version-history.md) |
+| **NoRegretsRVC** | Configurazione di workflow Applio per training e inferenza da file | Beta 0.3.0 · Studio locale e runtime Applio su Kaggle | [Installazione](training/noregretsrvc/installation.md) · [Uso](training/noregretsrvc/usage.md) · [Cloud](training/noregretsrvc/cloud.md) · [Cronologia](training/noregretsrvc/version-history.md) |
 | **RVC Model Merger** | Utilità di unione per modelli RVC `.pth` | Utilità offline | [Uso](rvc-model-merger/usage.md) |
 
 ### Legacy / Sconsigliate

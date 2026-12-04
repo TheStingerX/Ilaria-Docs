@@ -7,7 +7,7 @@ permalink: /ilaria-rvc/noregretsrvc/usage/
 
 # NoRegretsRVC · Uso
 
-NoRegretsRVC Beta 0.1.0 prepara flujos de Applio desde una interfaz web y genera notebooks.
+NoRegretsRVC Beta 0.3.0 prepara flujos de Applio desde una interfaz web y genera notebooks.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -21,9 +21,15 @@ Usa el estudio para preparar ajustes. Ejecuta el entrenamiento o la conversión 
 
 Training organiza cuatro pasos: configuración, preparación de datos, extracción de características y entrenamiento. Kaggle añade la exportación de `.pth` e `.index`. Samples admite colas y ajustes por clip, transposición, limpieza en el navegador y seis ejemplos de 32 kHz. Models gestiona pretrains, Voice Blender fusiona voces y TTS convierte resultados de Edge. Diagnostics muestra métricas y sugerencias de checkpoints que conviene comprobar escuchando.
 
-## Entrenamiento y diagnóstico en 0.1.0
+## Entrenamiento y diagnóstico en 0.3.0
 
-La normalización predeterminada apunta a −20 LUFS y la frecuencia sigue en 32 kHz. Se añaden EMA, pérdida Mel con ventanas 512/1024/2048, recorte de gradientes y ajustes de FAISS `nprobe`. Comprueba los checkpoints escuchándolos.
+FP16 es el valor predeterminado. La interfaz elimina referencias al recorte de gradientes. La normalización en dos etapas usa −23 LUFS y limita el pico real a −1,0 dBTP. Hay indicadores de progreso para preparación, extracción y descarga.
+
+El exportador de rescate conserva la configuración del `.pth`. Los fallos a cero épocas se detectan. La interfaz se reconecta al actualizar y bloquea reinicios y actualizaciones durante el entrenamiento.
+
+Localtunnel espera a Streamlit y reintenta recursos. El espacio de trabajo mide 1060 px, Step 3 tiene cuatro grupos y las 12 voces de prueba están en un panel plegable.
+
+Kaggle descarga archivos legibles de GitHub, sincroniza épocas y comprueba RMVPE y ContentVec. El inspector lee datos del checkpoint y muestra confianza. Proposed Apply sugiere un ajuste hacia 155 Hz. Se añaden WAV y voces Edge británicas, selección automática del índice y nombres numerados para duplicados.
 
 La acción de reinicio se llama **Restart NoRegretsRVC**. Los campos numéricos sincronizan los controles y se desactiva la sugerencia de nombres anteriores.
 
