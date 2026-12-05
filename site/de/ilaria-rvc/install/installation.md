@@ -1,18 +1,22 @@
 # Installation und Updates
 
-> **[Ilaria RVC 2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md)** · Das vollständige Windows-Paket ist Version 2.4.7. Aktualisiere von 2.4.2–2.5.0 über **Other → Update Ilaria RVC → Check for updates → Download and restart**. Das Update-ZIP enthält weder die Laufzeit noch die Modellgewichte. [Windows-Update als ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Die native App enthält Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard und System. F11 schaltet Vollbild um. Wähle den Index ausdrücklich aus.
+
+> **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Entpacke das 5,14-GB-ZIP in einen neuen Ordner und starte `Ilaria RVC.exe`. Für die klassische WebUI nutze `app/ILARIA_RVC.bat` oder `app/ILARIA_RVC_LOGS.bat`. Kopiere Stimmenordner nach `models/`. Enthalten sind Python 3.10, PyTorch 2.10, CUDA 12.8 und Trainingsressourcen.
 
 > [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) · Die AMD Preview ist ein separates Paket der Version 2.5.1 für kompatible Radeon-GPUs unter Windows 11 mit WSL2 oder nativem Ubuntu 22.04. Sie verwendet Python 3.10, PyTorch 2.6.0 und ROCm 6.4.2. Paket und Launcher wurden geprüft. Vollständiges Training, Wiederaufnahme und Sprachkonvertierung auf Radeon müssen noch validiert werden.
 
 [GitHub](https://github.com/TheStingerX/Ilaria-RVC) · [Hugging Face](https://huggingface.co/TheStinger/Ilaria_RVC)
 
-[Ilaria RVC 2.4.7 für Windows herunterladen (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
-## Installieren Sie das Windows-Paket
+## Ältere Pakete der 2.x-Reihe
+
+### Installieren Sie das Windows-Paket
 
 Laden Sie den unterstützten NVIDIA-Build von [Hugging Face](https://huggingface.co/TheStinger/Ilaria_RVC)] herunter. Extrahieren Sie das gesamte Archiv in einen beschreibbaren lokalen Ordner und führen Sie dort `RUN_ILARIA_RVC.bat` aus. Der Launcher und die gebündelte Laufzeit müssen zusammen bleiben. Wenn sich kein Browser-Tab öffnet, versuchen Sie es mit `http://127.0.0.1:6969` auf demselben PC.
 
-### Warum du PyTorch nicht manuell aktualisieren solltest
+#### Warum du PyTorch nicht manuell aktualisieren solltest
 
 Ilaria RVC enthält eine getestete Kombination aus **PyTorch (2.10.0)**, **CUDA (12.8 oder 12.6)**, `torchaudio`, `torchvision`, `faiss` und Audio-Paketen. Führe **kein** manuelles `pip install --upgrade torch` aus:
 
@@ -20,11 +24,11 @@ Ilaria RVC enthält eine getestete Kombination aus **PyTorch (2.10.0)**, **CUDA 
 - Neuere Builds können ältere GPUs (Maxwell, Pascal, Volta) ausschließen oder UnpicklingError auslösen.
 - Warte immer auf ein offizielles Ilaria-RVC-Update statt die portable Laufzeit manuell zu ändern.
 
-## Vor dem ersten Start
+### Vor dem ersten Start
 
 Die vollständige Windows-ZIP-Datei ist etwa 5,00 GB groß. Lassen Sie Platz für das Archiv und die extrahierten Dateien. Extrahieren Sie es in einen neuen lokalen Ordner, in den Sie Dateien schreiben können. Halten Sie Launcher, Laufzeit und Assets zusammen. ContentVec und RMVPE sind enthalten. Optionale Encoder sind unter **Andere → Embedder herunterladen** verfügbar.
 
-## Welche CUDA-Laufzeit wird Ilaria RVC verwenden?
+### Welche CUDA-Laufzeit wird Ilaria RVC verwenden?
 
 Öffnen Sie **Task-Manager → Leistung → GPU** und lesen Sie den genauen Modellnamen. Vergleichen Sie es mit der [GPU-Kompatibilitätstabelle](gpu-compatibility.md). Die folgende CUDA-Version bezieht sich auf die PyTorch-Umgebung, die die App verwendet. Der NVIDIA-Treiber ist eine separate Systemkomponente und muss diese Umgebung unterstützen.
 
@@ -36,7 +40,7 @@ Die vollständige Windows-ZIP-Datei ist etwa 5,00 GB groß. Lassen Sie Platz fü
 
 Wenn Sie mehr als eine GPU haben, lesen Sie das Launcher-Protokoll, um zu sehen, welche Laufzeit tatsächlich gestartet wurde. Der oben beschriebene CUDA 12.6-Pfad gilt, wenn alle NVIDIA-GPUs im PC aus den älteren Familien stammen.
 
-## Überprüfen Sie, ob die App korrekt gestartet wurde
+### Überprüfen Sie, ob die App korrekt gestartet wurde
 
 1. Führen Sie `RUN_ILARIA_RVC.bat` aus dem extrahierten Ordner aus. Warten Sie, bis sich die Schnittstelle öffnet. Wenn die Legacy-Runtime heruntergeladen wird, prüfen Sie `cu126-runtime-install.log` auf den Fortschritt.
 2. Wenn das Fenster geschlossen oder die Schnittstelle nie geöffnet wird, führen Sie `RUN_ILARIA_RVC_LOGS.bat` aus und überprüfen Sie den ersten Fehler. Überprüfen Sie, ob die GPU, der Treiber, der Zugriff auf den Download oder der freie Speicherplatz erwähnt werden. Eine leere Browserseite kann auf einen Launcher-Fehler zurückzuführen sein.
@@ -44,7 +48,7 @@ Wenn Sie mehr als eine GPU haben, lesen Sie das Launcher-Protokoll, um zu sehen,
 
 Die Rechen- und Backpropagation-Tests sowie das Laden von ContentVec wurden auf einer RTX 4070 überprüft. Die Kompatibilität mit anderen Karten wird von deren Architektur und Laufzeitauswahl erwartet und kann nicht von Modell zu Modell garantiert werden.
 
-## Update auf 2.4.7
+### Update auf 2.4.7
 
 Lade das vollständige ZIP (`ILARIA_RVC-2.4.7.zip`) herunter, entpacke es in einen neuen Ordner und starte `RUN_ILARIA_RVC.bat`.
 
@@ -52,6 +56,6 @@ Behalte die alte Installation als Sicherung. Kopiere Modelle nach models/, Daten
 
 [Kompatible GPUs](gpu-compatibility.md)
 
-### Update von 2.4.2 - 2.4.8
+#### Update von 2.4.2 - 2.4.8
 
 Wenn du bereits **2.4.2** bis **2.4.8** verwendest, öffne **Other → Update Ilaria RVC → Check for updates** und wähle **Download and restart**. Von **2.4.0** oder **2.4.1** aktualisiere zuerst auf **2.4.2** oder entpacke das vollständige **2.4.7**-ZIP.

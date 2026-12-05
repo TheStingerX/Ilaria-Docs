@@ -1,22 +1,26 @@
 # Installation and updates
 
-> **[Ilaria RVC 2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md)** · The full Windows package is 2.4.7. To update from 2.4.2–2.5.0, use **Other → Update Ilaria RVC → Check for updates → Download and restart**. The update ZIP excludes the runtime and model weights. [Windows update ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · The native Windows app has dedicated Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard and System pages. Press F11 for full screen. Select the index explicitly. The System console shows startup and training preparation logs.
+
+> **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Extract the 5.14 GB ZIP into a new folder and run `Ilaria RVC.exe`. For the classic Web UI, run `app/ILARIA_RVC.bat` or `app/ILARIA_RVC_LOGS.bat`. Copy existing voice folders into `models/`. The package includes Python 3.10, PyTorch 2.10, CUDA 12.8 and base training assets.
 
 > [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) · The AMD Preview is a separate 2.5.1 build for compatible Radeon GPUs. It runs on Windows 11 through WSL2 with Ubuntu 22.04 or on native Ubuntu 22.04. It uses Python 3.10, PyTorch 2.6.0 and ROCm 6.4.2. The package and launcher have been checked. Full training, checkpoint resume and end-to-end voice conversion still need validation on Radeon hardware.
 
 [GitHub](https://github.com/TheStingerX/Ilaria-RVC) · [Hugging Face](https://huggingface.co/TheStinger/Ilaria_RVC)
 
-[Download Ilaria RVC 2.4.7 for Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
-## Install the Windows package
+## Older 2.x packages
+
+### Install the Windows package
 
 Download the supported NVIDIA build from [Hugging Face](https://huggingface.co/TheStinger/Ilaria_RVC). Extract the whole archive into a writable local folder and run `RUN_ILARIA_RVC.bat` there. The launcher and bundled runtime must stay together. If no browser tab opens, try `http://127.0.0.1:6969` on the same PC.
 
-## Before the first launch
+### Before the first launch
 
 The full Windows ZIP is about 5.00 GB. Allow room for both the archive and the extracted files. Extract it to a new local folder where you can write files. Keep the launcher, runtime and assets together. ContentVec and RMVPE are included. Optional encoders are available under **Other → Download embedders**.
 
-## Which CUDA runtime will Ilaria RVC use?
+### Which CUDA runtime will Ilaria RVC use?
 
 Open **Task Manager → Performance → GPU** and read the exact model name. Compare it with the [GPU compatibility table](gpu-compatibility.md). The CUDA version below refers to the PyTorch environment the app uses. The NVIDIA driver is a separate system component and must support that environment.
 
@@ -28,7 +32,7 @@ Open **Task Manager → Performance → GPU** and read the exact model name. Com
 
 If you have more than one GPU, read the launcher log to see which runtime actually started. The CUDA 12.6 path described above applies when all NVIDIA GPUs in the PC are from the older families.
 
-### Why You Should Not Manually Upgrade PyTorch
+#### Why You Should Not Manually Upgrade PyTorch
 
 Ilaria RVC bundles a tested, pinned combination of **PyTorch (`2.10.0`)**, **CUDA (`12.8` or `12.6`)**, `torchaudio`, `torchvision`, `faiss`, and audio dependencies. Do **not** manually run `pip install --upgrade torch` or replace CUDA wheels inside the portable runtime:
 
@@ -36,7 +40,7 @@ Ilaria RVC bundles a tested, pinned combination of **PyTorch (`2.10.0`)**, **CUD
 - Newer PyTorch/CUDA releases can drop support for older GPU architectures (such as Maxwell, Pascal, or Volta) or introduce `UnpicklingError` / tensor API changes.
 - If a newer runtime is needed, wait for an official Ilaria RVC release or updater package instead of modifying the bundled environment manually.
 
-## Check that the app started correctly
+### Check that the app started correctly
 
 1. Run `RUN_ILARIA_RVC.bat` from the extracted folder. Wait for the interface to open. If the legacy runtime is downloading, check `cu126-runtime-install.log` for progress.
 2. If the window closes or the interface never opens, run `RUN_ILARIA_RVC_LOGS.bat` and inspect the first error. Check whether it mentions the GPU, driver, access to the download, or free disk space. A blank browser page can be a result of a launcher failure.
@@ -44,7 +48,7 @@ Ilaria RVC bundles a tested, pinned combination of **PyTorch (`2.10.0`)**, **CUD
 
 The compute and backpropagation tests and ContentVec loading were verified on an RTX 4070. Compatibility on other cards is expected from their architecture and runtime selection, and has not been guaranteed model by model.
 
-## Upgrade to 2.4.7
+### Upgrade to 2.4.7
 
 Download the full ZIP (`ILARIA_RVC-2.4.7.zip`), extract it into a new folder, and run `RUN_ILARIA_RVC.bat`.
 
@@ -52,6 +56,6 @@ Keep the old installation as a backup. Copy voice models to the new models/ fold
 
 [Compatible GPUs](gpu-compatibility.md)
 
-### Update from 2.4.2 - 2.4.8
+#### Update from 2.4.2 - 2.4.8
 
 If you already run **2.4.2** through **2.4.8**, open **Other → Update Ilaria RVC → Check for updates** and choose **Download and restart**. From **2.4.0** or **2.4.1**, update to **2.4.2** first or extract the full **2.4.7** ZIP.

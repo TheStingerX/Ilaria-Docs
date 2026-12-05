@@ -1,6 +1,6 @@
 # Improve RVC Inference Audio Quality
 
-[Download Ilaria RVC 2.4.7 for Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 In RVC voice conversion, **audio quality** depends on two halves working together: the **source recording** you feed in and the **model + inference settings** you apply. In pitch-guided RVC models, conversion synthesizes the target voice's timbre using the F0 contour extracted from your source recording; the target voice does not automatically impose its own pitch range (results still depend on the model's training data and range limits). RVC **cannot** repair clipping, heavy background music, room echo, or slurred diction already present in the input file.
 

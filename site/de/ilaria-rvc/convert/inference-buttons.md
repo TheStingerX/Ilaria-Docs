@@ -1,6 +1,8 @@
 # Erklärung aller Inferenzsteuerung
 
-[Ilaria RVC 2.4.7 für Windows herunterladen (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Die native App enthält Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard und System. F11 schaltet Vollbild um. Wähle den Index ausdrücklich aus.
+
+[Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Inferenz verwendet eine geschulte Stimme, um eine Aufnahme zu konvertieren. Laden Sie für einen ersten Test eine kurze, saubere WAV-Datei hoch, wählen Sie eine Stimme aus, lassen Sie die Tonhöhe auf Null und deaktivieren Sie optionale Funktionen. Vergleichen Sie Eingabe und Ausgabe, bevor Sie einen Wert ändern.
 

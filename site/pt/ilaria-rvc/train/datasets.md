@@ -1,6 +1,6 @@
 # Datasets, Dataset Checker e Audio Analyzer
 
-[Baixar Ilaria RVC 2.4.7 para Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 O seu dataset é o fator mais importante para definir o quão natural, limpa e expressiva será a voz do seu modelo RVC. Nem as melhores configurações de treino conseguem corrigir gravações com ruído, eco ou distorção.
 

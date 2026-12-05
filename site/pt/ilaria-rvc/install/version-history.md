@@ -2,16 +2,17 @@
 
 > [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) · A AMD Preview é um pacote separado da versão 2.5.1 para Radeon compatíveis no Windows 11 com WSL2 ou Ubuntu 22.04 nativo. Usa Python 3.10, PyTorch 2.6.0 e ROCm 6.4.2. O pacote e o launcher foram verificados. O treino completo, a retoma e a conversão de voz em Radeon continuam por validar.
 
-[Descarregar o Ilaria RVC 2.4.7 para Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 ## Qual versão esta documentação descreve?
 
-A versão mais recente para Windows é a **2.5.1**. Verifique sua versão instalada em **Outros → Atualizar Ilaria RVC**. Use **Todas as alterações até agora** para navegar pelas notas de lançamento por lançamento, mesmo off-line.
+**3.0.0** · Extrai o ZIP de 5,14 GB para uma pasta nova e abre `Ilaria RVC.exe`. Para a WebUI clássica, usa `app/ILARIA_RVC.bat` ou `app/ILARIA_RVC_LOGS.bat`. Copia as pastas das vozes para `models/`. Inclui Python 3.10, PyTorch 2.10, CUDA 12.8 e recursos de treino.
 
 ## Todos os lançamentos
 
  | Lançamento | Destaques |
 | --- | --- |
+| [3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0) | A app nativa inclui Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. F11 alterna o ecrã inteiro. Seleciona o índice explicitamente. Batch 8 por predefinição, até 64 por GPU. EMA experimental opcional no treino por passos. A 44,1 kHz usa RefineGAN com orientação de pitch. Precisão automática e conversão de vários ficheiros de pesos. [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) |
 | [2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md) | Acrescenta exportação ONNX para modelos RVC HiFi-GAN com orientação de tom, restauro exato para `.pth` a partir de ONNX criados pelo Ilaria RVC, seleção de modelos instalados e 49 entradas de pré-treino. Algumas só permitem descarregar os ficheiros e incluem notas de compatibilidade. O pacote completo para Windows é a versão 2.4.7. Para atualizar a partir da 2.4.2–2.5.0, abre **Other → Update Ilaria RVC → Check for updates → Download and restart**. O ZIP de atualização exclui o ambiente de execução e os pesos dos modelos. [ZIP de atualização para Windows](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true) [Guia do conversor ONNX](../manage/onnx-converter.md) · [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) |
 | [2.5.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.5.0) | O RefineGAN suporta treino e inferência a 32, 40 e 44,1 kHz com RVC v2 e Pitch Guidance. A aplicação gera automaticamente o áudio silencioso a 44,1 kHz. Seleciona **None** para treinar do zero quando os pesos usam outra arquitetura, como nos pares testados KLM 5 (40 kHz) e VCTK (44,1 kHz). Da versão 2.4.2 à 2.4.8, usa **Other → Update Ilaria RVC → Check for updates → Download and restart**. O pacote completo para Windows é a versão 2.4.7. O ZIP de atualização 2.5.0 exclui o ambiente de execução e os pesos dos modelos. |
 | [2.4.8](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.4.8) | Ilaria RVC 2.4.8 adiciona Legacy Core V1.5 a 32 e 40 kHz ao descarregador. As quatro opções Legacy Core usam `HiFi-GAN` + `ContentVec`. Da versão 2.4.2 até à 2.4.7, usa **Other → Update Ilaria RVC → Check for updates → Download and restart**. O ZIP de atualização exclui o ambiente Windows e os pesos dos modelos. |

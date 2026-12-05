@@ -1,6 +1,6 @@
 # RVC-Inferenz-Audioqualität verbessern
 
-[Ilaria RVC 2.4.7 für Windows herunterladen (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Bei der RVC-Stimmkonvertierung hängt die **Audioqualität** von zwei Hälften ab: der eingespeisten **Quellaufnahme** und dem **Modell + den Inferenz-Einstellungen**. In F0-gesteuerten RVC-Modellen synthetisiert die Konvertierung das Timbre der Zielstimme anhand der aus der Quellaufnahme extrahierten F0-Kontur; die Zielstimme erzwingt nicht automatisch ihren eigenen Stimmumfang (das Ergebnis hängt weiterhin vom Trainingsmaterial und den Modellgrenzen ab). RVC **kann** weder Übersteuerung (Clipping), laute Hintergrundmusik, Raumhall noch undeutliche Artikulation in der Eingabedatei reparieren.
 

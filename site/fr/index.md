@@ -28,11 +28,11 @@ Pour tout problème, suggestion ou mise à jour, contactez-moi sur Discord.
 
 Si votre ordinateur ne dispose pas d’une carte NVIDIA adaptée, vous pouvez utiliser Ilaria RVC sur Kaggle. Dans les paramètres du notebook, activez l’accès à Internet et sélectionnez un accélérateur GPU. Choisissez GPU T4 ×2 si cette option est disponible. Le GPU NVIDIA de Kaggle prend en charge la conversion vocale et l’entraînement des modèles. Le [guide Ilaria RVC sur Kaggle](ilaria-rvc/cloud/kaggle.md) explique comment configurer le notebook et sauvegarder vos résultats avant la fin de la session.
 
-> **Version actuelle** · **[Ilaria RVC 2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md)** · Le paquet Windows complet est la version 2.4.7. Pour passer de 2.4.2–2.5.0 à la dernière version, utilisez **Other → Update Ilaria RVC → Check for updates → Download and restart**. Le ZIP de mise à jour exclut l’environnement d’exécution et les poids des modèles. [ZIP de mise à jour Windows](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true)
+> **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Extrayez le ZIP de 5,14 Go dans un nouveau dossier et lancez `Ilaria RVC.exe`. Pour la WebUI classique, utilisez `app/ILARIA_RVC.bat` ou `app/ILARIA_RVC_LOGS.bat`. Copiez les voix dans `models/`. Le paquet inclut Python 3.10, PyTorch 2.10, CUDA 12.8 et les ressources d’entraînement.
 
 > [Ilaria RVC 2.5.1 AMD Preview](ilaria-rvc/install/amd-preview.md) · AMD Preview est un paquet 2.5.1 distinct pour Radeon compatibles, sous Windows 11 via WSL2 ou Ubuntu 22.04 natif. Il utilise Python 3.10, PyTorch 2.6.0 et ROCm 6.4.2. Le paquet et le lanceur ont été vérifiés. L’entraînement, la reprise et la conversion complète sur Radeon restent à valider.
 
-[Télécharger Ilaria RVC 2.4.7 pour Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true) · [Parcourir les démos vocales](https://ilariarvc.shop/en/demos/) · [Lire le journal des modifications](ilaria-rvc/install/version-history.md)
+[Télécharger Ilaria RVC 3.0.0 pour Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) · [Parcourir les démos vocales](https://ilariarvc.shop/en/demos/) · [Lire le journal des modifications](ilaria-rvc/install/version-history.md)
 
 </div>
 
@@ -87,6 +87,6 @@ Utilisez la navigation pour trouver des guides de configuration, de conversion, 
 ## Quelques anecdotes sur le site et sur Ilaria
 
 - **Né de l'expérience pratique :** Ilaria (`TheStingerX` / `thestingerx` sur Discord) a rédigé et enrichi ces guides directement en développant **Ilaria RVC**, en entraînant des modèles vocaux (comme *Itaila*) et en testant des configurations réelles sous Windows, Kaggle, Google Colab et Lightning AI.
-- **De la `1.1 Beta` à la `2.5.1` :** Parti d'une interface Windows personnalisée, Ilaria RVC prend désormais en charge les **NVIDIA RTX série 50 (Blackwell)** avec CUDA 12.8, l'**entraînement natif en BF16**, **Kokoro v1.0 TTS**, la conversion **Safetensors ↔ PTH**, **ONNX ↔ PTH** et des catalogues intégrés.
+- **De la `1.1 Beta` à la `3.0.0` :** Parti d'une interface Windows personnalisée, Ilaria RVC prend désormais en charge les **NVIDIA RTX série 50 (Blackwell)** avec CUDA 12.8, l'**entraînement natif en BF16**, **Kokoro v1.0 TTS**, la conversion **Safetensors ↔ PTH**, **ONNX ↔ PTH** et des catalogues intégrés.
 - **Plus d’une application :** Ilaria Docs couvre **16 applications et forks RVC**, dont AICoverMaker, AICoverGen et Replay, ainsi que RVC Model Merger et des outils comme So-VITS-SVC, GPT-SoVITS, UVR5 et MVSEP.
 - **Disponible en 6 langues :** L’anglais et l’italien disposent du catalogue complet. La plupart des guides existent aussi en espagnol, français, allemand et portugais. Le sélecteur affiche les langues disponibles pour chaque page.

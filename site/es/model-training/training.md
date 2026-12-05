@@ -1,6 +1,6 @@
 # Entrenar un modelo de voz RVC
 
-[Descargar Ilaria RVC 2.4.7 para Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 El entrenamiento aprende una voz de destino a partir de una colección preparada de audio. Usa esta guía cuando quieras construir un modelo a partir de grabaciones propias o autorizadas. Si ya tienes un modelo de inferencia, consulta [Modelos y archivos RVC](../start/models.md) para empezar a usarlo.
 

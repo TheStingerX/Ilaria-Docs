@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849707754856">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849792449248">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/ilaria-rvc-icon.png" />
-    <link href="../resources/css/retype.css?v=4.6.0.849707754856" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849792449248" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849707754856" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849792449248" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849707754856" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849792449248" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -177,7 +177,7 @@
                 <!-- Page content  -->
 <span id="improve-rvc-inference-audio-quality" class="docs-anchor"></span><h1 id="améliorer-la-qualité-audio-dinférence-rvc">Améliorer la Qualité Audio d&#x27;Inférence RVC</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Guide vérifié dans le code pour améliorer la qualité audio d'inférence RVC dans Ilaria RVC : base diagnostique, hauteur, méthodes F0, Index Ratio, Protect, Formant Shifting, Volume Envelope et Post-Process.</div>
-<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true">Télécharger Ilaria RVC 2.4.7 pour Windows (ZIP)</a></p>
+<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true">Télécharger Ilaria RVC 3.0.0 pour Windows (ZIP NVIDIA)</a></p>
 <p>Dans la conversion vocale RVC, la <strong>qualité audio</strong> dépend de deux moitiés qui travaillent ensemble : l&#x27;<strong>enregistrement source</strong> en entrée et le <strong>modèle + réglages d&#x27;inférence</strong> appliqués. Dans les modèles RVC guidés par la F0, la conversion synthétise le timbre de la voix cible à partir du contour F0 extrait de votre enregistrement source ; la voix cible n&#x27;impose pas automatiquement sa propre tessiture (le résultat dépend aussi des données d&#x27;entraînement et des limites du modèle). RVC <strong>ne peut pas</strong> réparer un écrêtage, une musique de fond forte, un écho de pièce ou une diction brouillée déjà présents dans le fichier d&#x27;entrée.</p>
 <span id="start-with-a-concrete-diagnostic-baseline" class="docs-anchor"></span><h2 id="commencez-par-une-base-diagnostique-concrète">Commencez par une base diagnostique concrète</h2>
 <p>Avant de toucher aux curseurs avancés, lancez une passe propre dans <strong>Ilaria RVC</strong> pour savoir ce que fait le générateur <code translate="no" v-pre>.pth</code> seul sur votre audio source :</p>
@@ -488,7 +488,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-05T13:26:06.000Z">05/12/2026 · 14:26</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849707768481">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849792459181">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/ilaria-rvc-icon.png" />
-    <link href="../resources/css/retype.css?v=4.6.0.849707768481" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849792459181" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849707768481" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849792459181" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849707768481" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849792459181" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -177,7 +177,7 @@
                 <!-- Page content  -->
 <span id="improve-rvc-inference-audio-quality" class="docs-anchor"></span><h1 id="rvc-inferenz-audioqualität-verbessern">RVC-Inferenz-Audioqualität verbessern</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Code-verifizierte Anleitung zur Verbesserung der RVC-Inferenz-Audioqualität in Ilaria RVC: Diagnose-Basis, Tonhöhe, F0-Methoden, Index Ratio, Protect, Formant Shifting, Volume Envelope und Post-Process.</div>
-<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true">Ilaria RVC 2.4.7 für Windows herunterladen (ZIP)</a></p>
+<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true">Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)</a></p>
 <p>Bei der RVC-Stimmkonvertierung hängt die <strong>Audioqualität</strong> von zwei Hälften ab: der eingespeisten <strong>Quellaufnahme</strong> und dem <strong>Modell + den Inferenz-Einstellungen</strong>. In F0-gesteuerten RVC-Modellen synthetisiert die Konvertierung das Timbre der Zielstimme anhand der aus der Quellaufnahme extrahierten F0-Kontur; die Zielstimme erzwingt nicht automatisch ihren eigenen Stimmumfang (das Ergebnis hängt weiterhin vom Trainingsmaterial und den Modellgrenzen ab). RVC <strong>kann</strong> weder Übersteuerung (Clipping), laute Hintergrundmusik, Raumhall noch undeutliche Artikulation in der Eingabedatei reparieren.</p>
 <span id="start-with-a-concrete-diagnostic-baseline" class="docs-anchor"></span><h2 id="mit-einer-konkreten-diagnose-basis-starten">Mit einer konkreten Diagnose-Basis starten</h2>
 <p>Bevor du erweiterte Regler veränderst, führe einen sauberen Durchlauf in <strong>Ilaria RVC</strong> aus, um zu hören, was der <code translate="no" v-pre>.pth</code>-Generator allein auf deinem Quell-Audio leistet:</p>
@@ -488,7 +488,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-05T13:26:06.000Z">05/12/2026 · 14:26</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -1,6 +1,6 @@
 # Analyseur Audio
 
-[Télécharger Ilaria RVC 2.4.7 pour Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Télécharger Ilaria RVC 3.0.0 pour Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Ouvrez **Other → Audio Analyzer**. Ajoutez jusqu'à huit fichiers audio à comparer. Un jeu utile contient l'entrée d'origine, une conversion de référence et une ou deux variantes réalisées en modifiant un seul paramètre.
 

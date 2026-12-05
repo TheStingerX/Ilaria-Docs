@@ -4,7 +4,7 @@
 
 > [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) · Die AMD Preview ist ein separates Paket der Version 2.5.1 für kompatible Radeon-GPUs unter Windows 11 mit WSL2 oder nativem Ubuntu 22.04. Sie verwendet Python 3.10, PyTorch 2.6.0 und ROCm 6.4.2. Paket und Launcher wurden geprüft. Vollständiges Training, Wiederaufnahme und Sprachkonvertierung auf Radeon müssen noch validiert werden.
 
-[Ilaria RVC 2.4.7 für Windows herunterladen (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true) · [Kompatible GPUs](gpu-compatibility.md) · [Cloud-Optionen](../cloud/cloud.md)
+[Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) · [Kompatible GPUs](gpu-compatibility.md) · [Cloud-Optionen](../cloud/cloud.md)
 
 Ilaria RVC läuft lokal auf deinem PC mit **PyTorch 2.10.0** und **NVIDIA CUDA**. Da Stimmkonvertierung (Inferenz) und Modelltraining sehr unterschiedliche Hardware-Ansprüche haben, prüfe vor der Installation beide Tabellen unten.
 

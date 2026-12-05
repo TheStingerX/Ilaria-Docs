@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849707741740">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849792439373">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="static/ilaria-rvc-icon.png" />
-    <link href="resources/css/retype.css?v=4.6.0.849707741740" rel="stylesheet">
+    <link href="resources/css/retype.css?v=4.6.0.849792439373" rel="stylesheet">
 
-    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.849707741740" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.849792439373" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.849707741740" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.849792439373" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
@@ -191,12 +191,12 @@
 <p><strong>Ilaria RVC</strong> es una aplicación de Windows para convertir grabaciones y entrenar modelos de voz. Su interfaz se abre en un navegador y el motor de conversión se ejecuta en su computadora. El paquete de Windows está diseñado para GPU NVIDIA.</p>
 <p>Si tu ordenador no tiene una GPU NVIDIA adecuada, puedes usar Ilaria RVC en Kaggle. En la configuración del cuaderno, activa el acceso a Internet y selecciona un acelerador de GPU. Elige GPU T4 ×2 si está disponible. La GPU NVIDIA de Kaggle se encarga de la conversión de voz y del entrenamiento de modelos. La <a href="ilaria-rvc/kaggle/">guía de Ilaria RVC en Kaggle</a> explica cómo configurar el cuaderno y guardar los resultados antes de que termine la sesión.</p>
 <blockquote>
-<p><strong>Versión actual</strong> · <strong><a href="https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md">Ilaria RVC 2.5.1</a></strong> · El paquete completo para Windows es la versión 2.4.7. Para actualizar desde 2.4.2–2.5.0, usa <strong>Other → Update Ilaria RVC → Check for updates → Download and restart</strong>. El ZIP de actualización excluye el entorno de ejecución y los pesos. <a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true">ZIP de actualización para Windows</a></p>
+<p><strong><a href="https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0">Ilaria RVC 3.0.0</a></strong> · Extrae el ZIP de 5,14 GB en una carpeta nueva e inicia <code translate="no" v-pre>Ilaria RVC.exe</code>. Para la WebUI clásica usa <code translate="no" v-pre>app/ILARIA_RVC.bat</code> o <code translate="no" v-pre>app/ILARIA_RVC_LOGS.bat</code>. Copia tus voces a <code translate="no" v-pre>models/</code>. Incluye Python 3.10, PyTorch 2.10, CUDA 12.8 y recursos de entrenamiento.</p>
 </blockquote>
 <blockquote>
 <p><a href="ilaria-rvc/amd-preview/">Ilaria RVC 2.5.1 AMD Preview</a> · AMD Preview es una versión separada de la 2.5.1 para Radeon compatibles en Windows 11 con WSL2 o Ubuntu 22.04 nativo. Usa Python 3.10, PyTorch 2.6.0 y ROCm 6.4.2. Se han comprobado el paquete y el iniciador. El entrenamiento, la reanudación y la conversión completa en Radeon siguen pendientes.</p>
 </blockquote>
-<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true">Descarga Ilaria RVC 2.4.7 para Windows (ZIP)</a> · <a href="https://ilariarvc.shop/en/demos/">Explorar demostraciones de voz</a> · <a href="ilaria-rvc/version-history/">Leer el registro de cambios</a></p>
+<p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true">Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)</a> · <a href="https://ilariarvc.shop/en/demos/">Explorar demostraciones de voz</a> · <a href="ilaria-rvc/version-history/">Leer el registro de cambios</a></p>
 </div>
 <span id="image-and-gif-tools" class="docs-anchor"></span><h2 id="herramientas-para-imágenes-y-gif">Herramientas para imágenes y GIF</h2>
 <ul>
@@ -292,7 +292,7 @@
 <span id="a-few-fun-facts-about-the-site-and-ilaria" class="docs-anchor"></span><h2 id="algunas-curiosidades-sobre-el-sitio-e-ilaria">Algunas curiosidades sobre el sitio e Ilaria</h2>
 <ul>
 <li><strong>Nacido de la experiencia real:</strong> Ilaria (<code translate="no" v-pre>TheStingerX</code> / <code translate="no" v-pre>thestingerx</code> en Discord) escribió y amplió estas guías directamente mientras desarrollaba <strong>Ilaria RVC</strong>, entrenaba modelos de voz (como <em>Itaila</em>) y probaba entornos reales en Windows, Kaggle, Google Colab y Lightning AI.</li>
-<li><strong>De la <code translate="no" v-pre>1.1 Beta</code> a la <code translate="no" v-pre>2.5.1</code>:</strong> Ilaria RVC empezó como una interfaz personalizada para Windows y evolucionó hasta soportar <strong>NVIDIA RTX serie 50 (Blackwell)</strong> con CUDA 12.8, <strong>entrenamiento nativo en BF16</strong>, <strong>Kokoro v1.0 TTS</strong>, conversión <strong>Safetensors ↔ PTH</strong>, <strong>ONNX ↔ PTH</strong> y catálogos integrados.</li>
+<li><strong>De la <code translate="no" v-pre>1.1 Beta</code> a la <code translate="no" v-pre>3.0.0</code>:</strong> Ilaria RVC empezó como una interfaz personalizada para Windows y evolucionó hasta soportar <strong>NVIDIA RTX serie 50 (Blackwell)</strong> con CUDA 12.8, <strong>entrenamiento nativo en BF16</strong>, <strong>Kokoro v1.0 TTS</strong>, conversión <strong>Safetensors ↔ PTH</strong>, <strong>ONNX ↔ PTH</strong> y catálogos integrados.</li>
 <li><strong>Más de una aplicación:</strong> Ilaria Docs cubre <strong>16 aplicaciones y forks de RVC</strong>, entre ellos AICoverMaker, AICoverGen y Replay, además de RVC Model Merger y herramientas como So-VITS-SVC, GPT-SoVITS, UVR5 y MVSEP.</li>
 <li><strong>Disponible en 6 idiomas:</strong> Inglés e italiano tienen el catálogo completo. La mayoría de las guías también están en español, francés, alemán y portugués. El selector muestra los idiomas disponibles para cada página.</li>
 </ul>
@@ -323,7 +323,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-04T13:39:34.000Z">04/12/2026 · 14:39</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-05T13:26:06.000Z">05/12/2026 · 14:26</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

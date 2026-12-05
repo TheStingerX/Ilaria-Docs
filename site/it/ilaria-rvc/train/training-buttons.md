@@ -1,6 +1,8 @@
 # Spiegazione di tutti i controlli di allenamento
 
-[Scarica Ilaria RVC 2.4.7 per Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Il batch predefinito è 8 e arriva a 64 per GPU. L’EMA sperimentale è facoltativa nel training per step. Se la attivi, anteprime ed esportazioni usano i pesi mediati, salvati anche nei checkpoint. A 44,1 kHz usa RefineGAN con pitch guidance. Puoi scegliere la precisione o lasciarla su Automatic in base alle GPU. La conversione dei pesi locali accetta più file.
+
+[Scarica Ilaria RVC 3.0.0 per Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 L'allenamento crea un nuovo modello vocale dalle registrazioni. Per un primo esperimento, utilizza un nome univoco, un piccolo set di dati pulito e una coppia preaddestrata compatibile. Conserva una registrazione fuori dal set di dati in modo da poter ascoltare il modello in una clip che non ha mai visto. Inizia con il [flusso di lavoro della addestramento](training-workflow.md) se desideri che i passaggi siano in ordine.
 
