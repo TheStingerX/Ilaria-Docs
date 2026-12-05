@@ -30,7 +30,9 @@ Se o teu computador não tiver uma GPU NVIDIA adequada, podes usar o Ilaria RVC 
 
 > **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Extrai o ZIP de 5,14 GB para uma pasta nova e abre `Ilaria RVC.exe`. Para a WebUI clássica, usa `app/ILARIA_RVC.bat` ou `app/ILARIA_RVC_LOGS.bat`. Copia as pastas das vozes para `models/`. Inclui Python 3.10, PyTorch 2.10, CUDA 12.8 e recursos de treino.
 
-> [Ilaria RVC 2.5.1 AMD Preview](ilaria-rvc/install/amd-preview.md) · A AMD Preview é um pacote separado da versão 2.5.1 para Radeon compatíveis no Windows 11 com WSL2 ou Ubuntu 22.04 nativo. Usa Python 3.10, PyTorch 2.6.0 e ROCm 6.4.2. O pacote e o launcher foram verificados. O treino completo, a retoma e a conversão de voz em Radeon continuam por validar.
+> [Ilaria RVC 3.0.0 AMD Preview](ilaria-rvc/install/amd-preview.md) · [Descarregar AMD Preview 3.0.0 (ZIP · 5,95 GB)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true)
+
+Para Radeon compatíveis, usa o pacote AMD Preview 3.0.0. No Windows 11, configura Ubuntu 22.04 em WSL2 com WSLg e ROCm 6.4.2, extrai o ZIP e abre `Ilaria RVC.exe`. Em Ubuntu 22.04 nativo, usa o script incluído. Consulta `README-AMD.md` para os requisitos. Inclui PyTorch 2.6.0 e pacotes ROCm. Os testes em Radeon continuam pendentes.
 
 [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) · [Navegar pelas demonstrações de voz](https://ilariarvc.shop/en/demos/) · [Leia o changelog](ilaria-rvc/install/version-history.md)
 

@@ -33,8 +33,8 @@
 
 ### Installation
 
-- [Installazione e aggiornamenti](https://docs.ilariarvc.shop/it/ilaria-rvc/install/installation.md): Ilaria RVC 3.0.0 · Windows NVIDIA · Ilaria RVC.exe · CUDA 12.8
-- [Ilaria RVC 2.5.1 AMD Preview](https://docs.ilariarvc.shop/it/ilaria-rvc/install/amd-preview.md): AMD Preview è un pacchetto separato della 2.5.1 per le Radeon compatibili. Funziona su Windows 11 tramite WSL2 con Ubuntu 22.04 oppure su Ubuntu 22.04 nativo.
+- [Installazione e aggiornamenti](https://docs.ilariarvc.shop/it/ilaria-rvc/install/installation.md): Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2
+- [Ilaria RVC 3.0.0 AMD Preview](https://docs.ilariarvc.shop/it/ilaria-rvc/install/amd-preview.md): Scarica AMD Preview 3.0.0 (ZIP · 5,95 GB)
 - [Log e ripristino](https://docs.ilariarvc.shop/it/ilaria-rvc/install/troubleshooting.md): Inizia con Pitch 0, un WAV breve e asciutto e un modello notoriamente valido. Modificare un'impostazione per test.
 - [File, configurazione e manutenzione della sorgente](https://docs.ilariarvc.shop/it/ilaria-rvc/install/source-layout.md): Per la conversione è possibile utilizzare un'esportazione di inferenza.
 - [Requisiti di sistema di Ilaria RVC](https://docs.ilariarvc.shop/it/ilaria-rvc/install/requirements.md): Ilaria RVC gira in locale sul tuo PC usando PyTorch 2.10.0 e NVIDIA CUDA.

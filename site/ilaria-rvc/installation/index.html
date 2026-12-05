@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849792409003">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849794669070">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Installation and updates">
-    <meta name="description" content="Ilaria RVC 3.0.0 · Windows NVIDIA · Ilaria RVC.exe · CUDA 12.8">
+    <meta name="description" content="Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/ilaria-rvc/installation/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/ilaria-rvc-icon.png" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849792409003" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849794669070" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849792409003" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849794669070" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849792409003" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849794669070" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="Ilaria RVC 3.0.0 · Windows NVIDIA · Ilaria RVC.exe · CUDA 12.8">
+    <meta property="og:description" content="Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="Ilaria RVC 3.0.0 · Windows NVIDIA · Ilaria RVC.exe · CUDA 12.8">
+    <meta name="twitter:description" content="Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/installation/">
@@ -176,7 +176,7 @@
                 <!-- Page content  -->
 <h1 id="installation-and-updates">Installation and updates</h1>
 <aside class="docs-gpu-compatibility" aria-label="GPU compatibility" style="margin:1rem 0 1.4rem"><strong>GPU compatibility</strong><div style="display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem"><div style="flex:1 1 9rem;min-width:0;padding:.45rem .65rem;border:1px solid #a8cf68;border-radius:.5rem"><strong><span aria-hidden="true">●</span> NVIDIA</strong><br><small>CUDA</small></div><div style="flex:1 1 9rem;min-width:0;padding:.45rem .65rem;border:1px solid #ff8793;border-radius:.5rem"><strong><span aria-hidden="true">●</span> AMD</strong><br><small>ROCm 6.4.2 · Preview</small></div><div style="flex:1 1 9rem;min-width:0;padding:.45rem .65rem;border:1px solid #a999a680;border-radius:.5rem"><strong><span aria-hidden="true">◌</span> Intel</strong><br><small>GPU support unconfirmed</small></div></div></aside>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Ilaria RVC 3.0.0 · Windows NVIDIA · Ilaria RVC.exe · CUDA 12.8</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2</div>
 <blockquote>
 <p><strong><a href="https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0">3.0.0</a></strong> · The native Windows app has dedicated Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard and System pages. Press F11 for full screen. Select the index explicitly. The System console shows startup and training preparation logs.</p>
 </blockquote>
@@ -184,8 +184,9 @@
 <p><strong><a href="https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0">Ilaria RVC 3.0.0</a></strong> · Extract the 5.14 GB ZIP into a new folder and run <code translate="no" v-pre>Ilaria RVC.exe</code>. For the classic Web UI, run <code translate="no" v-pre>app/ILARIA_RVC.bat</code> or <code translate="no" v-pre>app/ILARIA_RVC_LOGS.bat</code>. Copy existing voice folders into <code translate="no" v-pre>models/</code>. The package includes Python 3.10, PyTorch 2.10, CUDA 12.8 and base training assets.</p>
 </blockquote>
 <blockquote>
-<p><a href="../amd-preview/">Ilaria RVC 2.5.1 AMD Preview</a> · The AMD Preview is a separate 2.5.1 build for compatible Radeon GPUs. It runs on Windows 11 through WSL2 with Ubuntu 22.04 or on native Ubuntu 22.04. It uses Python 3.10, PyTorch 2.6.0 and ROCm 6.4.2. The package and launcher have been checked. Full training, checkpoint resume and end-to-end voice conversion still need validation on Radeon hardware.</p>
+<p><a href="../amd-preview/">Ilaria RVC 3.0.0 AMD Preview</a> · <a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true">Download AMD Preview 3.0.0 (ZIP · 5.95 GB)</a></p>
 </blockquote>
+<p>For compatible Radeon GPUs, use the separate 3.0.0 AMD Preview. On Windows 11, set up Ubuntu 22.04 in WSL2 with WSLg and ROCm 6.4.2, then extract the AMD ZIP and open <code translate="no" v-pre>Ilaria RVC.exe</code>. On native Ubuntu 22.04, use the included shell launcher. See <code translate="no" v-pre>README-AMD.md</code> in the archive for the setup and GPU requirements. It includes PyTorch 2.6.0 and ROCm wheels. Radeon hardware testing is still pending.</p>
 <p><a href="https://github.com/TheStingerX/Ilaria-RVC">GitHub</a> · <a href="https://huggingface.co/TheStinger/Ilaria_RVC">Hugging Face</a></p>
 <p><a href="https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true">Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)</a></p>
 <h2 id="older-2x-packages">Older 2.x packages</h2>
@@ -284,7 +285,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-05T13:26:06.000Z">05/12/2026 · 14:26</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-05T14:03:48.000Z">05/12/2026 · 15:03</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
