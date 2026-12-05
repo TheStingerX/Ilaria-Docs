@@ -11,7 +11,7 @@ description: "Também podes usar o Ilaria RVC no Kaggle com a GPU remota, mesmo 
 
 > **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Extrai o ZIP de 5,14 GB para uma pasta nova e abre `Ilaria RVC.exe`. Para a WebUI clássica, usa `app/ILARIA_RVC.bat` ou `app/ILARIA_RVC_LOGS.bat`. Copia as pastas das vozes para `models/`. Inclui Python 3.10, PyTorch 2.10, CUDA 12.8 e recursos de treino.
 
-> [Ilaria RVC 2.5.1 AMD Preview](install/amd-preview.md) · A AMD Preview é um pacote separado da versão 2.5.1 para Radeon compatíveis no Windows 11 com WSL2 ou Ubuntu 22.04 nativo. Usa Python 3.10, PyTorch 2.6.0 e ROCm 6.4.2. O pacote e o launcher foram verificados. O treino completo, a retoma e a conversão de voz em Radeon continuam por validar.
+> [Ilaria RVC 3.0.0 AMD Preview](install/amd-preview.md) · [Descarregar AMD Preview 3.0.0 (ZIP · 5,95 GB)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true)
 
 [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 

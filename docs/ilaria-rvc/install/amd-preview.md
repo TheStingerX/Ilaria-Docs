@@ -5,7 +5,13 @@ order: 98
 permalink: /ilaria-rvc/amd-preview/
 ---
 
-# Ilaria RVC 2.5.1 AMD Preview
+# Ilaria RVC 3.0.0 AMD Preview
+
+[Download AMD Preview 3.0.0 (ZIP · 5.95 GB)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true)
+
+For compatible Radeon GPUs, use the separate 3.0.0 AMD Preview. On Windows 11, set up Ubuntu 22.04 in WSL2 with WSLg and ROCm 6.4.2, then extract the AMD ZIP and open `Ilaria RVC.exe`. On native Ubuntu 22.04, use the included shell launcher. See `README-AMD.md` in the archive for the setup and GPU requirements. It includes PyTorch 2.6.0 and ROCm wheels. Radeon hardware testing is still pending.
+
+## Previous AMD Preview 2.5.1
 
 The AMD Preview is a separate 2.5.1 build for compatible Radeon GPUs. It runs on Windows 11 through WSL2 with Ubuntu 22.04 or on native Ubuntu 22.04. It uses Python 3.10, PyTorch 2.6.0 and ROCm 6.4.2.
 
@@ -13,13 +19,13 @@ The AMD Preview is a separate 2.5.1 build for compatible Radeon GPUs. It runs on
 The package and launcher have been checked. Full training, checkpoint resume and end-to-end voice conversion still need validation on Radeon hardware.
 !!!
 
-## Download and extract
+### Download and extract
 
 [AMD Preview ZIP · 5.9 GB](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-2.5.1-AMD.zip?download=true) · [SHA-256](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/ILARIA_RVC-2.5.1-AMD.zip.sha256)
 
 Extract the ZIP into its own folder. It includes four official AMD Linux wheels, base model weights and training mute samples. The first launch needs internet access for audio and WebUI dependencies. Install the GPU driver and ROCm separately.
 
-## Radeon support on WSL2
+### Radeon support on WSL2
 
 The table reflects AMD’s ROCm 6.4.2 WSL2 matrix. Check AMD’s separate native Linux matrix for Ubuntu. A listed card is not an Ilaria RVC validation result.
 
@@ -32,7 +38,7 @@ The table reflects AMD’s ROCm 6.4.2 WSL2 matrix. Check AMD’s separate native
 
 [AMD · WSL2](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-6.4.2/docs/compatibility/wsl/wsl_compatibility.html) · [AMD · Ubuntu](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-6.4.2/docs/compatibility/native_linux/native_linux_compatibility.html)
 
-## Install on Windows 11
+### Install on Windows 11
 
 ~~~powershell
 wsl --install -d Ubuntu-22.04
@@ -42,11 +48,11 @@ In PowerShell, install Ubuntu 22.04 in WSL2 with the command below. Restart if p
 
 Native Windows ROCm does not officially support ML training. The Windows launcher uses WSL2. [AMD](https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/limitations/limitationsrad.html)
 
-## Install on native Ubuntu 22.04
+### Install on native Ubuntu 22.04
 
 Install the Radeon driver and ROCm 6.4.2, then verify the GPU with `rocminfo`. Install the system packages below. Open a terminal in the extracted folder and run `bash RUN_ILARIA_RVC_AMD.sh`. [AMD Linux](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-6.4.2/docs/install/native_linux/install-radeon.html)
 
-## Ubuntu system packages
+### Ubuntu system packages
 
 ~~~bash
 sudo apt update
@@ -55,7 +61,7 @@ sudo apt install python3.10 python3.10-venv python3.10-dev gcc-12 g++-12 make ff
 
 When the launcher reports that the server is ready, open the local WebUI. [Ilaria RVC](http://127.0.0.1:6969)
 
-## Run the GPU check
+### Run the GPU check
 
 ~~~powershell
 .\RUN_ILARIA_RVC_AMD.bat --check
