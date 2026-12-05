@@ -3,22 +3,23 @@ label: "Historial de versiones y diferencias de versiones"
 icon: ":clock3:"
 order: 81
 permalink: /ilaria-rvc/version-history/
-description: "La última versión para Windows es la 2.5.1. Verifica tu versión instalada en Otro → Actualizar Ilaria RVC y consulta las notas de cada lanzamiento."
+description: "La última versión para Windows es la 3.0.0. Verifica tu versión instalada en Otro → Actualizar Ilaria RVC y consulta las notas de cada lanzamiento."
 ---
 # Historial de versiones y diferencias de versiones
 
 > [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) · AMD Preview es una versión separada de la 2.5.1 para Radeon compatibles en Windows 11 con WSL2 o Ubuntu 22.04 nativo. Usa Python 3.10, PyTorch 2.6.0 y ROCm 6.4.2. Se han comprobado el paquete y el iniciador. El entrenamiento, la reanudación y la conversión completa en Radeon siguen pendientes.
 
-[Descarga Ilaria RVC 2.4.7 para Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 ## ¿Qué versión describe esta documentación?
 
-La última versión para Windows es la **2.5.1**. Verifique su versión instalada en **Otro → Actualizar Ilaria RVC**. Utilice **Todos los cambios hasta ahora** allí para explorar las notas de cada versión, incluso sin conexión.
+**3.0.0** · Extrae el ZIP de 5,14 GB en una carpeta nueva e inicia `Ilaria RVC.exe`. Para la WebUI clásica usa `app/ILARIA_RVC.bat` o `app/ILARIA_RVC_LOGS.bat`. Copia tus voces a `models/`. Incluye Python 3.10, PyTorch 2.10, CUDA 12.8 y recursos de entrenamiento.
 
 ## Todas las versiones
 
  | Versión | Aspectos destacados |
 | --- | --- |
+| [3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0) | La aplicación nativa incluye Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard y System. F11 activa la pantalla completa. Selecciona el índice explícitamente. Batch 8 por defecto, hasta 64 por GPU. EMA experimental opcional para entrenamiento por pasos. A 44,1 kHz se usa RefineGAN con guía de tono. Admite precisión automática y conversión de varios archivos de pesos. [Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) |
 | [2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md) | Añade exportación ONNX para modelos RVC HiFi-GAN con guía de tono, restauración exacta a `.pth` desde ONNX creados por Ilaria RVC, un selector de modelos instalados y 49 entradas de preentrenamiento. Algunas solo se pueden descargar y tienen notas de compatibilidad. El paquete completo para Windows es la versión 2.4.7. Para actualizar desde 2.4.2–2.5.0, usa **Other → Update Ilaria RVC → Check for updates → Download and restart**. El ZIP de actualización excluye el entorno de ejecución y los pesos. [ZIP de actualización para Windows](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true) [Guía del conversor ONNX](../manage/onnx-converter.md) · [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) |
 | [2.5.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.5.0) | RefineGAN admite entrenamiento e inferencia a 32, 40 y 44,1 kHz con RVC v2 y Pitch Guidance. La aplicación genera automáticamente el audio silencioso de 44,1 kHz. Selecciona **None** para entrenar desde cero si los pesos usan otra arquitectura, como en los pares probados KLM 5 (40 kHz) y VCTK (44,1 kHz). De la 2.4.2 a la 2.4.8, usa **Other → Update Ilaria RVC → Check for updates → Download and restart**. El paquete completo de Windows es la versión 2.4.7. El ZIP de actualización 2.5.0 excluye el entorno de ejecución y los pesos. |
 | [2.4.8](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.4.8) | Ilaria RVC 2.4.8 añade Legacy Core V1.5 a 32 y 40 kHz al gestor de descargas. Las cuatro opciones Legacy Core usan `HiFi-GAN` + `ContentVec`. Desde la 2.4.2 hasta la 2.4.7, usa **Other → Update Ilaria RVC → Check for updates → Download and restart**. El ZIP de actualización excluye el entorno de Windows y los pesos de los modelos. |

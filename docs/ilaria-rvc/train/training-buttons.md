@@ -8,7 +8,9 @@ description: "Training creates a new voice model from recordings. For a first ex
 
 # Every Training control explained
 
-[Download Ilaria RVC 2.4.7 for Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Batch size defaults to 8 and goes up to 64 per GPU. Step-based training can opt into experimental EMA. Preview and export then use averaged weights, which checkpoints also retain. At 44.1 kHz use RefineGAN with pitch guidance. Precision can be selected explicitly or automatically based on the GPUs. Local weight conversion accepts multiple files.
+
+[Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Training creates a new voice model from recordings. For a first experiment, use a unique name, a small clean dataset and a compatible pretrained pair. Keep one recording out of the dataset so you can listen to the model on a clip it has never seen. Start with the [training workflow](training-workflow.md) if you want the steps in order.
 

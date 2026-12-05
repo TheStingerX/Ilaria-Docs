@@ -8,7 +8,9 @@ description: "L'entraînement crée un nouveau modèle vocal à partir des enreg
 
 # Chaque contrôle d'entraînement expliqué
 
-[Télécharger Ilaria RVC 2.4.7 pour Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Lot par défaut de 8, jusqu’à 64 par GPU. EMA expérimentale facultative pour l’entraînement par étapes. À 44,1 kHz, utilisez RefineGAN avec guide de hauteur. Précision automatique et conversion de plusieurs fichiers de poids.
+
+[Télécharger Ilaria RVC 3.0.0 pour Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 L'entraînement crée un nouveau modèle vocal à partir des enregistrements. Pour une première expérience, utilisez un nom unique, un petit ensemble de données propre et une paire pré-entraînée compatible. Conservez un enregistrement en dehors de l'ensemble de données afin de pouvoir écouter le modèle sur un clip qu'il n'a jamais vu. Commencez par le [workflow de formation](training-workflow.md) si vous souhaitez que les étapes soient dans l'ordre.
 

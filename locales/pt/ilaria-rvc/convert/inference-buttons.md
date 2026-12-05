@@ -8,7 +8,9 @@ description: "A inferência usa uma voz treinada para converter uma gravação."
 
 # Todos os controles de inferência explicados
 
-[Descarregar o Ilaria RVC 2.4.7 para Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+> **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · A app nativa inclui Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. F11 alterna o ecrã inteiro. Seleciona o índice explicitamente.
+
+[Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 A inferência usa uma voz treinada para converter uma gravação. Para um primeiro teste, carregue um WAV curto e limpo, selecione uma voz, deixe o Pitch em zero e mantenha os recursos opcionais desativados. Compare a entrada e a saída antes de alterar um valor.
 

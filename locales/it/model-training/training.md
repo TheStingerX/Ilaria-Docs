@@ -6,7 +6,7 @@ description: "L'addestramento insegna una voce di destinazione a partire da una 
 ---
 # Addestra un modello vocale RVC
 
-[Scarica Ilaria RVC 2.4.7 per Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Scarica Ilaria RVC 3.0.0 per Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 L'addestramento insegna una voce di destinazione a partire da una raccolta preparata di audio. Usa questa guida quando vuoi creare un modello dalle tue registrazioni o da registrazioni autorizzate. Se hai già un modello di inferenza, consulta [Modelli e file RVC](../start/models.md) per iniziare a usarlo.
 

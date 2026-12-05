@@ -6,7 +6,7 @@ description: "Guide vérifié dans le code pour améliorer la qualité audio d'i
 ---
 # Améliorer la Qualité Audio d'Inférence RVC
 
-[Télécharger Ilaria RVC 2.4.7 pour Windows (ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.4.7/ILARIA_RVC-2.4.7.zip?download=true)
+[Télécharger Ilaria RVC 3.0.0 pour Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Dans la conversion vocale RVC, la **qualité audio** dépend de deux moitiés qui travaillent ensemble : l'**enregistrement source** en entrée et le **modèle + réglages d'inférence** appliqués. Dans les modèles RVC guidés par la F0, la conversion synthétise le timbre de la voix cible à partir du contour F0 extrait de votre enregistrement source ; la voix cible n'impose pas automatiquement sa propre tessiture (le résultat dépend aussi des données d'entraînement et des limites du modèle). RVC **ne peut pas** réparer un écrêtage, une musique de fond forte, un écho de pièce ou une diction brouillée déjà présents dans le fichier d'entrée.
 
