@@ -7,6 +7,8 @@ description: "También puedes usar Ilaria RVC en Kaggle con su GPU remota, inclu
 ---
 # Descripción general de Ilaria RVC
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · **Use microphone** permite grabar en Single y Batch Inference. Selecciona la entrada y detén la grabación para cargarla. Batch añade cada clip a la lista. **Refresh devices** conserva la entrada mientras esté disponible. La pantalla de inicio muestra la versión instalada. En NVIDIA, abre **System → Updates & App → Check for Updates** e instala **3.0.0.1** con **Download & Restart**. Vuelve a buscar **3.0.1**. Para actualizar NVIDIA o AMD Preview manualmente, cierra la aplicación y extrae el ZIP en la carpeta de 3.0.0 que contiene `Ilaria RVC.exe`. Sustituye los archivos y vuelve a abrirla. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · La aplicación nativa incluye Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard y System. F11 activa la pantalla completa. Selecciona el índice explícitamente.
 
 > **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Extrae el ZIP de 5,14 GB en una carpeta nueva e inicia `Ilaria RVC.exe`. Para la WebUI clásica usa `app/ILARIA_RVC.bat` o `app/ILARIA_RVC_LOGS.bat`. Copia tus voces a `models/`. Incluye Python 3.10, PyTorch 2.10, CUDA 12.8 y recursos de entrenamiento.

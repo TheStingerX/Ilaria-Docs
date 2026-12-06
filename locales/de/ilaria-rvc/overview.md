@@ -7,6 +7,8 @@ description: "Du kannst Ilaria RVC auch auf Kaggle mit einer entfernten GPU nutz
 ---
 # Ilaria RVC-Übersicht
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Mit **Use microphone** kannst du in Single und Batch Inference aufnehmen. Wähle den Eingang und stoppe die Aufnahme, um den Clip zu laden. Batch fügt jeden Clip der Liste hinzu. **Refresh devices** behält den Eingang bei, solange er verfügbar ist. Beim Start steht die installierte Version im Statusfeld. Öffne unter NVIDIA **System → Updates & App → Check for Updates**. Installiere **3.0.0.1** mit **Download & Restart** und suche danach **3.0.1**. Schließe für das manuelle Update unter NVIDIA oder AMD Preview die App und entpacke das Update-ZIP in den 3.0.0-Ordner mit `Ilaria RVC.exe`. Ersetze die Dateien und starte die App neu. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Die native App enthält Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard und System. F11 schaltet Vollbild um. Wähle den Index ausdrücklich aus.
 
 > **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Entpacke das 5,14-GB-ZIP in einen neuen Ordner und starte `Ilaria RVC.exe`. Für die klassische WebUI nutze `app/ILARIA_RVC.bat` oder `app/ILARIA_RVC_LOGS.bat`. Kopiere Stimmenordner nach `models/`. Enthalten sind Python 3.10, PyTorch 2.10, CUDA 12.8 und Trainingsressourcen.

@@ -7,6 +7,8 @@ description: "Abra Inferência Única, escolha uma voz e carregue um clipe curto
 ---
 # Inferência única e em lote
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · **Use microphone** permite gravar em Single e Batch Inference. Seleciona a entrada e termina a gravação para carregar o excerto. Batch adiciona cada gravação à lista. **Refresh devices** mantém a entrada enquanto estiver disponível. O ecrã inicial mostra a versão instalada.
+
 > **[Ilaria RVC 2.5.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.5.0)** · O RefineGAN suporta treino e inferência a 32, 40 e 44,1 kHz com RVC v2 e Pitch Guidance. A aplicação gera automaticamente o áudio silencioso a 44,1 kHz. Seleciona **None** para treinar do zero quando os pesos usam outra arquitetura, como nos pares testados KLM 5 (40 kHz) e VCTK (44,1 kHz).
 
 [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

@@ -8,6 +8,8 @@ description: "L'inferenza utilizza una voce addestrata per convertire una regist
 
 # Spiegazione di ogni controllo di inferenza
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Nell’app desktop, **Use microphone** è disponibile in Single e Batch Inference. Seleziona un ingresso, registra e interrompi per caricare la clip. In Batch ogni clip viene aggiunta all’elenco degli input. **Refresh devices** aggiorna l’elenco e mantiene l’ingresso selezionato finché è disponibile. All’avvio viene mostrata la versione installata.
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · L’app nativa Windows ha pagine dedicate a Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. Premi F11 per lo schermo intero. Seleziona l’indice esplicitamente. La console System mostra i log di avvio e preparazione del training.
 
 [Scarica Ilaria RVC 3.0.0 per Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

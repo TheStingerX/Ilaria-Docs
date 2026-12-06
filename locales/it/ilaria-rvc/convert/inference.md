@@ -7,6 +7,8 @@ description: "Apri Single Inference, scegli una voce e carica una breve clip asc
 ---
 # Inferenza singola e batch
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Nell’app desktop, **Use microphone** è disponibile in Single e Batch Inference. Seleziona un ingresso, registra e interrompi per caricare la clip. In Batch ogni clip viene aggiunta all’elenco degli input. **Refresh devices** aggiorna l’elenco e mantiene l’ingresso selezionato finché è disponibile. All’avvio viene mostrata la versione installata.
+
 > **[Ilaria RVC 2.5.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v2.5.0)** · RefineGAN supporta training e inferenza a 32, 40 e 44,1 kHz con RVC v2 e Pitch Guidance. L’app genera in automatico la traccia silenziosa a 44,1 kHz. Se i pesi preaddestrati usano un’architettura diversa, seleziona **None** per addestrare da zero. Tra le coppie provate ci sono KLM 5 (40 kHz) e VCTK (44,1 kHz).
 
 [Scarica Ilaria RVC 3.0.0 per Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
