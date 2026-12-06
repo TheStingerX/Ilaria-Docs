@@ -1,5 +1,7 @@
 # Todos os controles de inferência explicados
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · **Use microphone** permite gravar em Single e Batch Inference. Seleciona a entrada e termina a gravação para carregar o excerto. Batch adiciona cada gravação à lista. **Refresh devices** mantém a entrada enquanto estiver disponível. O ecrã inicial mostra a versão instalada.
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · A app nativa inclui Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. F11 alterna o ecrã inteiro. Seleciona o índice explicitamente.
 
 [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

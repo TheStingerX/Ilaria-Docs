@@ -1,5 +1,7 @@
 # Installazione e aggiornamenti
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Su NVIDIA apri **System → Updates & App → Check for Updates**, installa la **3.0.0.1** con **Download & Restart**, poi controlla di nuovo per installare la **3.0.1**. Per l’aggiornamento manuale su NVIDIA o AMD Preview, chiudi l’app ed estrai lo ZIP di aggiornamento nella cartella della 3.0.0 che contiene `Ilaria RVC.exe`. Accetta la sostituzione dei file e riapri l’app. Lo ZIP contiene solo i file aggiornati. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · L’app nativa Windows ha pagine dedicate a Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. Premi F11 per lo schermo intero. Seleziona l’indice esplicitamente. La console System mostra i log di avvio e preparazione del training.
 
 > **[Ilaria RVC 3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Estrai lo ZIP da 5,14 GB in una nuova cartella e avvia `Ilaria RVC.exe`. Per la WebUI classica usa `app/ILARIA_RVC.bat` o `app/ILARIA_RVC_LOGS.bat`. Copia in `models/` le cartelle delle voci esistenti. Il pacchetto include Python 3.10, PyTorch 2.10, CUDA 12.8 e le risorse base del training.

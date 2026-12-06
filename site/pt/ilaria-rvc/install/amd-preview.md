@@ -1,5 +1,7 @@
 # Ilaria RVC 3.0.0 AMD Preview
 
+> **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Em NVIDIA, abre **System → Updates & App → Check for Updates**, instala **3.0.0.1** com **Download & Restart** e procura novamente a **3.0.1**. Para atualizar manualmente em NVIDIA ou AMD Preview, fecha a app e extrai o ZIP para a pasta da versão 3.0.0 que contém `Ilaria RVC.exe`. Substitui os ficheiros e volta a abrir a app. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
+
 [Descarregar AMD Preview 3.0.0 (ZIP · 5,95 GB)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true)
 
 Para Radeon compatíveis, usa o pacote AMD Preview 3.0.0. No Windows 11, configura Ubuntu 22.04 em WSL2 com WSLg e ROCm 6.4.2, extrai o ZIP e abre `Ilaria RVC.exe`. Em Ubuntu 22.04 nativo, usa o script incluído. Consulta `README-AMD.md` para os requisitos. Inclui PyTorch 2.6.0 e pacotes ROCm. Os testes em Radeon continuam pendentes.
