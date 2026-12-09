@@ -46,7 +46,7 @@ For compatible Radeon GPUs, use the separate 3.0.0 AMD Preview. On Windows 11, s
 
 ## Image and GIF tools
 
-- [**Ilaria Image Upscaler**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Enlarge photos, anime and illustrations locally on Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler)
+- [**Ilaria Image Studio**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Enlarge photos, anime and illustrations locally on Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Studio)
 - [**Ilaria GIF Maker**](non-rvc/visual-tools/ilaria-gif-maker/installation.md) · Convert videos to GIF, edit animations and reduce file size. [GitHub](https://github.com/TheStingerX/Ilaria-Gif-Maker)
 
 ## Start with your setup

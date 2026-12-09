@@ -1,11 +1,11 @@
 ---
-label: "Use Ilaria Image Upscaler"
+label: "Use Ilaria Image Studio"
 icon: ":mag:"
 order: 97
 permalink: /non-rvc/ilaria-image-upscaler/usage/
 ---
 
-# Use Ilaria Image Upscaler
+# Use Ilaria Image Studio
 
 ## Open and enhance an image
 
@@ -25,4 +25,8 @@ permalink: /non-rvc/ilaria-image-upscaler/usage/
 
 The Real-ESRGAN and RealESRNet profiles offer 1× to 6× output. At 1× the output dimensions stay the same. The fixed-scale models use CPU, so the device selector is disabled for them. If CUDA fails or runs out of memory with a supported model, try **CPU**, a smaller input or a lower output scale.
 
-[Installation and checkpoints](installation.md) · [Interface source](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio.py) · [Model profiles](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio_engine.py)
+## Compare models and restore images
+
+Open **Compare models** to compare upscalers and colorizers. You can download missing checkpoints directly from that dialog. To repair faces, you can use GFPGAN or CodeFormer. For black-and-white images, select a colorizer such as DeOldify Stable or DDColor.
+
+[Installation and checkpoints](installation.md) · [Interface source](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio.py) · [Model profiles](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio_engine.py)

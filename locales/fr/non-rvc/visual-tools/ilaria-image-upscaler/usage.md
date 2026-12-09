@@ -1,11 +1,11 @@
 ---
-label: "Utiliser Ilaria Image Upscaler"
+label: "Utiliser Ilaria Image Studio"
 icon: ":mag:"
 order: 97
 permalink: /non-rvc/ilaria-image-upscaler/usage/
 ---
 
-# Utiliser Ilaria Image Upscaler
+# Utiliser Ilaria Image Studio
 
 ## Ouvrir et améliorer une image
 
@@ -25,4 +25,8 @@ permalink: /non-rvc/ilaria-image-upscaler/usage/
 
 Les profils Real-ESRGAN et RealESRNet proposent des facteurs de sortie de 1× à 6×. Avec 1×, les dimensions en pixels restent identiques. Les modèles à facteur fixe sont exécutés sur le CPU et désactivent le sélecteur d’appareil. Si CUDA échoue ou manque de mémoire, essayez **CPU**, une image plus petite ou un facteur inférieur.
 
-[Installation et poids](installation.md) · [Code de l’interface](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio.py) · [Profils des modèles](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio_engine.py)
+## Comparer les modèles et restaurer des images
+
+Ouvrez **Compare models** pour comparer les modèles d’agrandissement et de colorisation. Vous pouvez télécharger les poids manquants depuis cette fenêtre. Pour restaurer des visages, utilisez GFPGAN ou CodeFormer. Pour des images en noir et blanc, choisissez un modèle de colorisation comme DeOldify Stable ou DDColor.
+
+[Installation et poids](installation.md) · [Code de l’interface](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio.py) · [Profils des modèles](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio_engine.py)

@@ -46,7 +46,7 @@ Per le Radeon compatibili usa il pacchetto separato AMD Preview 3.0.0. Su Window
 
 ## Strumenti per immagini e GIF
 
-- [**Ilaria Image Upscaler**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Ingrandisci foto, anime e illustrazioni in locale su Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler)
+- [**Ilaria Image Studio**](non-rvc/visual-tools/ilaria-image-upscaler/installation.md) · Ingrandisci foto, anime e illustrazioni in locale su Windows. [GitHub](https://github.com/TheStingerX/Ilaria-Image-Studio)
 - [**Ilaria GIF Maker**](non-rvc/visual-tools/ilaria-gif-maker/installation.md) · Converti video in GIF, modifica le animazioni e riduci il peso dei file. [GitHub](https://github.com/TheStingerX/Ilaria-Gif-Maker)
 
 ## Inizia con la configurazione

@@ -7,19 +7,17 @@ permalink: /non-rvc/ilaria-image-upscaler/installation/
 
 # Installation
 
-Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.
+Ilaria Image Studio v1 ist der Nachfolger von Ilaria Image Upscaler.
 
-## Das offizielle Windows-Paket einrichten
+## Portable Installation unter Windows (64 Bit)
 
-1. Lade das [offizielle v1-ZIP von Hugging Face](https://huggingface.co/TheStinger/Ilaria-Image-Upscaler/resolve/main/Ilaria%20Image%20Upscaler%20v1.zip?download=true) herunter und entpacke es in einen lokalen Ordner mit Schreibzugriff. Lass `Ilaria Image Upscaler.exe` neben dem Ordner `App`. Auf GitHub findest du den Quellcode und die [Versionshinweise zu v1](https://github.com/TheStingerX/Ilaria-Image-Upscaler/releases/tag/v1).
-2. Installiere **Python 3.10 oder 3.11 in der 64-Bit-Version** und füge `python` zum PATH hinzu. Das v1-ZIP enthält Python nicht.
-3. Starte `Ilaria Image Upscaler.exe`. Wenn weder eine portable Laufzeit noch eine Anwendungsumgebung vorhanden ist, ruft der Launcher `App/Setup.cmd` auf, um `App/.venv` anzulegen und die Abhängigkeiten zu installieren. Für diesen Schritt ist eine Internetverbindung erforderlich.
-4. Falls das Fenster nicht aufgeht, führe `App/Setup.cmd` direkt aus, um Fehlermeldungen zu sehen. Prüfe die Version mit `python --version`, schließe die Einrichtung ab und starte die EXE erneut.
+1. Lade das [offizielle ZIP-Archiv für v1](https://huggingface.co/TheStinger/Ilaria-Image-Studio/resolve/main/Ilaria%20Image%20Studio%20v1.zip?download=true) herunter und entpacke das gesamte Archiv in einen lokalen Ordner mit Schreibzugriff.
+2. Starte `Ilaria Image Studio.exe`. Lass die Datei neben dem Ordner `App` liegen.
 
-## Gerät und Modellgewichte
+Die portable Version enthält Python und PyTorch für CPU und NVIDIA CUDA. Du musst beides nicht separat installieren. Die App verwendet CUDA, wenn es verfügbar ist, sonst die CPU.
 
-Beginne mit **Auto** oder **CPU**. Unterstützte Real-ESRGAN- und RealESRNet-Profile können **GPU (CUDA)** mit einer kompatiblen NVIDIA-GPU, einem passenden Treiber und einer CUDA-fähigen PyTorch-Version nutzen. Installiere dafür eine geeignete PyTorch-Version in `App/.venv`. Falls du bereits die separate portable Laufzeit aus dem [Projekt-README](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/README.md) hast, erkennt der Launcher sie unter `App/runtime/pythonw.exe`. Diese Umgebung verwendet Python 3.10 und PyTorch mit CUDA 12.8.
+## Modellgewichte herunterladen
 
-Wähle ein Profil und klicke auf **Download checkpoint**. Die Gewichte liegen in `App/checkpoints`. Bei einem Profilwechsel, einer Änderung an **Denoise** im Profil **Photos** oder beim Aktivieren der Gesichtsrestaurierung können weitere Dateien erforderlich sein. Sobald die Gewichte für deine Einstellungen vorliegen, kannst du Bilder offline verarbeiten.
+Wähle ein Modellprofil und klicke bei Bedarf auf **Download checkpoint**. Das ZIP enthält keine Modellgewichte. Die App lädt sie in `App/checkpoints` herunter. Danach kannst du mit den heruntergeladenen Modellen offline arbeiten.
 
-[Anleitung zur Bedienung](usage.md) · [Projekt auf GitHub](https://github.com/TheStingerX/Ilaria-Image-Upscaler) · [Einrichtungsskript](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/Setup.cmd)
+[Anleitung zur Bedienung](usage.md) · [Versionshinweise](https://github.com/TheStingerX/Ilaria-Image-Studio/releases/tag/v1) · [GitHub](https://github.com/TheStingerX/Ilaria-Image-Studio)
