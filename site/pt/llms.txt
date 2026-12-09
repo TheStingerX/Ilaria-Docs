@@ -275,10 +275,10 @@
 ### Image & GIF Tools
 
 
-#### Ilaria Image Upscaler
+#### Ilaria Image Studio
 
-- [Instalação](https://docs.ilariarvc.shop/pt/non-rvc/visual-tools/ilaria-image-upscaler/installation.md): O Ilaria Image Upscaler v1 é um aplicativo para Windows de 64 bits que amplia fotos, imagens de anime e ilustrações no próprio PC.
-- [Usar o Ilaria Image Upscaler](https://docs.ilariarvc.shop/pt/non-rvc/visual-tools/ilaria-image-upscaler/usage.md): Clique em Open image… ou arraste uma imagem até a janela. Você pode abrir arquivos PNG, JPEG, WebP, BMP e TIFF.
+- [Instalação](https://docs.ilariarvc.shop/pt/non-rvc/visual-tools/ilaria-image-upscaler/installation.md): O Ilaria Image Studio v1 é o sucessor do Ilaria Image Upscaler.
+- [Usar o Ilaria Image Studio](https://docs.ilariarvc.shop/pt/non-rvc/visual-tools/ilaria-image-upscaler/usage.md): Clique em Open image… ou arraste uma imagem até a janela. Você pode abrir arquivos PNG, JPEG, WebP, BMP e TIFF.
 
 #### Ilaria GIF Maker
 

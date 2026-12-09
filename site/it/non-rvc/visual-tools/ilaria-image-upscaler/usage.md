@@ -1,4 +1,4 @@
-# Usare Ilaria Image Upscaler
+# Usare Ilaria Image Studio
 
 ## Apri e migliora un’immagine
 
@@ -18,4 +18,8 @@
 
 I profili Real-ESRGAN e RealESRNet consentono di scegliere una scala da 1× a 6×. A 1× le dimensioni in pixel restano uguali. I modelli a scala fissa usano la CPU e disabilitano la scelta del dispositivo. Se CUDA restituisce un errore o esaurisce la memoria, prova **CPU**, un’immagine più piccola o una scala inferiore.
 
-[Installazione e pesi](installation.md) · [Codice dell’interfaccia](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio.py) · [Profili dei modelli](https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio_engine.py)
+## Confrontare i modelli e restaurare le immagini
+
+Apri **Compare models** per confrontare modelli di ingrandimento e colorizzazione. Puoi scaricare i pesi mancanti direttamente da quella finestra. Per il restauro dei volti puoi usare GFPGAN o CodeFormer. Per le immagini in bianco e nero, scegli un modello di colorizzazione come DeOldify Stable o DDColor.
+
+[Installazione e pesi](installation.md) · [Codice dell’interfaccia](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio.py) · [Profili dei modelli](https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio_engine.py)

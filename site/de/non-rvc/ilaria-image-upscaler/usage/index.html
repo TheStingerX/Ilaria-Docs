@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849882120064">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154582939">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
 
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
-    <meta name="title" content="Ilaria Image Upscaler verwenden">
+    <meta name="title" content="Ilaria Image Studio verwenden">
     <meta name="description" content="Klicke auf Open image… oder ziehe ein Bild in das Fenster. Unterstützt werden PNG, JPEG, WebP, BMP und TIFF.">
 
     <!-- Canonical -->
@@ -22,13 +22,13 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://docs.ilariarvc.shop/de/non-rvc/ilaria-image-upscaler/usage/">
-    <meta property="og:title" content="Ilaria Image Upscaler verwenden">
+    <meta property="og:title" content="Ilaria Image Studio verwenden">
     <meta property="og:site_name" content="Ilaria Docs &#x1F496;">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://docs.ilariarvc.shop/de/non-rvc/ilaria-image-upscaler/usage/">
-    <meta name="twitter:title" content="Ilaria Image Upscaler verwenden">
+    <meta name="twitter:title" content="Ilaria Image Studio verwenden">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://docs.ilariarvc.shop/de/non-rvc/visual-tools/ilaria-image-upscaler/usage.md">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849882120064" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850154582939" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849882120064" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849882120064" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -175,7 +175,7 @@
                 <doc-page-actions></doc-page-actions>
 
                 <!-- Page content  -->
-<span id="use-ilaria-image-upscaler" class="docs-anchor"></span><h1 id="ilaria-image-upscaler-verwenden">Ilaria Image Upscaler verwenden</h1>
+<span id="use-ilaria-image-studio" class="docs-anchor"></span><h1 id="ilaria-image-studio-verwenden">Ilaria Image Studio verwenden</h1>
 <span id="open-and-enhance-an-image" class="docs-anchor"></span><h2 id="ein-bild-öffnen-und-verbessern">Ein Bild öffnen und verbessern</h2>
 <ol>
 <li>Klicke auf <strong>Open image…</strong> oder ziehe ein Bild in das Fenster. Unterstützt werden PNG, JPEG, WebP, BMP und TIFF.</li>
@@ -220,7 +220,9 @@
 </div>
 </retype-table>
 <p>Die Real-ESRGAN- und RealESRNet-Profile bieten Faktoren von 1× bis 6×. Bei 1× bleiben die Pixelmaße gleich. Modelle mit festem Faktor laufen auf der CPU und deaktivieren die Geräteauswahl. Wenn CUDA einen Fehler meldet oder der Speicher nicht ausreicht, versuche es mit <strong>CPU</strong>, einem kleineren Bild oder einem niedrigeren Faktor.</p>
-<p><a href="../installation/">Installation und Gewichte</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio.py">Quellcode der Oberfläche</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/studio_engine.py">Modellprofile</a></p>
+<span id="compare-models-and-restore-images" class="docs-anchor"></span><h2 id="modelle-vergleichen-und-bilder-restaurieren">Modelle vergleichen und Bilder restaurieren</h2>
+<p>Öffne <strong>Compare models</strong>, um Modelle zur Vergrößerung und Kolorierung zu vergleichen. Fehlende Modellgewichte kannst du direkt in diesem Fenster herunterladen. Für die Gesichtsrestaurierung stehen GFPGAN und CodeFormer zur Verfügung. Wähle für Schwarzweißbilder ein Kolorierungsmodell wie DeOldify Stable oder DDColor.</p>
+<p><a href="../installation/">Installation und Gewichte</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio.py">Quellcode der Oberfläche</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Studio/blob/v1/App/studio_engine.py">Modellprofile</a></p>
 
                 
                 <!-- Required only on API pages -->
@@ -255,7 +257,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:26:54.000Z">02/12/2026 · 23:26</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-09T18:01:55.000Z">09/12/2026 · 19:01</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
@@ -288,6 +290,6 @@
 
     <div id="retype-overlay-target"></div>
 
-        <script data-cfasync="false">window.__DOCS__ = { "title": "Ilaria Image Upscaler verwenden", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/non-rvc/visual-tools/ilaria-image-upscaler/usage.md" }</script>
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Ilaria Image Studio verwenden", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/non-rvc/visual-tools/ilaria-image-upscaler/usage.md" }</script>
 </body>
 </html>

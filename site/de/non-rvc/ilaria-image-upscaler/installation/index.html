@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849882120064">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154582939">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Installation">
-    <meta name="description" content="Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.">
+    <meta name="description" content="Ilaria Image Studio v1 ist der Nachfolger von Ilaria Image Upscaler.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/de/non-rvc/ilaria-image-upscaler/installation/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849882120064" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850154582939" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849882120064" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849882120064" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="de_DE">
-    <meta property="og:description" content="Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.">
+    <meta property="og:description" content="Ilaria Image Studio v1 ist der Nachfolger von Ilaria Image Upscaler.">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria und Mario spielen auf Handheld-Konsolen vor einem dunkelvioletten Hintergrund">
-    <meta name="twitter:description" content="Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.">
+    <meta name="twitter:description" content="Ilaria Image Studio v1 ist der Nachfolger von Ilaria Image Upscaler.">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria und Mario spielen auf Handheld-Konsolen vor einem dunkelvioletten Hintergrund">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/ilaria-image-upscaler/installation/">
@@ -176,18 +176,16 @@
 
                 <!-- Page content  -->
 <h1 id="installation">Installation</h1>
-<p>Ilaria Image Upscaler v1 vergrößert Fotos, Anime-Bilder und Illustrationen lokal auf einem Windows-PC mit 64 Bit.</p>
-<span id="set-up-the-official-windows-package" class="docs-anchor"></span><h2 id="das-offizielle-windows-paket-einrichten">Das offizielle Windows-Paket einrichten</h2>
+<p>Ilaria Image Studio v1 ist der Nachfolger von Ilaria Image Upscaler.</p>
+<span id="portable-setup-on-windows-x64" class="docs-anchor"></span><h2 id="portable-installation-unter-windows-64-bit">Portable Installation unter Windows (64 Bit)</h2>
 <ol>
-<li>Lade das <a href="https://huggingface.co/TheStinger/Ilaria-Image-Upscaler/resolve/main/Ilaria%20Image%20Upscaler%20v1.zip?download=true">offizielle v1-ZIP von Hugging Face</a> herunter und entpacke es in einen lokalen Ordner mit Schreibzugriff. Lass <code translate="no" v-pre>Ilaria Image Upscaler.exe</code> neben dem Ordner <code translate="no" v-pre>App</code>. Auf GitHub findest du den Quellcode und die <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler/releases/tag/v1">Versionshinweise zu v1</a>.</li>
-<li>Installiere <strong>Python 3.10 oder 3.11 in der 64-Bit-Version</strong> und füge <code translate="no" v-pre>python</code> zum PATH hinzu. Das v1-ZIP enthält Python nicht.</li>
-<li>Starte <code translate="no" v-pre>Ilaria Image Upscaler.exe</code>. Wenn weder eine portable Laufzeit noch eine Anwendungsumgebung vorhanden ist, ruft der Launcher <code translate="no" v-pre>App/Setup.cmd</code> auf, um <code translate="no" v-pre>App/.venv</code> anzulegen und die Abhängigkeiten zu installieren. Für diesen Schritt ist eine Internetverbindung erforderlich.</li>
-<li>Falls das Fenster nicht aufgeht, führe <code translate="no" v-pre>App/Setup.cmd</code> direkt aus, um Fehlermeldungen zu sehen. Prüfe die Version mit <code translate="no" v-pre>python --version</code>, schließe die Einrichtung ab und starte die EXE erneut.</li>
+<li>Lade das <a href="https://huggingface.co/TheStinger/Ilaria-Image-Studio/resolve/main/Ilaria%20Image%20Studio%20v1.zip?download=true">offizielle ZIP-Archiv für v1</a> herunter und entpacke das gesamte Archiv in einen lokalen Ordner mit Schreibzugriff.</li>
+<li>Starte <code translate="no" v-pre>Ilaria Image Studio.exe</code>. Lass die Datei neben dem Ordner <code translate="no" v-pre>App</code> liegen.</li>
 </ol>
-<span id="choose-a-device-and-download-models" class="docs-anchor"></span><h2 id="gerät-und-modellgewichte">Gerät und Modellgewichte</h2>
-<p>Beginne mit <strong>Auto</strong> oder <strong>CPU</strong>. Unterstützte Real-ESRGAN- und RealESRNet-Profile können <strong>GPU (CUDA)</strong> mit einer kompatiblen NVIDIA-GPU, einem passenden Treiber und einer CUDA-fähigen PyTorch-Version nutzen. Installiere dafür eine geeignete PyTorch-Version in <code translate="no" v-pre>App/.venv</code>. Falls du bereits die separate portable Laufzeit aus dem <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/README.md">Projekt-README</a> hast, erkennt der Launcher sie unter <code translate="no" v-pre>App/runtime/pythonw.exe</code>. Diese Umgebung verwendet Python 3.10 und PyTorch mit CUDA 12.8.</p>
-<p>Wähle ein Profil und klicke auf <strong>Download checkpoint</strong>. Die Gewichte liegen in <code translate="no" v-pre>App/checkpoints</code>. Bei einem Profilwechsel, einer Änderung an <strong>Denoise</strong> im Profil <strong>Photos</strong> oder beim Aktivieren der Gesichtsrestaurierung können weitere Dateien erforderlich sein. Sobald die Gewichte für deine Einstellungen vorliegen, kannst du Bilder offline verarbeiten.</p>
-<p><a href="../usage/">Anleitung zur Bedienung</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler">Projekt auf GitHub</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Upscaler/blob/v1/App/Setup.cmd">Einrichtungsskript</a></p>
+<p>Die portable Version enthält Python und PyTorch für CPU und NVIDIA CUDA. Du musst beides nicht separat installieren. Die App verwendet CUDA, wenn es verfügbar ist, sonst die CPU.</p>
+<span id="download-model-weights" class="docs-anchor"></span><h2 id="modellgewichte-herunterladen">Modellgewichte herunterladen</h2>
+<p>Wähle ein Modellprofil und klicke bei Bedarf auf <strong>Download checkpoint</strong>. Das ZIP enthält keine Modellgewichte. Die App lädt sie in <code translate="no" v-pre>App/checkpoints</code> herunter. Danach kannst du mit den heruntergeladenen Modellen offline arbeiten.</p>
+<p><a href="../usage/">Anleitung zur Bedienung</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Studio/releases/tag/v1">Versionshinweise</a> · <a href="https://github.com/TheStingerX/Ilaria-Image-Studio">GitHub</a></p>
 
                 
                 <!-- Required only on API pages -->
@@ -210,7 +208,7 @@
                         <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../non-rvc/ilaria-image-upscaler/usage/">
                             <span>
                                 <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
-                                <span class="block mt-1">Ilaria Image Upscaler verwenden</span>
+                                <span class="block mt-1">Ilaria Image Studio verwenden</span>
                             </span>
                             <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                         </a>
@@ -222,7 +220,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:19:28.000Z">02/12/2026 · 23:19</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-09T18:01:55.000Z">09/12/2026 · 19:01</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
