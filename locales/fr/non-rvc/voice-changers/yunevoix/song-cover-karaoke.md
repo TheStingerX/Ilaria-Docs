@@ -7,6 +7,8 @@ description: "Tutoriel complet pour débutants des fonctions hors ligne Song Cov
 ---
 # YuneVoix Song Cover et Karaoke - Guide Complet pour Débutants
 
+YUNE 2 est le moteur par défaut dans LIVE, Song Cover et Karaoke. Choisissez Whisper ou WavLM+ pour FlowEdit. Avec YUNE 2, le statut LIVE indique le repli Learned 4.
+
 [Aperçu et Configuration Requise](overview.md) · [Paramètres et Qualité Audio](settings.md) · [Premium, Licence et Aide](premium-and-troubleshooting.md)
 
 **Song Cover** et **Karaoke** sont des fonctions musicales hors ligne débloquées dans **YuneVoix PREMIUM** (`license.yvl`). Contrairement au mode **LIVE**, Song Cover et Karaoke disposent de leurs propres onglets de paramètres dédiés afin que vos réglages LIVE ne modifient pas accidentellement vos rendus de cover.
@@ -25,7 +27,7 @@ Song Cover sépare une chanson en voix et instrumental, convertit la voix vers l
    - **Vocals to convert :** **`Lead vocal only`** (par défaut, résultat le plus propre).
 5. **Ouvrez `Settings → Song Cover`** *(ou cliquez deux fois sur **Copy settings from LIVE** pour reprendre modèle, timbre, filtres et effets depuis LIVE)*.
 6. **Réglez Octave :** Laissez **`Auto`** (par défaut) ; si le rendu paraît trop aigu ou trop grave, réglez sur `−12`, `0` ou `+12`.
-7. **Choisissez Content engine :** **`Whisper`** (par défaut, timbre plus fidèle) ou **`WavLM+`** (moins de bourdonnement sur les notes soufflées, mots légèrement moins précis ; pris en charge sur NVIDIA et AMD DirectML).
+7. YUNE 2 est le moteur par défaut dans LIVE, Song Cover et Karaoke. Choisissez Whisper ou WavLM+ pour FlowEdit. Avec YUNE 2, le statut LIVE indique le repli Learned 4.
 8. **Choisissez Model et Model method :**
    - **Model :** **`base`** (par défaut, recommandé) ou **`fine-tuned`**.
    - **Model method :** **`Classic`** (`10 × Euler` recommandé pour les covers), **`Learned 4 steps`** ou **`FlowEdit 3+1`**.

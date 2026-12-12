@@ -7,7 +7,9 @@ permalink: /non-rvc/tts/voicestudio/long-projects/
 
 # VoiceStudio · Narration and long projects
 
-[VoiceStudio v0.5.8 · Narration and long projects](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-batch.md)
+VoiceStudio 0.6.0 restores updates to the original repository. Stories can assign voices to characters found in prose, and Dubbing shows translator accuracy beside each option.
+
+[VoiceStudio v0.6.0 · Narration and long projects](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-batch.md)
 
 ## Plan scripts and segments
 

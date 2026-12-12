@@ -7,7 +7,25 @@ permalink: /ilaria-rvc/noregretsrvc/version-history/
 
 # NoRegretsRVC · Versionsverlauf
 
-> **Neueste Version** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+> **Neueste Version** · [Beta 0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.1
+
+**Lightning AI.** Importiere das Notebook, installiere bei Bedarf auf CPU und wechsle vor dem Öffnen von Port 6969 zur GPU. Dateien bleiben erhalten. Automatisches Abschalten ist konfigurierbar. Ohne natives BF16 wird FP16 genutzt.
+
+[0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.0
+
+**Train** bereitet Daten vor und trainiert. **Convert** bündelt Samples, TTS und Konvertierung mit `.pth` und optionalem Index. **Models** enthält Voice Blender. **Diagnostics** nutzt Messungen und Hörtests. Peak-Normalisierung auf 0,9 ist standardmäßig aus. Der Index lässt sich separat erstellen.
+
+[0.6.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.0)
+
+## Beta 0.5.0 / 0.4.0
+
+v0.5.0 führte fünf WebUI-Tabs ein, entfernte Generator und Kaggle Inline und legte Applio 3.7.2 und Gradio 6.33.0 fest. v0.4.0 wechselte zu Gradio und überarbeitete die Diagnose.
+
+[0.5.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.5.0) · [0.4.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.4.0)
 
 ## Beta 0.3.0
 

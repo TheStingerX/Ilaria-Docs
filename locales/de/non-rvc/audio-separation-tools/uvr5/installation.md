@@ -11,7 +11,7 @@ Die offiziellen Windows- und macOS-Pakete bringen eine isolierte Python- und PyT
 
 ## 1. Den richtigen Build herunterladen
 
-1. **Standard-Release (v5.6.0)**: Installer über [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases) laden.
+1. **Standard-Release (v5.6.0)**: Installer über [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6) laden.
 2. **Beta Roformer-Patches (Empfohlen)**: für **BS-Roformer**, **Mel-Roformer**, **SCNet**, **Bandit** und **Demudder** einen Standalone- oder Patch-Installer von [uvr_update_patches](https://github.com/TRvlvr/model_repo/releases/tag/uvr_update_patches) laden:
    - **Die meisten modernen GPUs (NVIDIA / DirectML / macOS)**: Standalone-Beta **Patch #13** (`UVR_Patch_1_15_25_22_30_BETA`) nutzen und optional **Patch #14** (`UVR_Patch_1_21_25_2_28_BETA`) für **Demudder** darüber installieren.
    - **NVIDIA RTX 5000-Serie**: dedizierten Standalone-Build **CUDA 12.8** (`UVR_Patch_4_24_25_20_11_BETA_full_cuda_12.8`) nutzen, der Demudder bereits enthält. *(Nicht kompatibel mit AMD/Intel oder älteren NVIDIA-Karten.)*

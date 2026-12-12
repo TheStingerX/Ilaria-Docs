@@ -26,7 +26,6 @@ description: "Grava sessões diretamente no CausalVC Realtime (inicia primeiro a
 - **Volume envelope**: `0` segue exatamente o volume do teu microfone; `1` mantém o volume próprio do modelo.
 - **Fast GPU replay** *(ativo por predefinição)*: grava o trabalho da GPU uma vez e repete-o em cada bloco - cerca de **2× mais rápido** e muito mais estável (ex. uma RTX 5050 converte um chunk de `20 ms` em `4,4 ms` em vez de `9,7 ms`). Desliga apenas se a tua GPU falhar com ele.
 - **Auxiliares de qualidade e costuras**:
-  - **Soften sudden treble**: suaviza cliques breves nos agudos a meio da palavra (adiciona `5 ms` de atraso).
   - **Match level across seams**: mantém o nível dos agudos estável entre blocos (sem atraso extra).
   - **Hold context during silence**: recorda as últimas palavras nas pausas para a primeira palavra após o silêncio não sair arrastada.
   - **Silence detection**: **Loudness** (`-50 dBFS`) para divisões silenciosas; **Voice detection (experimental)** usa RNNoise para que ventoinhas/zumbidos não contem como fala.
@@ -34,9 +33,13 @@ description: "Grava sessões diretamente no CausalVC Realtime (inicia primeiro a
 ## 2. Limpeza de som (`Noise Reduction`)
 
 - **Input noise reduction**: remove teclado, ventoinhas e ruído ambiente antes da conversão:
-  - **Hushwire (Amazon Voice Focus)** *(predefinição)*: limpeza mais forte e voz mais natural; adiciona cerca de **31 ms** de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso.
+  - **Hushwire (Amazon Voice Focus)** *(predefinição)*: limpeza mais forte e voz mais natural; adiciona cerca de **31 ms** de atraso. O modelo é transferido uma vez dos servidores da Amazon só após aceitares o aviso. Usa o seletor do Hushwire para escolher a intensidade da redução de ruído. `c20` é o modelo predefinido. `c10` usa menos CPU e remove menos ruído. Os valores mais altos removem mais ruído e usam mais CPU.
   - **RNNoise**: limpeza mais leve com menor atraso (**20 ms**).
 - **Output noise reduction**: limpa chiado na saída com spectral gating. Deixa **desligado** a menos que ouças chiado.
+- **Vowel smoothing** é um controlo global em **Sound cleanup**.
+- **Content look-back**: duração do áudio anterior que o modelo usa para cada bloco. O valor predefinido de `500 ms` ajuda a estabilizar as notas sustentadas sem acrescentar atraso.
+- **Soften sudden treble**: suaviza cliques breves nos agudos a meio da palavra (adiciona `5 ms` de atraso). **Soften sudden treble** está desativado por predefinição desde a v0.5.0.
+- O **filtro passa-baixo** reduz o aliasing das vozes v4.
 
 ## 3. Gravação (página `Recording`)
 

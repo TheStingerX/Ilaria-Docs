@@ -3,11 +3,35 @@ label: "Changelog"
 icon: ":memo:"
 order: 94
 permalink: /non-rvc/causal-voice-changer/changelog/
-description: "Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.4.5 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes."
+description: "Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.5.0 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes."
 ---
 # Causal Voice Changer Changelog
 
 [GitHub-Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases)
+
+## v0.5.0 (11/12/2026)
+
+Beim Training ist v4.5 jetzt die Standardbasis. Realtime lädt automatisch eine robustere Tonhöhenerkennung und einen robusteren Inhaltsencoder für verrauschte Eingaben herunter, verarbeitet unruhige Passagen und Oktavfehler besser, ergänzt einen Formantregler, deaktiviert den Höhenfilter standardmäßig und korrigiert die Ausrichtung der Frames im Stimmindex. Im Trainingsfenster lassen sich frühere Durchläufe über ein Menü fortsetzen oder ihre Trainingsdaten löschen.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+Realtime ergänzt einen Regler für den vorherigen Audiokontext mit 0,5 Sekunden als Standard. Die globale Eingangsverstärkung liegt jetzt unter Audio > Input, die globale Vokalglättung unter Sound cleanup. Die Hushwire-Modellauswahl ist standardmäßig auf c20 eingestellt. Die Höhenanpassung ist bei v4.5-Stimmen standardmäßig aus, Blockgrößen werden in Millisekunden angezeigt und Windows-Schieberegler folgen beim Ziehen korrekt. Das Training speichert beim Schließen die Warteschlange und mittelt die Schritte pro Sekunde über die letzten 20 Schritte.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Ein selektiverer Upsampling-Filter unterdrückt gespiegelte Obertöne bei Stimmen, die auf Basis v4.5 trainiert wurden. Das Training läuft schneller, die Höhenanpassung wurde überarbeitet und ein seltener Absturz beim Stimmwechsel unter Windows wurde behoben.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
 
 ## v0.4.5 (02/12/2026)
 

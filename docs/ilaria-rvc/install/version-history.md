@@ -3,7 +3,7 @@ label: "Version history and release differences"
 icon: ":clock3:"
 order: 81
 permalink: /ilaria-rvc/version-history/
-description: "Ilaria RVC 3.0.1 · NVIDIA · AMD Preview"
+description: "Ilaria RVC 3.0.2 · NVIDIA · AMD Preview"
 ---
 # Version history and release differences
 
@@ -13,12 +13,13 @@ description: "Ilaria RVC 3.0.1 · NVIDIA · AMD Preview"
 
 ## Which version does this documentation describe?
 
-**3.0.0** · Extract the 5.14 GB ZIP into a new folder and run `Ilaria RVC.exe`. For the classic Web UI, run `app/ILARIA_RVC.bat` or `app/ILARIA_RVC_LOGS.bat`. Copy existing voice folders into `models/`. The package includes Python 3.10, PyTorch 2.10, CUDA 12.8 and base training assets.
+**[3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · **3.0.0 (base)** · Extract the 5.14 GB ZIP into a new folder and run `Ilaria RVC.exe`. For the classic Web UI, run `app/ILARIA_RVC.bat` or `app/ILARIA_RVC_LOGS.bat`. Copy existing voice folders into `models/`. The package includes Python 3.10, PyTorch 2.10, CUDA 12.8 and base training assets.
 
 ## All releases
 
 | Release | Highlights |
 | --- | --- |
+| [3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2) | In the desktop app, embedder and pretrained downloads are now under **Advanced Stuff → Training Downloads**. Search the catalog or filter by sample rate. The four training stages have separate logs and clearer progress, error and save states. Navigation, model drag and drop, the dashboard and the compact TTS layout have been improved. In **System & Updates → Updates & App**, check for updates. From **3.0.1**, install **3.0.1.1** using **Download & Restart**, then repeat for **3.0.2**. The update ZIPs are for the integrated updater. For a fresh install, start from the full 3.0.0 Windows package. |
 | [3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1) | In the desktop app, **Use microphone** is available in Single and Batch Inference. Select an input, record, and stop to load the clip. Batch adds each clip to the input list. **Refresh devices** updates the list and keeps the selected input while available. The startup badge shows the installed version. On NVIDIA, open **System → Updates & App → Check for Updates**, install **3.0.0.1** with **Download & Restart**, then check again for **3.0.1**. For a manual update on NVIDIA or AMD Preview, close the app and extract the update ZIP into the existing 3.0.0 folder containing `Ilaria RVC.exe`. Accept file replacement and reopen the app. The ZIP contains only updated files. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true) |
 | [3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0) | The native Windows app has dedicated Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard and System pages. Press F11 for full screen. Select the index explicitly. The System console shows startup and training preparation logs. Batch size defaults to 8 and goes up to 64 per GPU. Step-based training can opt into experimental EMA. Preview and export then use averaged weights, which checkpoints also retain. At 44.1 kHz use RefineGAN with pitch guidance. Precision can be selected explicitly or automatically based on the GPUs. Local weight conversion accepts multiple files. [Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true) · [Download AMD Preview 3.0.0 (ZIP · 5.95 GB)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0-AMD.zip?download=true) |
 | [2.5.1](https://huggingface.co/TheStinger/Ilaria_RVC/blob/main/releases/2.5.1/RELEASE-NOTES.md) | Adds ONNX export for pitch-guided RVC HiFi-GAN models, exact restoration to `.pth` from ONNX files made by Ilaria RVC, an installed-model selector and 49 pretrained entries. Some entries are download-only and include compatibility notes. The full Windows package is 2.4.7. To update from 2.4.2–2.5.0, use **Other → Update Ilaria RVC → Check for updates → Download and restart**. The update ZIP excludes the runtime and model weights. [Windows update ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/2.5.1/ILARIA_RVC-update-2.5.1.zip?download=true) [ONNX conversion guide](../manage/onnx-converter.md) · [Ilaria RVC 2.5.1 AMD Preview](amd-preview.md) |

@@ -19,6 +19,7 @@ Après avoir exécuté `run-training` au moins une fois et préparé une voix `.
    - Choisissez **Microphone / audio device** pour parler en direct.
    - *(Ou **Audio file** pour tester une voix en passant un fichier enregistré dans le modèle.)*
 2. **Input device** : sélectionnez votre microphone physique.
+   - **Input gain** : ajuste votre micro avant conversion.
 3. **Output device** : choisissez où envoyer la voix convertie.
    - Pour **Discord, OBS, VRChat ou les jeux**, installez un câble audio virtuel (comme **VB-CABLE** sous Windows), choisissez **`CABLE Input`** ici, puis sélectionnez **`CABLE Output`** comme micro dans Discord/OBS.
 4. **Monitor device** *(optionnel)* : choisissez votre **casque** pour vous entendre. Laissez **Disabled** sinon.
@@ -46,9 +47,11 @@ Le **Noise gate** s’applique à toutes les voix après la réduction du bruit 
 > - **Haut-parleurs et fuite du casque :** Évitez les haut-parleurs : le son peut repasser dans votre micro et créer un son doublé, de l'écho ou convertir aussi la voix d'autres personnes. Cela peut également arriver avec un casque s'il est trop fort ou insuffisamment fermé et isolé.
 > - **Monitoring :** Entendre votre propre voix convertie dans votre casque est une fonction optionnelle séparée à n'activer qu'en cas de besoin. Évitez les chemins audio dupliqués, l'écho et le loopback.
 
-**Retour audio et périphériques**. Depuis la v0.4.5, vous pouvez activer ou désactiver le retour audio par raccourci et filtrer la liste des périphériques sous Windows. Realtime propose aussi une option de lissage et un filtre passe-bas activé par défaut pour réduire le repliement spectral des voix v4.
+**Retour audio et périphériques**. Depuis la v0.4.5, vous pouvez activer ou désactiver le retour audio par raccourci et filtrer la liste des périphériques sous Windows.
 
 ## 2. Choisir et régler votre voix (page `Model`)
+
+Realtime télécharge automatiquement le détecteur de hauteur et l’encodeur de contenu mis à jour, tous deux plus robustes au bruit d’entrée.
 
 1. Choisissez **Model** (et **Checkpoint** si plusieurs étapes sont sauvegardées).
 2. **Pitch (semitones)** : décalez votre hauteur en demi-tons (`+12` = une octave au-dessus, `-12` = une octave en dessous).
@@ -57,13 +60,13 @@ Le **Noise gate** s’applique à toutes les voix après la réduction du bruit 
    - **Pitch offset (Hz)** : ajoute un décalage fixe en Hz après le décalage en demi-tons. Positif = resserre l'étendue ; négatif = l'élargit.
    - **Pitch ceiling (Hz)** et **Above the ceiling (%)** : limite les pics trop aigus au-dessus du plafond tout en gardant les notes en dessous justes (idéal pour chanter ; `0%` bloque au plafond).
    - **Pitch curve** ajuste la hauteur sur l’ensemble de la tessiture. Choisissez un préréglage ou modifiez le graphique personnalisé.
-4. **Formant** : modifie la résonance vocale sans changer la hauteur (`0` = formant naturel du modèle).
+4. **Formant (semitones)** : modifie la résonance vocale sans changer la hauteur (`0` = formant naturel du modèle). Le curseur ajoute `15 ms` de délai lorsqu’il est actif.
+   - Le **filtre passe-bas** réduit le repliement spectral des voix v4.
 5. **Index (%)** *(désactivé par défaut)* : tire chaque bloc de 20 ms vers les moments les plus proches de l'audio d'entraînement. Trop haut peut brouiller les mots.
    - **Consonant protection** *(actif si Index > 0)* : préserve souffles et consonnes (`s`, `t`, `k`).
 
 ## 3. Régler les niveaux (`Levels`)
 
-- **Input gain** : ajuste votre micro avant conversion.
 - **Output gain** : volume envoyé vers Discord/OBS/jeux.
 - **Monitor gain** : volume entendu uniquement dans votre casque.
 - **Output level (LUFS)** : parlez pendant la conversion puis cliquez sur **Apply** pour viser **Voice chat (`-21 LUFS`)** ou **Streaming (`-16 LUFS`)**.

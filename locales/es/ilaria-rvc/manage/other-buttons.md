@@ -8,6 +8,8 @@ description: "Utilice Otro para administrar archivos, inspeccionar o combinar mo
 
 # Todos los demás paneles explicados
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Las descargas de embedders y preentrenados están en **Advanced Stuff → Training Downloads**, con búsqueda y filtro por frecuencia. Las cuatro fases de entrenamiento tienen registros separados. Mejoran la navegación, el panel, el arrastre de modelos y TTS en pantallas pequeñas.
+
 [Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Utilice **Otro** para administrar archivos, inspeccionar o combinar modelos, revisar audio y mantener la aplicación. Comience por decidir si necesita un modelo de inferencia, un codificador de contenido o un par de entrenamiento G/D. Pertenecen a diferentes partes de RVC.

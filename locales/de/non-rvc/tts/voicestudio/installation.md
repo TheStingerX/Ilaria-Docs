@@ -7,11 +7,13 @@ permalink: /non-rvc/tts/voicestudio/installation/
 
 # VoiceStudio · Installation
 
-[VoiceStudio v0.5.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8) · [GitHub](https://github.com/debpalash/VoiceStudio)
+VoiceStudio 0.6.0 bezieht Updates wieder aus dem Originalrepository. Stories weist Figuren Stimmen zu. Dubbing zeigt die Genauigkeit der Übersetzer.
+
+[VoiceStudio v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) · [GitHub](https://github.com/debpalash/VoiceStudio)
 
 ## Vorbereitung
 
-Wähle das Paket der Version 0.5.8 für dein System. Unter Windows x64 nutze die x64-EXE, auf Apple Silicon das arm64-DMG und auf Linux x64 DEB oder AppImage. Windows ARM kann das x64-Backend emulieren. Auf Intel-Macs prüfe die Option für ein entferntes Backend.
+Wähle das Paket der Version 0.6.0 für dein System. Unter Windows x64 nutze die x64-EXE, auf Apple Silicon das arm64-DMG und auf Linux x64 DEB oder AppImage. Windows ARM kann das x64-Backend emulieren. Auf Intel-Macs prüfe die Option für ein entferntes Backend.
 
 ## Erster Test
 

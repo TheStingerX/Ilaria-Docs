@@ -7,6 +7,8 @@ description: "Vollständige Einsteiger-Anleitung zum Erstellen von Voice Bank .y
 ---
 # Voice Bank und Live-Nutzung
 
+YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4.
+
 Nutze diese Anleitung, um Stimmen in der **Voice Bank** zu erstellen, YuneVoix an **Discord, OBS, Spiele oder VRChat** zu routen, die integrierten Monitoring-Regler zu nutzen und die richtige **Model method** für LIVE auszuwählen. Eine vollständige Erklärung jedes Reglers findest du unter [Einstellungen & Audioqualität](settings.md).
 
 ## 1. Stimmen erstellen und teilen (Voice Bank)
@@ -76,7 +78,7 @@ Du kannst **Model method** unter **`Settings → Voice & Timbre`** (und separat 
 
 - Startet von **deiner eigenen Stimme** statt von Rauschen und ändert nur die Stimmidentität, um **Atemzüge, Flüstern, Lachen und Artikulation** besser zu erhalten (laut Angaben bei etwa **60%** der GPU-Zeit des Modells).
 - **LIVE-Voraussetzung:** Benötigt eine **5-20 Sekunden** lange Probe deiner eigenen normalen Sprache unter **`Settings → Voice & Timbre → "Sample of your voice…"`** (gespeichert als `my_voice.yvoice`).
-- **Automatischer Fallback:** Ohne diese Probe fällt FlowEdit 3+1 automatisch auf **Learned 4 steps** zurück, und die LIVE-Statuszeile weist dich darauf hin. Mit der experimentellen **AMD MIGraphX**-Engine laufen alle Modellmethoden als **Classic** (10 × Euler).
+- YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4.
 - **Raum- & Mikrofon-Tipp:** Da FlowEdit mehr von deinem eigenen Timbre und Raumklang behält, helfen ein ruhiger Raum oder die Eingangsreinigung **`DF3`**, die Ausgabe sauber zu halten.
 
 ---
@@ -86,7 +88,7 @@ Du kannst **Model method** unter **`Settings → Voice & Timbre`** (und separat 
 - **Microphone level (`Settings → General`):** Beobachte die Pegelanzeige und stelle die Windows-Mikrofonverstärkung so ein, dass laute Sprache Spitzen nahe **`−6 dBFS`** erreicht. Ein zu leises Mikrofon ist die häufigste Ursache für robotische oder "Unterwasser"-Ausgabe.
 - **Input cleaning (`Settings → General`):** Lasse **`DF3`** in lauteren Räumen an (entfernt Tippen, Klicks und Rauschen; `+30 ms`). In ruhigen Räumen, falls Lachen oder Atemzüge abgeschnitten werden, lasse **Speech gate** aus und teste **`Gentle`**.
 - **Smooth out vocal fry (`Settings → Voice & Timbre`, und `Settings → Karaoke`):** Wenn du sehr tief oder mit knarziger Stimme sprichst/singst und das Ziel kratzig klingt, aktiviere **Smooth out vocal fry** (wirkt live; Luftigkeit bleibt erhalten).
-- **Pitch & Content-Engine:** Stelle **Pitch shift** (`Settings → Pitch & Autotune`) oder einen **Automatic pitch**-Modus ein und vergleiche **Whisper** (Standard) vs. **WavLM+** (`Settings → Voice & Timbre`, unterstützt auf NVIDIA und AMD DirectML) nach Gehör.
+- YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4.
 
 ### Spielen während LIVE läuft
 

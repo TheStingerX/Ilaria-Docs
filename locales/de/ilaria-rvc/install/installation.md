@@ -7,6 +7,8 @@ description: "Ilaria RVC 3.0.0 · NVIDIA CUDA 12.8 · AMD Preview ROCm 6.4.2"
 ---
 # Installation und Updates
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Installiere unter **System & Updates → Updates & App** von **3.0.1** aus zuerst **3.0.1.1**, danach **3.0.2**. Die ZIP-Dateien sind für den integrierten Updater. Für eine Neuinstallation nutze das vollständige 3.0.0-Paket.
+
 > **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Öffne unter NVIDIA **System → Updates & App → Check for Updates**. Installiere **3.0.0.1** mit **Download & Restart** und suche danach **3.0.1**. Schließe für das manuelle Update unter NVIDIA oder AMD Preview die App und entpacke das Update-ZIP in den 3.0.0-Ordner mit `Ilaria RVC.exe`. Ersetze die Dateien und starte die App neu. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
 
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Die native App enthält Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard und System. F11 schaltet Vollbild um. Wähle den Index ausdrücklich aus.

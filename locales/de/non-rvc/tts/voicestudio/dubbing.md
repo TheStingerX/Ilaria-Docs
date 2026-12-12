@@ -7,7 +7,9 @@ permalink: /non-rvc/tts/voicestudio/dubbing/
 
 # VoiceStudio · Videos synchronisieren
 
-[VoiceStudio v0.5.8 · Videos synchronisieren](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/dubbing/multi-speaker-guide.md)
+VoiceStudio 0.6.0 bezieht Updates wieder aus dem Originalrepository. Stories weist Figuren Stimmen zu. Dubbing zeigt die Genauigkeit der Übersetzer.
+
+[VoiceStudio v0.6.0 · Videos synchronisieren](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/dubbing/multi-speaker-guide.md)
 
 ## Vorbereitung
 

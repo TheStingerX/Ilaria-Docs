@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/engines/
 
 # VoiceStudio · Modèles et accélération
 
-[VoiceStudio v0.5.8 · Modèles et accélération](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/engines/README.md)
+[VoiceStudio v0.6.0 · Modèles et accélération](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/engines/README.md)
 
 ## Préparation
 

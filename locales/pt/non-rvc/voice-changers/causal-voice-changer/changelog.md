@@ -3,11 +3,35 @@ label: "Changelog"
 icon: ":memo:"
 order: 94
 permalink: /non-rvc/causal-voice-changer/changelog/
-description: "Histórico completo de versões e changelog do Causal Voice Changer (CVC) da v0.1.0 à v0.4.5, com suporte a GPUs NVIDIA antigas, base 100 Hz v4 e melhorias em tempo real."
+description: "Histórico completo de versões e changelog do Causal Voice Changer (CVC) da v0.1.0 à v0.5.0, com suporte a GPUs NVIDIA antigas, base 100 Hz v4 e melhorias em tempo real."
 ---
 # Changelog do Causal Voice Changer
 
 [Lançamentos no GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
+
+## v0.5.0 (11/12/2026)
+
+A v4.5 passa a ser a base predefinida do treino. O Realtime transfere automaticamente um detetor de tom e um codificador de conteúdo mais resistentes ao ruído, lida melhor com passagens irregulares e erros de oitava, adiciona um controlo de formantes, desativa por predefinição a atenuação de agudos e corrige o alinhamento das tramas do índice. A janela de treino inclui um menu para retomar sessões anteriores ou apagar os respetivos dados.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+O Realtime acrescenta um controlo de contexto anterior com uma predefinição de 0,5 segundos, move o ganho de entrada global para Audio > Input e a suavização global de vogais para Sound cleanup. O Hushwire ganha um seletor de modelos com c20 por predefinição. O ajuste de agudos está desativado por predefinição nas vozes v4.5, a duração dos blocos é indicada em milissegundos e os controlos de deslize no Windows acompanham o arrasto corretamente. O treino guarda a fila ao fechar e mostra a média de passos por segundo dos últimos 20 passos.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Um filtro de sobreamostragem mais seletivo reduz os harmónicos espelhados nas vozes treinadas com a base v4.5. O treino é mais rápido, o ajuste de agudos foi revisto e foi corrigida uma falha rara no Windows ao trocar de voz.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
 
 ## v0.4.5 (02/12/2026)
 

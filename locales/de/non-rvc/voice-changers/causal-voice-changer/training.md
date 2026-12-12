@@ -11,7 +11,7 @@ Beim Erstellen einer Stimme in Causal Voice Changer wird der Basis-Decoder auf d
 
 > **Lizenzhinweis**: Stimmen, die auf dem enthaltenen Basismodell trainiert wurden, dürfen nicht kommerziell genutzt werden.
 
-Die **Basis v4.5** ist optional. Wähle sie beim Training einer Stimme im Dropdown für die Basis aus. Sie reduziert Aliasing hoher Obertöne und soll Atemgeräusche verbessern. Die Realtime-Bibliothek zeigt, welche Stimmen sich aktualisieren oder neu trainieren lassen. Trainiere eine Stimme erneut, um die Änderungen an der Frame-Lautstärke aus v0.4.4.1 zu nutzen.
+Die **Basis v4.5** ist seit v0.5.0 voreingestellt. Sie reduziert Aliasing hoher Obertöne und soll Atemgeräusche verbessern. Die Realtime-Bibliothek zeigt, welche Stimmen sich aktualisieren oder neu trainieren lassen. Trainiere eine Stimme erneut, um die Änderungen an der Frame-Lautstärke aus v0.4.4.1 zu nutzen.
 
 ## 1. Audio vorbereiten
 
@@ -30,7 +30,7 @@ Die **Basis v4.5** ist optional. Wähle sie beim Training einer Stimme im Dropdo
    - **Save every**: Intervall für `.cvc`-Checkpoints (Standard `10.000`).
    - **Custom base** *(optional)*: aktivieren, um statt der Standard-EARS-Basis ein eigenes Basismodell aus `custom-base/` zu nutzen.
 3. Klicke auf **Start**.
-4. Du kannst jederzeit **Stop** klicken (oder das Fenster schließen) - CVC speichert einen Checkpoint, sodass du später mit demselben Modellnamen **fortsetzen** kannst.
+4. Klicke auf **Stop**, um einen Checkpoint zu speichern. Über das Menü **Continue a training** kannst du einen früheren Lauf fortsetzen oder dessen Trainingsdaten löschen. Beim Schließen des Trainingsfensters wird die Warteschlange gespeichert. Setze sie mit **Resume queue** fort.
 
 ## 3. Über die Kommandozeile trainieren (Optional)
 

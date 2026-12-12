@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/troubleshooting/
 
 # VoiceStudio · Fehlerbehebung
 
-[VoiceStudio v0.5.8 · Fehlerbehebung](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/install/troubleshooting.md)
+[VoiceStudio v0.6.0 · Fehlerbehebung](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/install/troubleshooting.md)
 
 ## Vorbereitung
 

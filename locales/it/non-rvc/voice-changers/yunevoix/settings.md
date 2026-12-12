@@ -3,13 +3,16 @@ label: "Impostazioni e qualità audio"
 icon: ":gear:"
 order: 96
 permalink: /non-rvc/yunevoix/settings/
-description: "Guida completa per principianti a ogni impostazione di YuneVoix v0.7.1 tra General, Voice & Timbre, Pitch & Autotune, EQ & Filters ed Effects."
+description: "YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML"
 ---
 # Impostazioni di YuneVoix Spiegate - Guida Completa alla Qualità Audio
 
+**YUNE 2** è il motore dei contenuti predefinito di YUNE Base in LIVE, Song Cover e Karaoke. Filtra il rumore, rende più chiare le parole, conserva respiri e sussurri leggeri, riproduce le risate con la voce di destinazione e avvicina leggermente il timbro al risultato desiderato. Il tempo GPU indicato scende da circa 56 a 50 ms per blocco e la memoria da circa 5,3 a 4,3 GB. Per il confronto usa Whisper o WavLM+ in **Engine & timbre → Content engine**. Con YUNE 2, FlowEdit ripiega su **Learned 4** e la riga di stato LIVE lo segnala. Per usare FlowEdit scegli Whisper o WavLM+.
+
+
 [Panoramica e requisiti](overview.md) · [Voice Bank e uso LIVE](usage.md) · [Song Cover e Karaoke](song-cover-karaoke.md)
 
-Questo riferimento spiega ogni impostazione documentata in YuneVoix **v0.7.1** (NVIDIA e AMD). Nella documentazione dello sviluppatore:
+Questo riferimento spiega ogni impostazione documentata in YuneVoix **v0.8.0** (NVIDIA e AMD). Nella documentazione dello sviluppatore:
 - **"Works live"** significa che la modifica ha effetto immediato mentre LIVE è in esecuzione.
 - **"At the next START"** significa che devi fermare LIVE e premere di nuovo **START**.
 
@@ -32,7 +35,7 @@ Questi controlli gestiscono pulizia ingresso, monitoraggio, volume d'uscita, buf
 | **Models folder** | Vuoto (`models` accanto a `.exe`) | Globale | Punta a una cartella personalizzata per modelli e voci. | Lascialo vuoto se non sposti `models` altrove. |
 | **Save diagnostic recordings** | `Off` | Diagnostica | Salva WAV di ciò che il motore ha ricevuto e prodotto (si ferma dopo 10 min; torna off al riavvio). | Attivalo **solo** per segnalare un problema; controlla l'audio per eventuali dati personali prima di inviarlo. |
 | **Restore default settings** | Pulsante azione | Globale | Ripristina tutte le impostazioni predefinite. | Le voci salvate e i dispositivi selezionati restano intatti. |
-| **AMD graphics engine** *(solo build AMD)* | `DirectML` | Dopo riavvio | Alterna tra **DirectML** (predefinito, GPU dedicata) e **MIGraphX** sperimentale. | Lascia su **DirectML** per `WavLM+` e `FlowEdit 3+1`. **MIGraphX** richiede Windows 11 24H2+, Adrenalin 25.10.13.09+, 10–30 min di compilazione iniziale e disabilita `WavLM+`, `FlowEdit 3+1`, `Learned 4 steps` e le opzioni esclusive di Classic (tutto viene eseguito come Classic, 10 × Euler). |
+| **AMD GPU** | DirectML | **Settings → Models and GPU** | Windows ML (ONNX Runtime 1.30) | DirectML resta predefinito su AMD. |
 
 > **Pulizia vs. Volume vs. Limiter vs. Buffer:** *Input cleaning* rimuove il rumore di fondo prima che l'AI ascolti; *Output volume* cambia il volume; *Peak limiter* evita distorsioni improvvise; *Output buffer* scambia latenza per stabilità contro i crepitii.
 
@@ -48,15 +51,15 @@ Controlla quanto l'uscita segue il Voice Bank target rispetto alla tua voce, e q
 - **Model method** (`Classic` predefinito, **Al prossimo START**):
   - **`Classic`:** Comportamento delle versioni precedenti; abilita i quattro controlli solo-Classic qui sotto.
   - **`Learned 4 steps`:** Tarata per suonare come 10 steps usando circa il **40%** del tempo GPU del modello e meno memoria GPU (secondo lo sviluppatore).
-  - **`FlowEdit 3+1`:** Parte dalla tua voce (`Sample of your voice…`, 5–20 s) anziché dal rumore cambiando solo l'identità vocale, preservando meglio respiri, sussurri, risate e articolazione (circa **60%** del tempo GPU del modello). Ripiega su `Learned 4 steps` se manca il campione (mostrato nella riga di stato LIVE). Su **AMD MIGraphX** tutti i metodi del modello vengono eseguiti come `Classic` (10 × Euler).
+  - **`FlowEdit 3+1`:** Parte dalla tua voce (`Sample of your voice…`, 5–20 s) anziché dal rumore cambiando solo l'identità vocale, preservando meglio respiri, sussurri, risate e articolazione (circa **60%** del tempo GPU del modello). Ripiega su `Learned 4 steps` se manca il campione (mostrato nella riga di stato LIVE).
 - **Controlli solo Classic** *(attivi solo con `Model method = Classic`)*:
   - **Model steps** (`10` predefinito): `8`, `6` (`≈ −0.75 GB` VRAM) o `4` (`≈ −1.1 GB` VRAM) girano più veloci con meno VRAM.
   - **Solver** (`Euler` predefinito): Con `4–6` steps scegli `DPM++ 2M`.
   - **Guidance (CFG) only in the first half of the steps** (`Off` predefinito): Risparmia memoria GPU, utile soprattutto con `4–6` steps.
   - **Timbre guidance** (`0 = off` predefinito): `0.5–1` rafforza la breathiness su registrazioni target ariose; costa tempo GPU extra.
-- **Content engine** (`Whisper` predefinito, **Al prossimo START**):
+- **Content engine** (`YUNE 2` predefinito, **Al prossimo START**):
   - **`Whisper`:** Fedeltà timbrica più vicina al target.
-  - **`WavLM+`** *(solo NVIDIA e AMD DirectML; non disponibile su AMD MIGraphX)*: Parlato LIVE più chiaro, preserva risate, sussurri e respiri con molto meno ronzio, ma timbro leggermente meno esatto. Poiché `WavLM+` usa un proprio modello, **`Fine-tuned model`** e **`Breathiness`** vengono disabilitati quando `WavLM+` è attivo.
+  - **`WavLM+`**: Parlato LIVE più chiaro, preserva risate, sussurri e respiri con molto meno ronzio, ma timbro leggermente meno esatto. Poiché `WavLM+` usa un proprio modello, **`Fine-tuned model`** e **`Breathiness`** vengono disabilitati quando `WavLM+` è attivo.
 - **Fine-tuned model** (`Off` predefinito, **Al prossimo START**, solo Whisper): Segue più fedelmente respiro e grinta, con timbro leggermente meno preciso.
 - **Breathiness** *(solo Fine-tuned model)*: Predefinito `as you sing`; `×1` / `×2` aggiunge aria.
 - **Roughness from your voice** (`Off` predefinito): Riporta il graffiato vocale dove la tua voce è ruvida.
@@ -110,7 +113,7 @@ Tutti i controlli qui modellano il tono e puliscono le asprezze in **LIVE** (e v
 | **Output / Monitor volume** | `−6 dB` / `−6 dB` | `Peak limiter (−1 dBFS)` `On` |
 | **Output buffer** | `200 ms` | Aumenta se ci sono crepitii |
 | **Prompt length / CFG** | `20 s` / `0.7` | `Timbre strength` `100%` |
-| **Model method / Content engine** | `Classic` (o `Learned 4 steps` in gioco) / `Whisper` | Prova `WavLM+` / `FlowEdit 3+1` per respiri e risate |
+| **Model method / Content engine** | `Classic` (o `Learned 4 steps` in gioco) / `YUNE 2` | Prova `WavLM+` / `FlowEdit 3+1` per respiri e risate |
 | **EQ & Effects** | `Smooth top` `100%`, `Brightness` `0 dB`, `Breath smoothing` `100%` | `Effects` `Off` |
 
 ### Quando si applicano le modifiche (`Works live` vs. `At the next START`)
@@ -119,18 +122,11 @@ Tutti i controlli qui modellano il tono e puliscono le asprezze in **LIVE** (e v
 | --- | --- |
 | `Speech gate`, `Output volume`, `Peak limiter` | `Input cleaning`, `Output buffer` |
 | `Smooth out vocal fry`, `Timbre strength`, `Guidance (CFG)` | `Prompt length`, `Model method` (`Classic` / `Learned 4 steps` / `FlowEdit 3+1`) |
-| Controlli `Pitch & Autotune`, `EQ & Filters`, `Effects` | `Content engine` (`Whisper` / `WavLM+`), `Fine-tuned model` |
+| Controlli `Pitch & Autotune`, `EQ & Filters`, `Effects` | `Content engine` (`YUNE 2` / `Whisper` / `WavLM+`), `Fine-tuned model` |
 
-### Controlli solo Classic vs. Compatibilità backend AMD
+Su **NVIDIA**, ONNX Runtime 1.26 usa CUDA 12 e i requisiti dei driver restano gli stessi. Su **AMD**, DirectML resta predefinito. L’opzione sperimentale **AMD GPU** in **Settings → Models and GPU** ora usa il provider AMD di Windows ML (ONNX Runtime 1.30) al posto di MIGraphX. DirectML si avvia anche se Radeon non è il primo adattatore, correggendo `No requested allocator available`.
 
-| Funzionalità | Solo Classic? | NVIDIA | AMD DirectML | AMD MIGraphX (Sperimentale) |
-| --- | --- | --- | --- | --- |
-| `Model steps`, `Solver`, `1st-half CFG`, `Timbre guidance` | **Sì** | Sì | Sì | **No** *(fisso 10 × Euler)* |
-| `Learned 4 steps` | No | Sì | Sì | **No** *(torna a Classic)* |
-| `WavLM+` | No | Sì | Sì | **No** *(non disponibile)* |
-| `FlowEdit 3+1` | No | Sì | Sì | **No** *(torna a Classic)* |
-
-> Su AMD MIGraphX, YUNE esegue sempre il metodo Classic con 10 step Euler; `Learned 4 steps`, `FlowEdit 3+1` e le opzioni esclusive di Classic non sono disponibili lì.
+YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.
 
 ### Differenze iniziali tra Parlato e Canto
 

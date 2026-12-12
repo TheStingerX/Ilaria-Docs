@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/voices/
 
 # VoiceStudio · Voces de referencia y diseño
 
-[VoiceStudio v0.5.8 · Voces de referencia y diseño](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-voice-design.md)
+[VoiceStudio v0.6.0 · Voces de referencia y diseño](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-voice-design.md)
 
 ## Preparación
 

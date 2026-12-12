@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/first-run/
 
 # VoiceStudio · Première synthèse
 
-[VoiceStudio v0.5.8 · Première synthèse](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/README.md)
+[VoiceStudio v0.6.0 · Première synthèse](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/README.md)
 
 ## Préparation
 

@@ -1,29 +1,42 @@
 ---
-label: "UVR6 (Preparatory Guide)"
+label: "UVR6 (Installation & Usage)"
 icon: ":sparkles:"
 order: 90
 permalink: /non-rvc/uvr5/uvr6-preparation/
-description: "Preparatory overview of Ultimate Vocal Remover 6 (UVR6), officially scheduled for Windows on December 11, 2026."
+description: "Install Ultimate Vocal Remover 6 on Windows, choose the right GPU package, and separate your first track."
 ---
-# Ultimate Vocal Remover 6 (UVR6): Preparatory Guide
+# Ultimate Vocal Remover 6 (UVR6) | Installation and usage
 
-> **Pre-release status:** As of **November 21, 2026**, **UVR6 has not been released yet**. Developer **Anjok07** officially announced **Windows release on December 11, 2026**, with **macOS** and **Linux** versions following shortly after. Until UVR6 is published, continue using [UVR5](overview.md) or [MVSep](../mvsep/overview.md) for dataset and cover separation.
+**Ultimate Vocal Remover 6 (UVR6) v6.0.0** was released on December 11, 2026 for **64-bit Windows 10 and 11**. The project lists macOS and Linux as upcoming, in that order. On those systems, see the [UVR5 guide](overview.md).
 
-## What is officially announced for UVR6
+## Choose and install the Windows package
 
-Based on the official UVR announcement:
+Download the files for your GPU from the [official UVR6 release](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.0).
 
-- **Redesigned interface:** Rebuilt from the ground up to be cleaner and faster, with native accessibility options and built-in **Dark**, **Light**, and custom color themes.
-- **New Download Center:** Consolidates official and community separation models into a single searchable, sortable table explaining what each model does.
-- **New architectures & Ensemble mode:** Supports newer community separation architectures alongside an **Ensemble** mode to blend outputs from multiple models for cleaner stems.
-- **Built-in Audio Tools:** Adds tools for track alignment, matching, key changes, and tempo adjustments.
-- **New Command-Line Interface (CLI):** Allows batch processing and scripted separations from a terminal using the same models and settings as the GUI.
+| Hardware | Installer | Files |
+| --- | --- | --- |
+| NVIDIA GeForce GTX 900 – RTX 40 (or CPU only) | UVR6 | `UVR_v6.0.0_setup.exe` |
+| NVIDIA GeForce RTX 50 | UVR6 for RTX 50 Series | `UVR_v6.0.0_RTX50_setup.exe`<br>`UVR_v6.0.0_RTX50_setup-1.bin` |
+| AMD Radeon RX 7000 / RX 9000 | UVR6 for AMD Radeon (ROCm) | `UVR_v6.0.0_AMD_setup.exe`<br>`UVR_v6.0.0_AMD_setup-1.bin`<br>`UVR_v6.0.0_AMD_setup-2.bin` |
+| AMD Radeon RX 400 – RX 6000 / Intel Arc | UVR6 DirectML | `UVR_v6.0.0_DirectML_setup.exe` |
 
-## What is NOT confirmed yet
+1. Check the download. Windows may show a SmartScreen warning because the installers are unsigned. Compare the SHA-256 of each downloaded file with the values in the [official release notes](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.0#checksums-sha-256) before running it.
+2. Run the installer. If the package includes `.bin` files, keep every file in the same folder and run the `.exe`.
 
-Do not assume exact VRAM requirements, installer size, or step-by-step UI migration paths until the December 11, 2026 release is published and tested. This page will be updated with verified installation and migration instructions after launch.
+UVR5 and UVR6 can be installed side by side. If UVR6 detects UVR5, it offers to import models and settings on first launch. You can also use **Bring Over from UVR5** under **Settings Guide > General**.
 
-## Related guides
+## Separate your first track
 
-- [UVR5 Overview](overview.md) · [UVR5 Installation](installation.md) · [UVR5 Usage & Models](usage-and-models.md)
-- [MVSep Overview](../mvsep/overview.md)
+1. Open **Separation**. Use **Select Input** to choose your audio and **Select Output** to set the destination folder.
+2. In **Choose Model**, keep the included **UVR-MDX-NET Inst HQ 5** for a vocal and instrumental split, or choose **Download More Models** to browse the **Download Center**.
+3. Click **Start Processing**. When processing finishes, use the adjacent **Play** button to open **Finished Results**, where you can listen to the stems, mute or solo them, adjust levels, and export a mix.
+
+For RVC datasets, listen to the isolated vocal for instrumental bleed, backing vocals and artifacts before using it. For a cover backing track, check the instrumental stem for remaining vocals.
+
+## Models and other workflows
+
+- **Separation** selects the processing architecture from the model. Supported families include BS-Roformer, Mel-Band Roformer, SCNet, Bandit, MDX-Net, VR and Demucs.
+- **Ensemble** merges outputs from multiple models. Right-click the model list to set **Model Weights** when using an averaging algorithm.
+- **Audio Tools** includes alignment, time stretching, pitch changes and restoration. For scripted separation and ensembles, see the [official CLI guide](https://github.com/Anjok07/ultimatevocalremovergui/blob/v6.0.0/docs/COMMAND_LINE.md).
+
+Press **F1** in UVR6 for the built-in guide. See the [official installation guide](https://github.com/Anjok07/ultimatevocalremovergui/blob/v6.0.0/docs/INSTALLATION.md) for setup details and the [troubleshooting guide](https://github.com/Anjok07/ultimatevocalremovergui/blob/v6.0.0/docs/TROUBLESHOOTING.md) for GPU issues and logs.

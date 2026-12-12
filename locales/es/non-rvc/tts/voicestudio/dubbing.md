@@ -7,7 +7,9 @@ permalink: /non-rvc/tts/voicestudio/dubbing/
 
 # VoiceStudio · Doblaje de vídeo
 
-[VoiceStudio v0.5.8 · Doblaje de vídeo](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/dubbing/multi-speaker-guide.md)
+VoiceStudio 0.6.0 vuelve a actualizarse desde el repositorio original. Stories asigna voces a personajes y Dubbing muestra la precisión de los traductores.
+
+[VoiceStudio v0.6.0 · Doblaje de vídeo](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/dubbing/multi-speaker-guide.md)
 
 ## Preparación
 

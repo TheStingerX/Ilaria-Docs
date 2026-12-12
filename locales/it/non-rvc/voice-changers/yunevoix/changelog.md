@@ -3,9 +3,23 @@ label: "Changelog"
 icon: ":memo:"
 order: 93
 permalink: /non-rvc/yunevoix/changelog/
-description: "Cronologia completa delle versioni e changelog di YuneVoix dalla v0.6.0 alla v0.7.1, inclusi aggiornamenti DirectML, GPU AMD, WavLM+ e FlowEdit 3+1."
+description: "YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML"
 ---
 # YuneVoix Changelog
+
+## v0.8.0 (2026-12-10)
+
+**YUNE 2** è il motore dei contenuti predefinito di YUNE Base in LIVE, Song Cover e Karaoke. Filtra il rumore, rende più chiare le parole, conserva respiri e sussurri leggeri, riproduce le risate con la voce di destinazione e avvicina leggermente il timbro al risultato desiderato. Il tempo GPU indicato scende da circa 56 a 50 ms per blocco e la memoria da circa 5,3 a 4,3 GB. Per il confronto usa Whisper o WavLM+ in **Engine & timbre → Content engine**. Con YUNE 2, FlowEdit ripiega su **Learned 4** e la riga di stato LIVE lo segnala. Per usare FlowEdit scegli Whisper o WavLM+.
+
+**YUNE Light** integra l’encoder YUNE 2. Le parole sono più chiare in ogni preset e il rumore di tastiera e mouse nelle pause cala di 6–11 dB. Il timbro migliora leggermente e il modello conserva canto, risate e sussurri. Su CPU il tempo dell’encoder scende da circa 70 a 21 ms per blocco (circa 3× più veloce) e i thread in attesa pesano meno sul processore. Ai confini dei blocchi non viene ricalcolata l’intonazione già emessa. La correzione automatica parte dai primi suoni sonori e procede gradualmente. **Silence stays silent** applica dissolvenze, con un crossfade a potenza costante di 40 ms tra i blocchi.
+
+Su **NVIDIA**, ONNX Runtime 1.26 usa CUDA 12 e i requisiti dei driver restano gli stessi. Su **AMD**, DirectML resta predefinito. L’opzione sperimentale **AMD GPU** in **Settings → Models and GPU** ora usa il provider AMD di Windows ML (ONNX Runtime 1.30) al posto di MIGraphX. DirectML si avvia anche se Radeon non è il primo adattatore, correggendo `No requested allocator available`.
+
+`YuneVoix.exe --bench` misura ora YUNE 2. Usa `--content whisper` per il motore precedente. `YuneVoix.exe --check` verifica anche i file YUNE Light. Il nuovo contenitore include una nota di licenza nell’intestazione e i modelli precedenti restano caricabili.
+
+[Hugging Face · v0.8.0](https://huggingface.co/JohnBlvck/YUNE/tree/main)
+
+---
 
 ## v0.7.1 (2026-11-20)
 

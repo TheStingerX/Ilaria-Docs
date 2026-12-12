@@ -7,7 +7,11 @@ permalink: /ilaria-rvc/noregretsrvc/installation/
 
 # NoRegretsRVC · Installation
 
-NoRegretsRVC Beta 0.3.0 is an independent web studio for configuring Applio workflows. This checkout provides the interface and notebook generator. The local setup runs the studio in your browser.
+NoRegretsRVC Beta 0.6.1 · Applio 3.7.2 · Gradio 6.33.0
+
+**Kaggle.** Import the official notebook. Enable internet and select a GPU. Run Setup, then Launch. Gradio Share is the default. Localtunnel, Ngrok and Horizon are alternatives. Keep the temporary share link private.
+
+**Lightning AI.** Import the Lightning notebook into a Studio. Run initial setup on CPU if needed, switch to a GPU before launching, then open the forwarded port 6969. Files persist across restarts. Idle shutdown defaults to 15 minutes after a job or one hour without a job, configurable in Settings. BF16 falls back to FP16 on unsupported GPUs such as T4.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -23,6 +27,5 @@ npm install
 npm run dev
 ~~~
 
-The public repository also ships a ready-to-import Kaggle notebook and the associated Streamlit workflow. For training on Kaggle, follow the Cloud guide.
 
 [Usage](usage.md) · [Cloud](cloud.md)

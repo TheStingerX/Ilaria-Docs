@@ -8,6 +8,8 @@ description: "Training erstellt aus Aufnahmen ein neues Sprachmodell."
 
 # Jede Trainingssteuerung erklärt
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Unter **Advanced Stuff → Training Downloads** lassen sich Embedder und Pretrains suchen und nach Abtastrate filtern. Die vier Trainingsphasen haben getrennte Protokolle. Navigation, Dashboard, Modell-Drag-and-drop und TTS auf kleinen Bildschirmen wurden verbessert.
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Standard-Batchgröße 8, bis 64 pro GPU. Optionale experimentelle EMA beim schrittbasierten Training. Bei 44,1 kHz kommt RefineGAN mit Pitch Guidance zum Einsatz. Automatische Präzision und Konvertierung mehrerer Gewichtsdateien.
 
 [Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

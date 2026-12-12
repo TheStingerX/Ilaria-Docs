@@ -3,9 +3,23 @@ label: "Registro de Cambios"
 icon: ":memo:"
 order: 93
 permalink: /non-rvc/yunevoix/changelog/
-description: "Historial completo de versiones y registro de cambios de YuneVoix desde la v0.6.0 hasta la v0.7.1, incluidas las novedades de DirectML, GPU AMD, WavLM+ y FlowEdit 3+1."
+description: "YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML"
 ---
 # Registro de Cambios de YuneVoix
+
+## v0.8.0 (2026-12-10)
+
+**YUNE 2** es el motor de contenido predeterminado de YUNE Base en LIVE, Song Cover y Karaoke. Filtra ruido, aclara palabras, conserva susurros suaves y respiraciones, reproduce risas con la voz de destino y acerca un poco el timbre. El tiempo de GPU baja de unos 56 a 50 ms por bloque y la memoria de unos 5,3 a 4,3 GB. Whisper y WavLM+ siguen en **Engine & timbre → Content engine**. Con YUNE 2, FlowEdit usa **Learned 4** y la línea LIVE indica ese cambio. Para usar FlowEdit elige Whisper o WavLM+.
+
+**YUNE Light** incorpora el codificador YUNE 2. Mejora la claridad en todos los presets, reduce 6–11 dB el ruido de teclado y ratón en las pausas y mejora un poco el timbre. Conserva canto, risas y susurros. En CPU el codificador tarda unos 21 ms por bloque frente a 70 (cerca de 3× más rápido). Los hilos en espera consumen menos CPU. El tono ya emitido no se recalcula entre bloques. El ajuste automático empieza tras los primeros sonidos sonoros y se desliza. **Silence stays silent** usa fundidos y los bloques se cruzan a potencia constante durante 40 ms.
+
+**NVIDIA** usa ONNX Runtime 1.26 con CUDA 12 y conserva los requisitos de controlador. En **AMD**, DirectML sigue por defecto. **AMD GPU** en **Settings → Models and GPU** usa el proveedor experimental de AMD para Windows ML (ONNX Runtime 1.30) en lugar de MIGraphX. DirectML arranca aunque Radeon no sea el primer adaptador y corrige `No requested allocator available`.
+
+`YuneVoix.exe --bench` mide YUNE 2. Añade `--content whisper` para el motor anterior. `YuneVoix.exe --check` también revisa YUNE Light. El contenedor nuevo avisa de la licencia en la cabecera y carga los modelos anteriores.
+
+[Hugging Face · v0.8.0](https://huggingface.co/JohnBlvck/YUNE/tree/main)
+
+---
 
 ## v0.7.1 (2026-11-20)
 

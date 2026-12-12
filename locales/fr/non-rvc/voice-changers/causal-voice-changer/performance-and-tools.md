@@ -26,17 +26,19 @@ description: "Enregistrez vos sessions directement dans CausalVC Realtime (déma
 - **Volume envelope** : `0` suit exactement le volume de votre micro ; `1` garde le volume propre du modèle.
 - **Fast GPU replay** *(activé par défaut)* : enregistre le travail GPU une fois et le rejoue à chaque bloc - environ **2× plus rapide** et bien plus stable (ex. une RTX 5050 convertit un chunk de `20 ms` en `4,4 ms` au lieu de `9,7 ms`). Désactivez uniquement si votre GPU produit des erreurs.
 - **Aides de qualité et raccords** :
-  - **Soften sudden treble** : adoucit les brefs clics dans les aigus en milieu de mot (ajoute `5 ms` de délai).
   - **Match level across seams** : maintient le niveau des hautes fréquences entre blocs (sans délai ajouté).
   - **Hold context during silence** : garde en mémoire vos derniers mots pendant les pauses pour éviter que le premier mot après un silence ne soit brouillé.
   - **Silence detection** : **Loudness** (`-50 dBFS`) convient aux pièces calmes ; **Voice detection (expérimental)** utilise RNNoise pour ignorer ventilateurs et bourdonnements.
 
-## 2. Nettoyage du son (`Noise Reduction`)
+## 2. Nettoyage du son (`Sound cleanup`)
 
 - **Input noise reduction** : supprime clavier, ventilateurs et bruits ambiants avant conversion :
-  - **Hushwire (Amazon Voice Focus)** *(par défaut)* : nettoyage le plus efficace et naturel ; ajoute environ **31 ms** de délai. Son modèle est téléchargé une fois depuis les serveurs d'Amazon après votre acceptation.
+  - **Hushwire (Amazon Voice Focus)** *(par défaut)* : nettoyage le plus efficace et naturel ; ajoute environ **31 ms** de délai. Son modèle est téléchargé une fois depuis les serveurs d'Amazon après votre acceptation. Choisissez l’intensité de la réduction de bruit dans le sélecteur Hushwire. `c20` est le modèle par défaut. `c10` utilise le moins de CPU et supprime le moins de bruit. Les réglages supérieurs suppriment davantage de bruit et utilisent davantage le CPU.
   - **RNNoise** : nettoyage plus léger avec moins de délai (**20 ms**).
 - **Output noise reduction** : atténue le souffle en sortie par porte spectrale. Laissez **désactivé** sauf si vous entendez du souffle, car cela peut ternir légèrement la voix.
+- **Vowel smoothing** est un réglage global dans **Sound cleanup**.
+- **Content look-back** : durée de l’audio précédent utilisée par le modèle pour chaque bloc. La valeur par défaut de `500 ms` aide à stabiliser les notes tenues sans ajouter de délai.
+- **Soften sudden treble** (désactivé par défaut) : adoucit les brefs clics dans les aigus en milieu de mot (ajoute `5 ms` de délai).
 
 ## 3. Enregistrement (page `Recording`)
 

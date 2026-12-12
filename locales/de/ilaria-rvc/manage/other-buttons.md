@@ -8,6 +8,8 @@ description: "Verwenden Sie Andere, um Dateien zu verwalten, Modelle zu prüfen 
 
 # Jedes andere Bedienfeld erklärt
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Unter **Advanced Stuff → Training Downloads** lassen sich Embedder und Pretrains suchen und nach Abtastrate filtern. Die vier Trainingsphasen haben getrennte Protokolle. Navigation, Dashboard, Modell-Drag-and-drop und TTS auf kleinen Bildschirmen wurden verbessert.
+
 [Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Verwenden Sie **Andere**, um Dateien zu verwalten, Modelle zu prüfen oder zu kombinieren, Audio zu überprüfen und die App zu warten. Entscheiden Sie zunächst, ob Sie ein Inferenzmodell, einen Content-Encoder oder ein G/D-Trainingspaar benötigen. Sie gehören zu verschiedenen Teilen von RVC.

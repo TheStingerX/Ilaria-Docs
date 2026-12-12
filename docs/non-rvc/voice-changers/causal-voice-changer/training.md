@@ -11,7 +11,7 @@ Building a voice in Causal Voice Changer fine-tunes the base decoder on your tar
 
 > **License reminder**: Voices trained on the included pretrained base model cannot be used for commercial purposes.
 
-**Training base v4.5** is optional. Select it from the base dropdown when training a voice. It reduces high-frequency harmonic aliasing and includes changes aimed at improving breaths. The Realtime Library shows which existing voices can be updated or retrained. Retrain a voice to benefit from the frame loudness changes introduced in v0.4.4.1.
+**Training base v4.5** is the default from v0.5.0. It reduces high-frequency harmonic aliasing and includes changes aimed at improving breaths. The Realtime Library shows which existing voices can be updated or retrained. Retrain a voice to benefit from the frame loudness changes introduced in v0.4.4.1.
 
 ## 1. Prepare your audio
 
@@ -30,7 +30,7 @@ Building a voice in Causal Voice Changer fine-tunes the base decoder on your tar
    - **Save every**: how often to save a `.cvc` checkpoint (default `10,000`).
    - **Custom base** *(optional)*: toggle on if you want to train from a custom base placed in `custom-base/` instead of the default EARS base.
 3. Click **Start**.
-4. You can **Stop** (or close the window) at any time - CVC saves a checkpoint so you can **resume** later if the model name matches.
+4. Click **Stop** to save a checkpoint. Use **Continue a training** to resume a previous run or remove its training data. The queue is saved when you close Training. Use **Resume queue** to pick it up again.
 
 ## 3. Train using the Command Line (Optional)
 

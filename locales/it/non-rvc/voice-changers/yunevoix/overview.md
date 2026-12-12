@@ -7,6 +7,10 @@ description: "YuneVoix è un'applicazione di conversione vocale AI in tempo real
 ---
 # YuneVoix (YUNE)
 
+**YUNE 2** è il motore dei contenuti predefinito di YUNE Base in LIVE, Song Cover e Karaoke. Filtra il rumore, rende più chiare le parole, conserva respiri e sussurri leggeri, riproduce le risate con la voce di destinazione e avvicina leggermente il timbro al risultato desiderato. Il tempo GPU indicato scende da circa 56 a 50 ms per blocco e la memoria da circa 5,3 a 4,3 GB. Per il confronto usa Whisper o WavLM+ in **Engine & timbre → Content engine**. Con YUNE 2, FlowEdit ripiega su **Learned 4** e la riga di stato LIVE lo segnala. Per usare FlowEdit scegli Whisper o WavLM+.
+
+**YUNE Light** integra l’encoder YUNE 2. Le parole sono più chiare in ogni preset e il rumore di tastiera e mouse nelle pause cala di 6–11 dB. Il timbro migliora leggermente e il modello conserva canto, risate e sussurri. Su CPU il tempo dell’encoder scende da circa 70 a 21 ms per blocco (circa 3× più veloce) e i thread in attesa pesano meno sul processore. Ai confini dei blocchi non viene ricalcolata l’intonazione già emessa. La correzione automatica parte dai primi suoni sonori e procede gradualmente. **Silence stays silent** applica dissolvenze, con un crossfade a potenza costante di 40 ms tra i blocchi.
+
 [Hugging Face (Download)](https://huggingface.co/JohnBlvck/YUNE/tree/main) · [Ko-fi (Supporto e Premium)](https://ko-fi.com/yunevoix)
 
 YuneVoix è un'applicazione di conversione vocale AI in tempo reale per Windows, basata sul motore **YUNE**. Proprio come RVC, trasforma la tua voce in quella di un'altra persona - sia per il parlato che per il canto, dal vivo o offline - ma **senza addestrare un modello vocale individuale**. Tutto viene elaborato localmente sulla tua scheda grafica: nessun cloud, nessun account e il tuo audio non lascia mai il PC.
@@ -51,7 +55,7 @@ In modalità **LIVE**, l'audio viene elaborato in piccoli blocchi di circa **160
   - **Classic:** Comportamento delle versioni precedenti con controlli configurabili per `Model steps`, `Solver` e guidance.
   - **Learned 4 steps:** Progettata per ottenere risultati simili a Classic 10 steps utilizzando circa il **40%** del tempo GPU del modello e meno memoria GPU.
   - **FlowEdit 3+1:** Parte dalla tua stessa voce (campione di 5–20 secondi in LIVE; la traccia vocale del brano in Song Cover) anziché dal rumore e mira a conservare meglio respiri, sussurri, risate e articolazione (riportata a circa il **60%** del tempo GPU del modello).
-- **Content engine**: **Whisper** (predefinito) e **WavLM+** (su NVIDIA e AMD DirectML, orientato a parlato LIVE più chiaro e conservazione di risate, sussurri e respiri).
+- YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.
 - **Strumenti pitch**: pitch shift manuale o automatico, autotune con rilevamento tonalità, stabilizzatore delicato, profondità vibrato e armonie dal vivo (terze, quinte).
 - **Carattere vocale, EQ ed effetti**: timbre strength, formant, warmth, softness, presence, de-esser, dynamic EQ, compressor, saturation, bitcrush, reverb e peak limiter. Vedi [Impostazioni e qualità audio](settings.md).
 - **Song Cover e Karaoke (PREMIUM)**: ricanta brani completi con separazione vocale automatica o canta leggendo i testi a schermo.
@@ -68,11 +72,6 @@ YuneVoix richiede una **GPU dedicata** e non può funzionare solo su CPU. Grafic
 | **Driver** | Driver NVIDIA attuale | Driver attuale AMD Software: Adrenalin Edition |
 | **Audio** | Microfono + **cuffie** (obbligatorie dal vivo) | Microfono + **cuffie** (obbligatorie dal vivo) |
 
-> **Nota (AMD):** Windows 11 24H2+ e Adrenalin 25.10.13.09+ sono necessari solo per il motore sperimentale **MIGraphX**, disponibile in `Settings → General → "AMD graphics engine"`.
-
-### AMD DirectML vs. AMD MIGraphX
-
-- **AMD DirectML (Predefinito nella v0.7.1):** Integrato e usato sulla GPU AMD dedicata per impostazione predefinita. Funziona subito senza download tramite Windows Update né compilazione iniziale dei modelli, e supporta sia **`WavLM+`** sia **`FlowEdit 3+1`** secondo la documentazione dello sviluppatore.
-- **AMD MIGraphX (Sperimentale):** Va attivato esplicitamente in `Settings → General → "AMD graphics engine"` e richiede un riavvio. Può comportare un download tramite Windows Update, la prima preparazione può richiedere **10–30 minuti**, e **`WavLM+`**, **`FlowEdit 3+1`** e **`Learned 4 steps`** **non** sono disponibili sotto MIGraphX (il modello gira sempre come Classic, 10 × Euler).
+Su **NVIDIA**, ONNX Runtime 1.26 usa CUDA 12 e i requisiti dei driver restano gli stessi. Su **AMD**, DirectML resta predefinito. L’opzione sperimentale **AMD GPU** in **Settings → Models and GPU** ora usa il provider AMD di Windows ML (ONNX Runtime 1.30) al posto di MIGraphX. DirectML si avvia anche se Radeon non è il primo adattatore, correggendo `No requested allocator available`.
 
 Prossimo passo: [Installare e aggiornare YuneVoix](installation.md).

@@ -7,6 +7,8 @@ description: "Öffnen Sie Embedder-Einstellungen unter Audioverarbeitung. Liest 
 ---
 # Embedder und Pretrains
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Unter **Advanced Stuff → Training Downloads** lassen sich Embedder und Pretrains suchen und nach Abtastrate filtern. Die vier Trainingsphasen haben getrennte Protokolle. Navigation, Dashboard, Modell-Drag-and-drop und TTS auf kleinen Bildschirmen wurden verbessert.
+
 [Ilaria RVC 3.0.0 für Windows herunterladen (NVIDIA-ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 > **Neuerungen in 2.3.0** · Portuguese HuBERT Base ist optional für die Inferenz. Beim RVC-v2-Training kannst du einen eigenen HuBERT-Embedder hochladen und speichern. Seine Konfiguration bleibt im exportierten Modell erhalten.

@@ -7,7 +7,7 @@ description: "This guide walks you through installing Causal Voice Changer on Wi
 ---
 # Installing Causal Voice Changer
 
-**Latest stable release** · [v0.4.5](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.4.5/Causal-Voice-Changer-v0.4.5-linux-x86_64.tar.gz)
+**Latest stable release** · [v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0) · [Windows x64 ZIP](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.5.0/Causal-Voice-Changer-v0.5.0-windows-x64.zip) · [Linux x86_64 TAR.GZ](https://github.com/mojowozo/Causal-Voice-Changer/releases/download/v0.5.0/Causal-Voice-Changer-v0.5.0-linux-x86_64.tar.gz)
 
 This guide walks you through installing Causal Voice Changer on **Windows** or **Linux**, even if you have never used Python or Git before.
 

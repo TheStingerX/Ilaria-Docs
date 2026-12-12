@@ -11,16 +11,16 @@ description: "YuneVoix è un'applicazione portatile per Windows: non installa nu
 
 YuneVoix è un'applicazione portatile per Windows: non installa nulla nel sistema e tutte le impostazioni, voci, log e licenze vivono accanto a `YuneVoix.exe`.
 
-## 1. Identifica la tua GPU e scarica il pacchetto corretto (v0.7.1)
+## 1. Identifica la tua GPU e scarica il pacchetto corretto (v0.8.0)
 
 1. Controlla la tua scheda grafica dedicata in **Gestione attività → Prestazioni → GPU** (NVIDIA GeForce RTX vs. AMD Radeon RX 7000+).
-2. Scarica la build **v0.7.1** corrispondente da [Hugging Face](https://huggingface.co/JohnBlvck/YUNE/tree/main) (per **PREMIUM**, l'attivazione richiede un file `license.yvl` ottenuto privatamente via [Ko-fi](https://ko-fi.com/yunevoix) o DM):
+2. Scarica la build **v0.8.0** corrispondente da [Hugging Face](https://huggingface.co/JohnBlvck/YUNE/tree/main) (per **PREMIUM**, l'attivazione richiede un file `license.yvl` ottenuto privatamente via [Ko-fi](https://ko-fi.com/yunevoix) o DM):
    - **BASIC (Gratuita)**:
-     - [Scarica YuneVoix BASIC NVIDIA v0.7.1 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_BASIC_NVIDIA_v0.7.1.zip?download=true) - per GPU NVIDIA (8 GB+ VRAM, 12 GB consigliati).
-     - [Scarica YuneVoix BASIC AMD v0.7.1 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_BASIC_AMD_v0.7.1.zip?download=true) - per GPU AMD Radeon RX 7000+ (12 GB+ VRAM, 16 GB consigliati).
+     - [Scarica YuneVoix BASIC NVIDIA v0.8.0 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_BASIC_NVIDIA_v0.8.0.zip?download=true) - per GPU NVIDIA (8 GB+ VRAM, 12 GB consigliati).
+     - [Scarica YuneVoix BASIC AMD v0.8.0 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_BASIC_AMD_v0.8.0.zip?download=true) - per GPU AMD Radeon RX 7000+ (12 GB+ VRAM, 16 GB consigliati).
    - **PREMIUM** *(richiede `license.yvl`)*:
-     - [Scarica YuneVoix PREMIUM NVIDIA v0.7.1 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_PREMIUM_NVIDIA_v0.7.1.zip?download=true) - per GPU NVIDIA.
-     - [Scarica YuneVoix PREMIUM AMD v0.7.1 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_PREMIUM_AMD_v0.7.1.zip?download=true) - per GPU AMD Radeon RX 7000+.
+     - [Scarica YuneVoix PREMIUM NVIDIA v0.8.0 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_PREMIUM_NVIDIA_v0.8.0.zip?download=true) - per GPU NVIDIA.
+     - [Scarica YuneVoix PREMIUM AMD v0.8.0 (ZIP)](https://huggingface.co/JohnBlvck/YUNE/resolve/main/YuneVoix_PREMIUM_AMD_v0.8.0.zip?download=true) - per GPU AMD Radeon RX 7000+.
    > **Importante:** I pacchetti NVIDIA e AMD sono separati e non intercambiabili. **Non** spostare o eliminare le cartelle incluse accanto a `YuneVoix.exe`:
    > - **Pacchetto NVIDIA:** mantieni **`models`** e **`cuda`** accanto a `YuneVoix.exe`.
    > - **Pacchetto AMD:** mantieni **`models`** e **`cache`** accanto a `YuneVoix.exe`.
@@ -41,13 +41,13 @@ L'archivio ZIP è cifrato con **AES-256**, che Esplora File di Windows non riesc
    - Se il tuo antivirus segnala un file, controlla **Sicurezza di Windows → Cronologia protezione** e verifica l'origine del file prima di consentirlo; **non** disattivare Windows Defender o l'antivirus globalmente.
 3. **Attendi la preparazione iniziale**:
    - Il primo avvio estrae le librerie una volta sola e richiede più tempo.
-   - **AMD:** usa **DirectML** sulla GPU dedicata di default nella v0.7.1 (nessun download Windows Update né compilazione iniziale). Solo se passi a **MIGraphX** sperimentale in `Settings → General → "AMD graphics engine"` (dopo riavvio) la prima compilazione può richiedere **10–30 minuti**.
+   - Su **NVIDIA**, ONNX Runtime 1.26 usa CUDA 12 e i requisiti dei driver restano gli stessi. Su **AMD**, DirectML resta predefinito. L’opzione sperimentale **AMD GPU** in **Settings → Models and GPU** ora usa il provider AMD di Windows ML (ONNX Runtime 1.30) al posto di MIGraphX. DirectML si avvia anche se Radeon non è il primo adattatore, correggendo `No requested allocator available`.
    - Controlla la riga di stato LIVE o esegui `YuneVoix.exe --check` (`check.txt`) per verificare motore grafico e GPU attivi.
 4. Puoi cambiare la lingua dell'interfaccia in alto nella finestra (**English, Deutsch, Italiano, Español, Polski, Português**).
 
 ## 4. Aggiornamento o passaggio da BASIC a PREMIUM
 
-Licenze, voci e impostazioni della **v0.6.0 / v0.7.0** continuano a funzionare nella **v0.7.1**. Per aggiornare senza perdere voci e impostazioni:
+`YuneVoix.exe --bench` misura ora YUNE 2. Usa `--content whisper` per il motore precedente. `YuneVoix.exe --check` verifica anche i file YUNE Light. Il nuovo contenitore include una nota di licenza nell’intestazione e i modelli precedenti restano caricabili.
 
 1. Estrai la nuova release in una **nuova** cartella (non sovrascrivere subito la vecchia).
 2. Copia questi file/cartelle dalla vecchia cartella YuneVoix nella nuova:

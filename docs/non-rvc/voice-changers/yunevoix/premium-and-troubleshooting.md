@@ -48,8 +48,8 @@ For complete step-by-step tutorials and every Song Cover / Karaoke setting, see 
 | **Crackles or short dropouts** | Set **Model method** to **`Learned 4 steps`**, shorten **Prompt length**, raise **Output buffer** (`Settings → General`), and close other GPU-heavy apps. |
 | **Stuttering while gaming** | Cap the game's **FPS** and lower game graphics, set **Model method** to **`Learned 4 steps`**, shorten **Prompt length**, and turn off **Harmony**. |
 | **LIVE stopped: "the audio device stopped working"** | Your mic or output was unplugged or changed. Reconnect it, click **Refresh devices**, and press **START**. |
-| **AMD: closes on START / `ShapeInferenceNotRegistered`** | Update to **v0.7.1** (uses **DirectML** on the dedicated GPU by default, fixing both crashes when integrated AMD graphics are present and `ShapeInferenceNotRegistered` when integrated graphics are disabled). Check `check.txt` for active card/engine and keep Adrenalin drivers current. |
-| **AMD: FlowEdit falls back or WavLM+ unavailable** | Check `Settings → General → "AMD graphics engine"`. If you enabled experimental **MIGraphX**, switch back to **DirectML** and restart (under MIGraphX, `WavLM+`, `FlowEdit 3+1`, and `Learned 4 steps` are not available - everything runs as Classic, 10 × Euler). Also ensure `Sample of your voice…` is set for LIVE FlowEdit. |
+| **FlowEdit / Learned 4** | YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2. |
+| **FlowEdit / Learned 4** | YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2. |
 | **Windows Explorer says ZIP is invalid** | Use **7-Zip** or **WinRAR** (AES-256 encrypted ZIP) with password `yunevoix`. |
 
 ---

@@ -19,6 +19,7 @@ Dopo aver eseguito almeno una volta `run-training` e aver preparato una voce `.c
    - Scegli **Microphone / audio device** per parlare dal vivo.
    - *(Oppure scegli **Audio file** per testare una voce facendo passare un file registrato attraverso il modello.)*
 2. **Input device**: seleziona il tuo microfono fisico.
+   - **Input gain**: alza o abbassa il microfono prima della conversione.
 3. **Output device**: seleziona dove inviare la voce convertita.
    - Per usare CVC su **Discord, OBS, VRChat o nei giochi**, installa un cavo audio virtuale (come **VB-CABLE** su Windows), imposta qui **`CABLE Input`** e poi scegli **`CABLE Output`** come microfono in Discord/OBS.
 4. **Monitor device** *(opzionale)*: seleziona le tue **cuffie** se vuoi ascoltare la tua voce convertita. Lascia **Disabled** se non vuoi sentirti.
@@ -46,9 +47,11 @@ Il **Noise gate** è condiviso tra le voci e interviene dopo la riduzione del ru
 > - **Altoparlanti e rientro dalle cuffie:** Evita gli altoparlanti: il suono può rientrare nel microfono generando audio doppio, eco o facendo convertire anche le voci degli altri presenti in chiamata. Può succedere persino con le cuffie se il volume è troppo alto o se i padiglioni non sono abbastanza chiusi e isolati.
 > - **Monitoraggio:** Ascoltare la propria voce convertita in cuffia è una funzione separata opzionale da attivare solo quando serve. Evita percorsi audio duplicati, eco e loopback.
 
-**Monitoraggio e dispositivi audio**. Dalla v0.4.5 puoi attivare o disattivare il monitoraggio con una scorciatoia e filtrare l’elenco dei dispositivi audio su Windows. Realtime offre anche un interruttore per lo smoothing e un filtro passa-basso attivo di default per ridurre l’aliasing delle voci v4.
+**Monitoraggio e dispositivi audio**. Dalla v0.4.5 puoi attivare o disattivare il monitoraggio con una scorciatoia e filtrare l’elenco dei dispositivi audio su Windows.
 
 ## 2. Scegli e regola la voce (pagina `Model`)
+
+Realtime scarica automaticamente il rilevatore di intonazione e l’encoder del contenuto aggiornati, entrambi più robusti al rumore in ingresso.
 
 1. Seleziona **Model** (e **Checkpoint** se la voce ha più step salvati).
 2. **Pitch (semitones)**: sposta l'intonazione in alto o in basso per adattarla alla voce target (`+12` = un'ottava sopra, `-12` = un'ottava sotto).
@@ -57,13 +60,13 @@ Il **Noise gate** è condiviso tra le voci e interviene dopo la riduzione del ru
    - **Pitch offset (Hz)**: aggiunge un offset fisso in Hz dopo lo shift in semitoni. Valori positivi alzano le note basse più delle alte (restringendo l'estensione); valori negativi la ampliano.
    - **Pitch ceiling (Hz)** e **Above the ceiling (%)**: abbassa i picchi troppo acuti sopra la soglia mantenendo intonate le note sotto di essa (ottimo per il canto; `0%` blocca esattamente alla soglia).
    - **Pitch curve** modifica il pitch lungo l’estensione vocale. Scegli un preset o modifica il grafico personalizzato.
-4. **Formant**: sposta la risonanza vocale (quanto "grande" o "piccola" suona la voce) senza cambiare l'intonazione (`0` = formante naturale del modello).
+4. **Formant (semitones)**: sposta la risonanza vocale (quanto "grande" o "piccola" suona la voce) senza cambiare l'intonazione (`0` = formante naturale del modello). Il cursore aggiunge `15 ms` di ritardo quando è attivo.
+   - Il **filtro passa-basso** riduce l’aliasing delle voci v4.
 5. **Index (%)** *(disattivato di default)*: fonde ogni 20 ms di parlato verso i momenti più simili dell'audio di addestramento. Valori alti avvicinano al timbro originale, ma troppo alti impastano le parole.
    - **Consonant protection** *(attivo solo con Index > 0)*: mantiene respiri e consonanti (`s`, `t`, `k`) più vicini ai tuoi per non impastare la dizione.
 
 ## 3. Regola i volumi (`Levels`)
 
-- **Input gain**: alza o abbassa il microfono prima della conversione.
 - **Output gain**: regola il volume inviato a Discord/OBS/giochi.
 - **Monitor gain**: regola solo il volume che senti nelle tue cuffie.
 - **Output level (LUFS)**: parla durante la conversione per misurare il volume e clicca **Apply** per regolare automaticamente Output gain verso **Voice chat (`-21 LUFS`)** o **Streaming (`-16 LUFS`)**.

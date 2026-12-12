@@ -11,7 +11,7 @@ Creare una voce in Causal Voice Changer significa fare fine-tuning del decoder b
 
 > **Promemoria licenza**: le voci addestrate sul modello base pre-addestrato incluso non possono essere usate per scopi commerciali.
 
-La **base v4.5** è opzionale. Selezionala nel menu a tendina delle basi quando addestri una voce. Riduce l’aliasing delle armoniche acute e include modifiche pensate per migliorare i respiri. La Libreria di Realtime indica quali voci puoi aggiornare o riaddestrare. Riaddestra la voce per applicare le modifiche al volume dei frame introdotte nella v0.4.4.1.
+La **base v4.5** è quella predefinita dalla v0.5.0. Riduce l’aliasing delle armoniche acute e include modifiche pensate per migliorare i respiri. La Libreria di Realtime indica quali voci puoi aggiornare o riaddestrare. Riaddestra la voce per applicare le modifiche al volume dei frame introdotte nella v0.4.4.1.
 
 ## 1. Prepara l'audio
 
@@ -30,7 +30,7 @@ La **base v4.5** è opzionale. Selezionala nel menu a tendina delle basi quando 
    - **Save every**: ogni quanti step salvare un checkpoint `.cvc` (predefinito `10,000`).
    - **Custom base** *(opzionale)*: attivalo se vuoi partire da un modello base personalizzato messo in `custom-base/` invece del base EARS predefinito.
 3. Clicca **Start**.
-4. Puoi cliccare **Stop** (o chiudere la finestra) in qualsiasi momento: CVC salva un checkpoint e potrai **riprendere** in seguito usando lo stesso nome modello.
+4. Clicca **Stop** per salvare un checkpoint. Usa il menu **Continue a training** per riprendere un addestramento precedente o rimuoverne i dati. La coda viene salvata quando chiudi la finestra di addestramento. Usa **Resume queue** per riprenderla.
 
 ## 3. Addestra da riga di comando (Opzionale)
 

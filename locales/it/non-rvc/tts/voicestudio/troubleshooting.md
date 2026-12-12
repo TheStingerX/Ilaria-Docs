@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/troubleshooting/
 
 # VoiceStudio · Risoluzione dei problemi
 
-[VoiceStudio v0.5.8 · Risoluzione dei problemi](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/install/troubleshooting.md)
+[VoiceStudio v0.6.0 · Risoluzione dei problemi](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/install/troubleshooting.md)
 
 ## Isola la fase in errore
 

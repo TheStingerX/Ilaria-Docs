@@ -7,7 +7,9 @@ permalink: /non-rvc/ilaria-yt-dlp/
 
 # Ilaria YT-DLP · Start here
 
-[GitHub](https://github.com/TheStingerX/Ilaria-YT-DLP) · [v2](https://github.com/TheStingerX/Ilaria-YT-DLP/releases/tag/v2) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-YT-DLP/resolve/main/Ilaria-YT-DLP%20v2.zip?download=true)
+Twitch v3 adds VOD and live recording presets, optional chat replay export and separate analysis for clips, streams and archives. Use only material you are allowed to download.
+
+[GitHub](https://github.com/TheStingerX/Ilaria-YT-DLP) · [v3](https://github.com/TheStingerX/Ilaria-YT-DLP/releases/tag/v3) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-YT-DLP/resolve/main/Ilaria-YT-DLP%20v3.zip?download=true)
 
 [Start here](overview.md) · [Formats and audio](formats.md) · [Playlists and troubleshooting](playlists.md)
 

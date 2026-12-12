@@ -7,7 +7,11 @@ permalink: /ilaria-rvc/noregretsrvc/installation/
 
 # NoRegretsRVC · Installation
 
-NoRegretsRVC Beta 0.3.0 bereitet Applio-Workflows in einer Weboberfläche vor und erzeugt Notebooks.
+NoRegretsRVC Beta 0.6.1 · Applio 3.7.2 · Gradio 6.33.0
+
+**Kaggle.** Importiere das offizielle Notebook, aktiviere Internet und GPU und starte Setup und Launch. Gradio Share ist Standard. Halte den Link privat.
+
+**Lightning AI.** Importiere das Notebook, installiere bei Bedarf auf CPU und wechsle vor dem Öffnen von Port 6969 zur GPU. Dateien bleiben erhalten. Automatisches Abschalten ist konfigurierbar. Ohne natives BF16 wird FP16 genutzt.
 
 [GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
 
@@ -23,7 +27,6 @@ npm install
 npm run dev
 ~~~
 
-Das Repository enthält ein importierbares Kaggle-Notebook und einen Streamlit-Workflow.
 
 ## Lokale Umgebung prüfen
 

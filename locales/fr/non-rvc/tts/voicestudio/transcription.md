@@ -7,7 +7,7 @@ permalink: /non-rvc/tts/voicestudio/transcription/
 
 # VoiceStudio · Transcription et dictée
 
-[VoiceStudio v0.5.8 · Transcription et dictée](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-transcriptions.md)
+[VoiceStudio v0.6.0 · Transcription et dictée](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-transcriptions.md)
 
 ## Préparation
 
