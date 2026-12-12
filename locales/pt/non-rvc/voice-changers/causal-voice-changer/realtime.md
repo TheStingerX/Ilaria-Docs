@@ -61,6 +61,7 @@ O Realtime transfere automaticamente o detetor de tom e o codificador de conteú
    - **Pitch ceiling (Hz)** e **Above the ceiling (%)**: contém picos agudos acima do teto mantendo as notas abaixo afinadas (ótimo para cantar; `0%` trava no teto).
    - **Pitch curve** ajusta o pitch ao longo da extensão vocal. Escolhe uma predefinição ou edita o gráfico personalizado.
 4. **Formant (semitones)**: altera a ressonância vocal sem mudar o tom (`0` = formante natural do modelo). Quando ativo, o controlo adiciona `15 ms` de atraso.
+   - **High-end reshaping** reduz o aliasing das frequências altas. Está desativado por predefinição nas vozes v4.5 e ativo nas vozes treinadas com a v4 ou anterior.
 5. **Index (%)** *(desligado por predefinição)*: mistura cada 20 ms de fala com os momentos mais parecidos do áudio de treino. Valores altos demais podem borrar palavras.
    - **Consonant protection** *(só atua com Index > 0)*: mantém respirações e consoantes (`s`, `t`, `k`) mais próximas das tuas.
 

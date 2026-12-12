@@ -61,7 +61,7 @@ Realtime télécharge automatiquement le détecteur de hauteur et l’encodeur d
    - **Pitch ceiling (Hz)** et **Above the ceiling (%)** : limite les pics trop aigus au-dessus du plafond tout en gardant les notes en dessous justes (idéal pour chanter ; `0%` bloque au plafond).
    - **Pitch curve** ajuste la hauteur sur l’ensemble de la tessiture. Choisissez un préréglage ou modifiez le graphique personnalisé.
 4. **Formant (semitones)** : modifie la résonance vocale sans changer la hauteur (`0` = formant naturel du modèle). Le curseur ajoute `15 ms` de délai lorsqu’il est actif.
-   - Le **filtre passe-bas** réduit le repliement spectral des voix v4.
+   - **High-end reshaping** réduit le repliement des hautes fréquences. Ce réglage est désactivé par défaut pour les voix v4.5 et activé pour les voix entraînées sur v4 ou une base antérieure.
 5. **Index (%)** *(désactivé par défaut)* : tire chaque bloc de 20 ms vers les moments les plus proches de l'audio d'entraînement. Trop haut peut brouiller les mots.
    - **Consonant protection** *(actif si Index > 0)* : préserve souffles et consonnes (`s`, `t`, `k`).
 

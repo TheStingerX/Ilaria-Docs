@@ -30,7 +30,7 @@ A **base v4.5** é a predefinida desde a v0.5.0. Reduz o aliasing nos harmónico
    - **Save every**: frequência para guardar um checkpoint `.cvc` (predefinição `10,000`).
    - **Custom base** *(opcional)*: ativa se quiseres treinar a partir de uma base personalizada em `custom-base/` em vez da base EARS predefinida.
 3. Clica em **Start**.
-4. Clica em **Stop** para guardar um checkpoint. Usa o menu das sessões para retomar um treino anterior ou apagar os respetivos dados. A fila é guardada quando fechas a janela de treino. Usa **Resume queue** para a retomar.
+4. Clica em **Stop** para guardar um checkpoint. Usa o menu **Continue a training** para retomar um treino anterior ou apagar os respetivos dados. A fila é guardada quando fechas a janela de treino. Usa **Resume queue** para a retomar.
 
 ## 3. Treinar pela linha de comandos (Opcional)
 

@@ -61,7 +61,7 @@ Realtime scarica automaticamente il rilevatore di intonazione e l’encoder del 
    - **Pitch ceiling (Hz)** e **Above the ceiling (%)**: abbassa i picchi troppo acuti sopra la soglia mantenendo intonate le note sotto di essa (ottimo per il canto; `0%` blocca esattamente alla soglia).
    - **Pitch curve** modifica il pitch lungo l’estensione vocale. Scegli un preset o modifica il grafico personalizzato.
 4. **Formant (semitones)**: sposta la risonanza vocale (quanto "grande" o "piccola" suona la voce) senza cambiare l'intonazione (`0` = formante naturale del modello). Il cursore aggiunge `15 ms` di ritardo quando è attivo.
-   - Il **filtro passa-basso** riduce l’aliasing delle voci v4.
+   - **High-end reshaping** riduce l’aliasing delle alte frequenze. È disattivato di default per le voci v4.5 e attivo per quelle addestrate con v4 o versioni precedenti.
 5. **Index (%)** *(disattivato di default)*: fonde ogni 20 ms di parlato verso i momenti più simili dell'audio di addestramento. Valori alti avvicinano al timbro originale, ma troppo alti impastano le parole.
    - **Consonant protection** *(attivo solo con Index > 0)*: mantiene respiri e consonanti (`s`, `t`, `k`) più vicini ai tuoi per non impastare la dizione.
 

@@ -61,7 +61,7 @@ Realtime downloads the updated pitch tracker and content encoder automatically. 
    - **Pitch ceiling (Hz)** & **Above the ceiling (%)**: pulls down squeaky high peaks above the ceiling while keeping notes below it in tune (great for singing; `0%` stops strictly at the ceiling).
    - **Pitch curve** shapes pitch across the vocal range. Choose a preset or edit the custom graph.
 4. **Formant (semitones)**: shifts vocal resonance (how "big" or "small" the speaker sounds) without changing pitch (`0` = model's natural formant). The slider adds `15 ms` of delay when active.
-   - The **Low-pass filter** reduces aliasing on v4 voices.
+   - **High-end reshaping** reduces high-frequency aliasing. It defaults to off for v4.5 voices and on for voices built with v4 or earlier.
 5. **Index (%)** *(off by default)*: blends each 20 ms of speech toward the closest moments in the voice's training audio. Higher sounds closer to the target speaker, but too high can blur words.
    - **Consonant protection** *(only applies when Index > 0)*: keeps breaths and consonants (`s`, `t`, `k`) closer to your own so words stay crisp.
 
@@ -76,4 +76,4 @@ Realtime downloads the updated pitch tracker and content encoder automatically. 
 - Click **Start** to begin live conversion, or **Passthrough** to send your raw mic straight through for quick volume checks.
 - Watch **In / Out / Mon** meters and the two timing readouts:
   - **Latency**: total delay from mic to output.
-  - **Inference**: time your GPU takes to convert one chunk. **Inference must stay well below your Chunk size** (e.g., `< 10 ms` for a `20 ms` chunk), otherwise the audio will stutter.
+  - **Inference**: time your GPU takes to convert one chunk. **Inference must stay well below your Block size** (e.g., `< 10 ms` for a `20 ms` chunk), otherwise the audio will stutter.

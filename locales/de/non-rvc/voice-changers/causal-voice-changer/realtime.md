@@ -61,7 +61,7 @@ Realtime lädt die aktualisierte Tonhöhenerkennung und den aktualisierten Inhal
    - **Pitch ceiling (Hz)** & **Above the ceiling (%)**: zieht schrille Spitzen oberhalb der Grenze herunter, während Töne darunter sauber gestimmt bleiben (ideal für Gesang; `0%` stoppt exakt an der Grenze).
    - **Pitch curve** verändert die Tonhöhe über den Stimmbereich hinweg. Wähle eine Voreinstellung oder passe die Kurve an.
 4. **Formant (semitones)**: verschiebt die Stimmresonanz ohne Tonhöhenänderung (`0` = natürlicher Formant des Modells). Der aktive Regler fügt `15 ms` Verzögerung hinzu.
-   - Der **Tiefpassfilter** reduziert Aliasing bei v4-Stimmen.
+   - **High-end reshaping** reduziert Aliasing in den Höhen. Bei v4.5-Stimmen ist es standardmäßig aus, bei Stimmen auf Basis v4 oder älter ist es eingeschaltet.
 5. **Index (%)** *(standardmäßig aus)*: mischt alle 20 ms Sprache in Richtung ähnlicher Stellen aus dem Trainingsaudio. Zu hohe Werte können Wörter verwaschen.
    - **Consonant protection** *(nur aktiv bei Index > 0)*: erhält Atemgeräusche und Konsonanten (`s`, `t`, `k`).
 

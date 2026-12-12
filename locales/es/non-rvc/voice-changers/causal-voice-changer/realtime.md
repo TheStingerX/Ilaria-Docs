@@ -61,7 +61,7 @@ Realtime descarga automáticamente el detector de tono y el codificador de conte
    - **Pitch ceiling (Hz)** y **Above the ceiling (%)**: frena los picos agudos por encima del techo manteniendo afinadas las notas por debajo (ideal para cantar; `0%` se detiene en el techo).
    - **Pitch curve** modifica el tono a lo largo del registro vocal. Elige un ajuste predefinido o edita el gráfico personalizado.
 4. **Formant (semitones)**: cambia la resonancia vocal (qué tan "grande" o "pequeño" suena el hablante) sin cambiar el tono (`0` = formante natural del modelo). El control añade `15 ms` de retardo cuando está activo.
-   - El **filtro de paso bajo** reduce el aliasing de las voces v4.
+   - **High-end reshaping** reduce el aliasing de las frecuencias altas. Está desactivado por defecto para las voces v4.5 y activado para las entrenadas con v4 o versiones anteriores.
 5. **Index (%)** *(desactivado por defecto)*: mezcla cada 20 ms de habla hacia los momentos más parecidos del audio de entrenamiento. Más alto suena más parecido, pero demasiado alto emborrona palabras.
    - **Consonant protection** *(solo actúa con Index > 0)*: mantiene respiraciones y consonantes (`s`, `t`, `k`) más cercanas a las tuyas para que no se pierda claridad.
 
