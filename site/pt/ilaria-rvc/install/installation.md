@@ -1,5 +1,7 @@
 # Instalação e atualizações
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Em **System & Updates → Updates & App**, instala **3.0.1.1** a partir da **3.0.1**, depois volta a procurar a **3.0.2**. Os ZIP são para o atualizador integrado. Para uma instalação nova usa o pacote completo 3.0.0.
+
 > **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · Em NVIDIA, abre **System → Updates & App → Check for Updates**, instala **3.0.0.1** com **Download & Restart** e procura novamente a **3.0.1**. Para atualizar manualmente em NVIDIA ou AMD Preview, fecha a app e extrai o ZIP para a pasta da versão 3.0.0 que contém `Ilaria RVC.exe`. Substitui os ficheiros e volta a abrir a app. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
 
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · A app nativa inclui Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard e System. F11 alterna o ecrã inteiro. Seleciona o índice explicitamente.

@@ -2,6 +2,30 @@
 
 [Release su GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (11/12/2026)
+
+La base v4.5 diventa quella predefinita per l’addestramento. Realtime scarica automaticamente un rilevatore di intonazione e un encoder del contenuto più robusti al rumore, gestisce meglio i passaggi irregolari e gli errori di ottava, aggiunge un cursore per le formanti, disattiva di default l’attenuazione degli acuti e corregge l’allineamento dei frame dell’indice. La finestra di addestramento aggiunge un menu per riprendere le sessioni precedenti o rimuovere i dati di addestramento che non servono più.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+Realtime aggiunge un controllo del contesto precedente con un valore predefinito di 0,5 secondi, sposta il guadagno d’ingresso globale in Audio > Input e lo smoothing globale delle vocali in Sound cleanup. Hushwire aggiunge un selettore di modelli con c20 predefinito. Il rimodellamento degli acuti è disattivato di default per le voci v4.5. La durata dei blocchi è espressa in millisecondi e i cursori di Windows rispondono correttamente al trascinamento. L’addestramento salva la coda alla chiusura e mostra la velocità media degli ultimi 20 step.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Un filtro di sovracampionamento più selettivo riduce le armoniche speculari nelle voci addestrate con la base v4.5. L’addestramento è più veloce, il rimodellamento degli acuti è stato ritoccato e un raro arresto anomalo durante il cambio di voce su Windows è stato corretto.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (02/12/2026)
 
 Aggiunge la base opzionale v4.5 per l’addestramento, con meno aliasing delle armoniche acute e modifiche pensate per migliorare i respiri. La Libreria indica quali voci puoi aggiornare o riaddestrare. Realtime aggiunge una scorciatoia per il monitoraggio e filtri per i dispositivi audio su Windows, gestisce meglio i microfoni troppo brillanti e corregge i silenzi intermittenti nelle registrazioni, 10 ms di latenza in più e il salvataggio della dimensione dei blocchi. La Libreria aggiunge un’icona per la cartella.

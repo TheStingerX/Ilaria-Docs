@@ -1,5 +1,19 @@
 # Registro de Alterações do YuneVoix
 
+## v0.8.0 (2026-12-10)
+
+**YUNE 2** é o motor de conteúdo padrão do YUNE Base em LIVE, Song Cover e Karaoke. Filtra ruído, melhora a clareza das palavras, preserva sussurros leves e respirações, reproduz risadas na voz alvo e aproxima um pouco o timbre. O tempo na GPU cai de aproximadamente 56 para 50 ms por bloco e a memória de 5,3 para 4,3 GB. Whisper e WavLM+ continuam em **Engine & timbre → Content engine**. Com YUNE 2, FlowEdit recua para **Learned 4**, como indica o status LIVE. Para usar FlowEdit, escolha Whisper ou WavLM+.
+
+**YUNE Light** incorpora o codificador YUNE 2. As palavras ficam mais claras em todos os presets e o ruído de teclado e mouse nas pausas cai 6–11 dB. O timbre melhora ligeiramente e o canto, as risadas e os sussurros são preservados. Na CPU, o codificador passa de aproximadamente 70 para 21 ms por bloco (cerca de 3× mais rápido). Threads em espera consomem menos CPU. A altura já emitida não é recalculada nas transições. A correção automática começa nos primeiros sons vozeados e muda de modo gradual. **Silence stays silent** aplica fades e os blocos usam crossfade de potência constante de 40 ms.
+
+**NVIDIA** usa ONNX Runtime 1.26 com CUDA 12 e os mesmos requisitos de driver. Em **AMD**, DirectML segue como padrão. A opção experimental **AMD GPU** em **Settings → Models and GPU** usa o provedor AMD do Windows ML (ONNX Runtime 1.30) no lugar do MIGraphX. DirectML inicia mesmo quando Radeon não é o primeiro adaptador, corrigindo `No requested allocator available`.
+
+`YuneVoix.exe --bench` mede YUNE 2. Use `--content whisper` para o motor anterior. `YuneVoix.exe --check` também verifica os arquivos YUNE Light. O novo contêiner traz um aviso de licença no cabeçalho e continua aceitando modelos anteriores.
+
+[Hugging Face · v0.8.0](https://huggingface.co/JohnBlvck/YUNE/tree/main)
+
+---
+
 ## v0.7.1 (2026-11-20)
 
 *Alterações desde a v0.7.0.*

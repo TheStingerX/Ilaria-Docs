@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/pt">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154590031">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372951301">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="NoRegretsRVC · Cloud">
-    <meta name="description" content="O NoRegretsRVC Beta 0.3.0 prepara fluxos Applio numa interface web e gera notebooks.">
+    <meta name="description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/pt/ilaria-rvc/noregretsrvc/cloud/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154590031" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372951301" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154590031" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372951301" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154590031" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372951301" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/pt/static/ilaria-pink.css?v=7">
     <script defer src="/pt/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="pt_PT">
-    <meta property="og:description" content="O NoRegretsRVC Beta 0.3.0 prepara fluxos Applio numa interface web e gera notebooks.">
+    <meta property="og:description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria e Mario jogam em consolas portáteis sobre um fundo violeta escuro">
-    <meta name="twitter:description" content="O NoRegretsRVC Beta 0.3.0 prepara fluxos Applio numa interface web e gera notebooks.">
+    <meta name="twitter:description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria e Mario jogam em consolas portáteis sobre um fundo violeta escuro">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/cloud/">
@@ -176,23 +176,9 @@
 
                 <!-- Page content  -->
 <h1 id="noregretsrvc--cloud">NoRegretsRVC · Cloud</h1>
-<p>O NoRegretsRVC Beta 0.3.0 prepara fluxos Applio numa interface web e gera notebooks.</p>
-<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC">GitHub</a> · <a href="../version-history/">Changelog</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb">Kaggle notebook</a></p>
-<p>Escolhe Localtunnel, Horizon, Ngrok ou Kaggle Inline (No Tunnel). Na 0.3.0 o Localtunnel aguarda pelo Streamlit. A confirmação de IP pertence ao serviço gratuito. Horizon e Ngrok não a mostram.</p>
-<h2 id="kaggle">Kaggle</h2>
-<p>Exporta o <code translate="no" v-pre>.ipynb</code> e importa-o para um notebook privado do Kaggle. Revê as células. Ativa GPU e internet quando houver transferências, executa primeiro a configuração e confirma o caminho dos dados.</p>
-<p>Protege os dados de acesso e o endereço do túnel. Descarrega o modelo e os checkpoints antes de terminares a sessão.</p>
-<p><a href="https://www.kaggle.com/code">Kaggle</a></p>
-<span id="dataset-dual-t4-and-resource-budget" class="docs-anchor"></span><h2 id="recursos-e-recuperação-no-kaggle">Recursos e recuperação no Kaggle</h2>
-<p>A WebUI deteta conjuntos de dados em <code translate="no" v-pre>/kaggle/input</code>. O Turbo é opcional. A validação inicial verifica WAV, <code translate="no" v-pre>.npy</code> e <code translate="no" v-pre>filelist.txt</code>. A estimativa usa o relógio do browser. Confirma o <code translate="no" v-pre>.pth</code> exportado e guarda os checkpoints para retoma.</p>
-<span id="turbo-preflight-and-checkpoint-recovery" class="docs-anchor"></span><h2 id="dual-t4-e-lote-efetivo">Dual T4 e lote efetivo</h2>
-<p>A beta 0.1.0 remove a paridade com Applio numa GPU. Com duas GPUs, lotes de 2 ou 4 por GPU equivalem a 4 ou 8 no total.</p>
-<p>Sem um dataset detetado, o caminho fica vazio. A ETA filtra o aquecimento e as pausas de gravação. O monitor corrige o total de épocas e as marcas duplicadas. Os ficheiros <code translate="no" v-pre>.nr_*</code> saem de <code translate="no" v-pre>logs/</code>.</p>
-<span id="progress-and-updates" class="docs-anchor"></span><h2 id="planear-recursos-e-recuperar-resultados">Planear recursos e recuperar resultados</h2>
-<p>Se houver vários conjuntos de dados montados, seleciona o correto e confirma o caminho antes do pré-processamento. O assistente compara as estimativas com as metas de 16 GB de VRAM, 20 GB de disco e 12 horas. Confirma as quotas e a duração reais no Kaggle. Se uma célula falhar, verifica o primeiro erro e o caminho e volta a executar essa etapa.</p>
-<p><strong>Lossless Turbo Training</strong> está ativo por predefinição. O projeto descreve alterações aos lotes de AdamW, cuDNN, carregamento, DDP, cache, registo e gravação. Mede os resultados da tua execução. Se faltarem os pesos finais, o ambiente tenta exportá-los através de <code translate="no" v-pre>extract_model</code>. Abre o resultado e guarda à parte os checkpoints de retoma.</p>
-<p>A ETA suaviza os tempos por época e usa o relógio do navegador. A precisão indicada é uma estimativa. Exporta os ficheiros antes de atualizar e reiniciar a WebUI. <code translate="no" v-pre>NR_BUILD_REV</code> impede o regresso acidental a uma revisão anterior.</p>
-<p><a href="../installation/">Instalação</a> · <a href="../usage/">Utilização</a></p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC">GitHub</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1">0.6.1</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_Kaggle.ipynb">Kaggle notebook</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_LightningAI.ipynb">Lightning AI notebook</a></p>
+<p><strong>Kaggle.</strong> Importa o notebook oficial, ativa Internet e GPU e corre Setup e Launch. Gradio Share é a predefinição. Mantém a ligação privada.</p>
+<p><strong>Lightning AI.</strong> Importa o notebook, instala em CPU se necessário e muda para GPU antes de abrir a porta 6969. Os ficheiros persistem. O desligamento automático é configurável. Sem BF16 nativo usa FP16.</p>
 
                 
                 <!-- Required only on API pages -->
@@ -227,7 +213,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-12-04T13:46:54.000Z">04/12/2026 · 14:46</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última atualização <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

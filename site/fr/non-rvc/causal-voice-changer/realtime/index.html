@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154575848">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372926505">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154575848" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372926505" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -193,7 +193,11 @@
 <li><em>(Ou <strong>Audio file</strong> pour tester une voix en passant un fichier enregistré dans le modèle.)</em></li>
 </ul>
 </li>
-<li><strong>Input device</strong> : sélectionnez votre microphone physique.</li>
+<li><strong>Input device</strong> : sélectionnez votre microphone physique.
+<ul>
+<li><strong>Input gain</strong> : ajuste votre micro avant conversion.</li>
+</ul>
+</li>
 <li><strong>Output device</strong> : choisissez où envoyer la voix convertie.
 <ul>
 <li>Pour <strong>Discord, OBS, VRChat ou les jeux</strong>, installez un câble audio virtuel (comme <strong>VB-CABLE</strong> sous Windows), choisissez <strong><code translate="no" v-pre>CABLE Input</code></strong> ici, puis sélectionnez <strong><code translate="no" v-pre>CABLE Output</code></strong> comme micro dans Discord/OBS.</li>
@@ -225,8 +229,9 @@
 <li><strong>Monitoring :</strong> Entendre votre propre voix convertie dans votre casque est une fonction optionnelle séparée à n&#x27;activer qu&#x27;en cas de besoin. Évitez les chemins audio dupliqués, l&#x27;écho et le loopback.</li>
 </ul>
 </blockquote>
-<p><strong>Retour audio et périphériques</strong>. Depuis la v0.4.5, vous pouvez activer ou désactiver le retour audio par raccourci et filtrer la liste des périphériques sous Windows. Realtime propose aussi une option de lissage et un filtre passe-bas activé par défaut pour réduire le repliement spectral des voix v4.</p>
+<p><strong>Retour audio et périphériques</strong>. Depuis la v0.4.5, vous pouvez activer ou désactiver le retour audio par raccourci et filtrer la liste des périphériques sous Windows.</p>
 <span id="2-select--tune-your-voice-model-page" class="docs-anchor"></span><h2 id="2-choisir-et-régler-votre-voix-page-model">2. Choisir et régler votre voix (page <code translate="no" v-pre>Model</code>)</h2>
+<p>Realtime télécharge automatiquement le détecteur de hauteur et l’encodeur de contenu mis à jour, tous deux plus robustes au bruit d’entrée.</p>
 <ol>
 <li>Choisissez <strong>Model</strong> (et <strong>Checkpoint</strong> si plusieurs étapes sont sauvegardées).</li>
 <li><strong>Pitch (semitones)</strong> : décalez votre hauteur en demi-tons (<code translate="no" v-pre>+12</code> = une octave au-dessus, <code translate="no" v-pre>-12</code> = une octave en dessous).
@@ -241,7 +246,11 @@
 <li><strong>Pitch curve</strong> ajuste la hauteur sur l’ensemble de la tessiture. Choisissez un préréglage ou modifiez le graphique personnalisé.</li>
 </ul>
 </li>
-<li><strong>Formant</strong> : modifie la résonance vocale sans changer la hauteur (<code translate="no" v-pre>0</code> = formant naturel du modèle).</li>
+<li><strong>Formant (semitones)</strong> : modifie la résonance vocale sans changer la hauteur (<code translate="no" v-pre>0</code> = formant naturel du modèle). Le curseur ajoute <code translate="no" v-pre>15 ms</code> de délai lorsqu’il est actif.
+<ul>
+<li><strong>High-end reshaping</strong> réduit le repliement des hautes fréquences. Ce réglage est désactivé par défaut pour les voix v4.5 et activé pour les voix entraînées sur v4 ou une base antérieure.</li>
+</ul>
+</li>
 <li><strong>Index (%)</strong> <em>(désactivé par défaut)</em> : tire chaque bloc de 20 ms vers les moments les plus proches de l&#x27;audio d&#x27;entraînement. Trop haut peut brouiller les mots.
 <ul>
 <li><strong>Consonant protection</strong> <em>(actif si Index &gt; 0)</em> : préserve souffles et consonnes (<code translate="no" v-pre>s</code>, <code translate="no" v-pre>t</code>, <code translate="no" v-pre>k</code>).</li>
@@ -250,7 +259,6 @@
 </ol>
 <span id="3-set-volume--loudness-levels" class="docs-anchor"></span><h2 id="3-régler-les-niveaux-levels">3. Régler les niveaux (<code translate="no" v-pre>Levels</code>)</h2>
 <ul>
-<li><strong>Input gain</strong> : ajuste votre micro avant conversion.</li>
 <li><strong>Output gain</strong> : volume envoyé vers Discord/OBS/jeux.</li>
 <li><strong>Monitor gain</strong> : volume entendu uniquement dans votre casque.</li>
 <li><strong>Output level (LUFS)</strong> : parlez pendant la conversion puis cliquez sur <strong>Apply</strong> pour viser <strong>Voice chat (<code translate="no" v-pre>-21 LUFS</code>)</strong> ou <strong>Streaming (<code translate="no" v-pre>-16 LUFS</code>)</strong>.</li>
@@ -299,7 +307,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-12T06:39:35.000Z">12/12/2026 · 07:39</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

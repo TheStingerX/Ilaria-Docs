@@ -1,6 +1,8 @@
 # VoiceStudio · Dobragem de vídeo
 
-[VoiceStudio v0.5.8 · Dobragem de vídeo](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/dubbing/multi-speaker-guide.md)
+O VoiceStudio 0.6.0 volta a receber atualizações do repositório original. Stories atribui vozes às personagens e Dubbing mostra a precisão de cada tradutor.
+
+[VoiceStudio v0.6.0 · Dobragem de vídeo](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/dubbing/multi-speaker-guide.md)
 
 ## Preparação
 

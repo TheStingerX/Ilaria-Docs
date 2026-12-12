@@ -1,6 +1,24 @@
 # NoRegretsRVC · Version history
 
-> **Latest release** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+> **Latest release** · [Beta 0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.1
+
+**Lightning AI.** Import the Lightning notebook into a Studio. Run initial setup on CPU if needed, switch to a GPU before launching, then open the forwarded port 6969. Files persist across restarts. Idle shutdown defaults to 15 minutes after a job or one hour without a job, configurable in Settings. BF16 falls back to FP16 on unsupported GPUs such as T4.
+
+[0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.0
+
+**Train** prepares data, extracts features and runs training. **Convert** includes samples, TTS and file conversion. Select the `.pth` and optional `.index`; automatic index selection is optional. **Models** includes Voice Blender and exports. **Diagnostics** uses measured training data and listening ratings. Peak normalization is off by default and targets 0.9 when enabled. Index building can run independently after feature extraction.
+
+[0.6.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.0)
+
+## Beta 0.5.0 / 0.4.0
+
+v0.5.0 rebuilt the WebUI into five tabs, removed the Studio notebook generator and Kaggle Inline, pinned Applio 3.7.2 and Gradio 6.33.0, and removed the ineffective multi-scale Mel and EMA patches. v0.4.0 migrated from Streamlit to Gradio and rebuilt checkpoint recommendations from measured metrics and listening feedback.
+
+[0.5.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.5.0) · [0.4.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.4.0)
 
 ## Beta 0.3.0
 

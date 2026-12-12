@@ -1,5 +1,7 @@
 # Every Other panel explained
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · In the desktop app, embedder and pretrained downloads are now under **Advanced Stuff → Training Downloads**. Search the catalog or filter by sample rate. The four training stages have separate logs and clearer progress, error and save states. Navigation, model drag and drop, the dashboard and the compact TTS layout have been improved.
+
 [Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 Use **Other** to manage files, inspect or combine models, review audio and maintain the app. Start by deciding whether you need an inference model, a content encoder or a G/D training pair. They belong to different parts of RVC.

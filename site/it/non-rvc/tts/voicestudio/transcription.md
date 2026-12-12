@@ -1,6 +1,6 @@
 # VoiceStudio · Trascrizione e dettatura
 
-[VoiceStudio v0.5.8 · Trascrizione e dettatura](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-transcriptions.md)
+[VoiceStudio v0.6.0 · Trascrizione e dettatura](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-transcriptions.md)
 
 ## Trascrivi un file
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154554697">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372889811">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -35,11 +35,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154554697" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372889811" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
@@ -176,6 +176,8 @@
                 <!-- Page content  -->
 <h1 id="yunevoix-yune">YuneVoix (YUNE)</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">YuneVoix is a real-time AI voice conversion application for Windows, powered by the YUNE engine.</div>
+<p><strong>YUNE 2</strong> is the default content engine for YUNE Base in LIVE, Song Cover and Karaoke. It filters input noise, clarifies words, preserves gentle whispers and breathing, renders laughter in the target voice and moves the timbre slightly closer to the target. The reported GPU block time drops from about 56 to 50 ms and memory use from about 5.3 to 4.3 GB. Select Whisper or WavLM+ in <strong>Engine &amp; timbre → Content engine</strong> to compare. FlowEdit falls back to <strong>Learned 4</strong> with YUNE 2, as shown in the LIVE status line. To use FlowEdit, select Whisper or WavLM+.</p>
+<p><strong>YUNE Light</strong> now embeds the YUNE 2 encoder. Words are clearer in every preset and keyboard and mouse noise in pauses is 6–11 dB quieter. Timbre improves slightly while singing, laughs and whispers are preserved. CPU encoding drops from about 70 to 21 ms per block (roughly 3× faster). Waiting threads use less CPU. Streaming no longer recalculates pitch already emitted at block edges. Automatic pitch starts after voiced audio and glides. <strong>Silence stays silent</strong> fades in and out, and blocks use a 40 ms equal-power crossfade.</p>
 <p><a href="https://huggingface.co/JohnBlvck/YUNE/tree/main">Hugging Face (Download)</a> · <a href="https://ko-fi.com/yunevoix">Ko-fi (Support &amp; Premium)</a></p>
 <p>YuneVoix is a real-time AI voice conversion application for Windows, powered by the <strong>YUNE</strong> engine. Just like RVC, it transforms your voice into someone else&#x27;s - for both speech and singing, live or offline - but <strong>without training an individual voice model</strong>. Everything runs locally on your own graphics card: no cloud, no account, and your audio never leaves your PC.</p>
 <blockquote>
@@ -272,7 +274,7 @@
 <li><strong>FlowEdit 3+1:</strong> Starts from your own source voice (5–20 second own-voice sample in LIVE; the song&#x27;s vocal in Song Cover) instead of noise and aims to preserve breaths, whispers, laughter, and articulation better (reported at about <strong>60%</strong> of the model&#x27;s GPU time).</li>
 </ul>
 </li>
-<li><strong>Content engines</strong>: <strong>Whisper</strong> (default) and <strong>WavLM+</strong> (on NVIDIA and AMD DirectML, aimed at clearer live speech and preserving laughter, whispers, and breaths).</li>
+<li>YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2.</li>
 <li><strong>Pitch tools</strong>: manual or automatic pitch shift, autotune with key detection, gentle pitch stabilizer, vibrato depth, and live harmony (thirds, fifths).</li>
 <li><strong>Voice character, EQ &amp; effects</strong>: timbre strength, formant, warmth, softness, presence, de-esser, dynamic EQ, compressor, saturation, bitcrush, reverb, and peak limiter. See <a href="../settings/">Settings &amp; Audio Quality</a>.</li>
 <li><strong>Song Cover &amp; Karaoke (PREMIUM)</strong>: re-sing full songs with automatic vocal separation or sing along to on-screen lyrics.</li>
@@ -320,14 +322,7 @@
 </table>
 </div>
 </retype-table>
-<blockquote>
-<p><strong>Footnote (AMD):</strong> Windows 11 24H2+ and Adrenalin 25.10.13.09+ are required only for the experimental <strong>MIGraphX</strong> engine, available under <code translate="no" v-pre>Settings → General → &quot;AMD graphics engine&quot;</code>.</p>
-</blockquote>
-<h3 id="amd-directml-vs-amd-migraphx">AMD DirectML vs. AMD MIGraphX</h3>
-<ul>
-<li><strong>AMD DirectML (Default in v0.7.1):</strong> Built in and used on the dedicated AMD GPU by default. Works immediately without a Windows Update download or initial model compiling, and supports both <strong><code translate="no" v-pre>WavLM+</code></strong> and <strong><code translate="no" v-pre>FlowEdit 3+1</code></strong> according to the developer documentation.</li>
-<li><strong>AMD MIGraphX (Experimental):</strong> Must be enabled explicitly in <code translate="no" v-pre>Settings → General → &quot;AMD graphics engine&quot;</code> and requires a restart. Windows Update may download MIGraphX components, first-time model preparation can take <strong>10–30 minutes</strong>, and <strong><code translate="no" v-pre>WavLM+</code></strong>, <strong><code translate="no" v-pre>FlowEdit 3+1</code></strong>, and <strong><code translate="no" v-pre>Learned 4 steps</code></strong> are <strong>not</strong> available under MIGraphX (the model always runs as Classic, 10 × Euler).</li>
-</ul>
+<p><strong>NVIDIA</strong> uses ONNX Runtime 1.26 with CUDA 12 and retains the previous driver requirement. On <strong>AMD</strong>, DirectML remains the default. The experimental <strong>AMD GPU</strong> option in <strong>Settings → Models and GPU</strong> now uses AMD&#x27;s Windows ML provider (ONNX Runtime 1.30) in place of MIGraphX. DirectML can now start when Radeon is not the first adapter, fixing <code translate="no" v-pre>No requested allocator available</code>.</p>
 <p>Next step: <a href="../installation/">Install and update YuneVoix</a>.</p>
 
                 
@@ -363,7 +358,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

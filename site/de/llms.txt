@@ -39,7 +39,7 @@
 - [Dateien, Quelleneinrichtung und -wartung](https://docs.ilariarvc.shop/de/ilaria-rvc/install/source-layout.md): Zur Konvertierung kann ein Inferenzexport verwendet werden.
 - [Systemanforderungen für Ilaria RVC](https://docs.ilariarvc.shop/de/ilaria-rvc/install/requirements.md): Ilaria RVC läuft lokal auf deinem PC mit PyTorch 2.10.0 und NVIDIA CUDA.
 - [Kompatible GPUs](https://docs.ilariarvc.shop/de/ilaria-rvc/install/gpu-compatibility.md): Die AMD Preview ist ein separates Paket der Version 2.5.1 für kompatible Radeon-GPUs unter Windows 11 mit WSL2 oder nativem Ubuntu 22.04. Sie verwendet Python 3.10, PyTorch 2.6.0 und ROCm 6.4.2.
-- [Versionsverlauf und Release-Unterschiede](https://docs.ilariarvc.shop/de/ilaria-rvc/install/version-history.md): Ilaria RVC 3.0.1 · NVIDIA · AMD Preview
+- [Versionsverlauf und Release-Unterschiede](https://docs.ilariarvc.shop/de/ilaria-rvc/install/version-history.md): Ilaria RVC 3.0.2 · NVIDIA · AMD Preview
 
 ### Cloud
 
@@ -139,10 +139,10 @@
 
 #### NoRegretsRVC
 
-- [NoRegretsRVC · Installation](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/installation.md): NoRegretsRVC Beta 0.3.0 bereitet Applio-Workflows in einer Weboberfläche vor und erzeugt Notebooks.
-- [NoRegretsRVC · Nutzung](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/usage.md): NoRegretsRVC Beta 0.3.0 bereitet Applio-Workflows in einer Weboberfläche vor und erzeugt Notebooks.
-- [NoRegretsRVC · Cloud](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/cloud.md): NoRegretsRVC Beta 0.3.0 bereitet Applio-Workflows in einer Weboberfläche vor und erzeugt Notebooks.
-- [NoRegretsRVC · Versionsverlauf](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/version-history.md): Neueste Version · Beta 0.3.0
+- [NoRegretsRVC · Installation](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/installation.md): NoRegretsRVC Beta 0.6.1 · Applio 3.7.2 · Gradio 6.33.0
+- [NoRegretsRVC · Nutzung](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/usage.md): GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook
+- [NoRegretsRVC · Cloud](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/cloud.md): GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook
+- [NoRegretsRVC · Versionsverlauf](https://docs.ilariarvc.shop/de/other-rvcs/training/noregretsrvc/version-history.md): Neueste Version · Beta 0.6.1
 
 ### Stimmwandler
 
@@ -193,10 +193,10 @@
 - [YuneVoix (YUNE)](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/overview.md): YuneVoix ist eine Echtzeit-KI-Stimmenkonvertierungs-App für Windows, angetrieben von der YUNE-Engine.
 - [YuneVoix installieren und aktualisieren](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/installation.md): YuneVoix ist eine portable Windows-Anwendung: Es wird nichts in Windows installiert, und alle Einstellungen, Stimmen, Logs und Lizenzen liegen direkt neben YuneVoix.exe.
 - [Voice Bank und Live-Nutzung](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/usage.md): Vollständige Einsteiger-Anleitung zum Erstellen von Voice Bank .yvoice-Profilen, Audio-Routing zu Discord, OBS, Spielen oder VRChat, integriertem Monitoring und Wahl zwischen Classic, Learned 4 steps und FlowEdit 3+1.
-- [YuneVoix-Einstellungen Erklärt - Vollständiger Audioqualitäts-Leitfaden](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/settings.md): Vollständige einsteigerfreundliche Übersicht über jede YuneVoix v0.7.1-Einstellung in General, Voice & Timbre, Pitch & Autotune, EQ & Filters und Effects.
+- [YuneVoix-Einstellungen Erklärt - Vollständiger Audioqualitäts-Leitfaden](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/settings.md): YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML
 - [YuneVoix Song Cover & Karaoke - Vollständige Einsteiger-Anleitung](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/song-cover-karaoke.md): Vollständige Einsteiger-Anleitung für die Offline-Funktionen Song Cover und Karaoke von YuneVoix PREMIUM, inklusive FlowEdit-Unterschieden, Steuerung, Tastenkürzeln und Fehlerbehebung.
 - [Premium, Lizenz und Fehlerbehebung](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/premium-and-troubleshooting.md): YuneVoix PREMIUM-Lizenzierung (Song Cover & Karaoke), Offline-Aktivierung, Hardware-Regeln, erweiterte NVIDIA- & AMD-Fehlerbehebung und Diagnose.
-- [YuneVoix Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/changelog.md): Vollständige YuneVoix-Versionshistorie und Changelog von v0.6.0 bis v0.7.1, einschließlich DirectML-, AMD-GPU-, WavLM+- und FlowEdit-3+1-Updates.
+- [YuneVoix Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/yunevoix/changelog.md): YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML
 
 #### Causal Voice Changer
 
@@ -205,7 +205,7 @@
 - [Eine Stimme in CVC trainieren](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/training.md): Beim Erstellen einer Stimme in Causal Voice Changer wird der Basis-Decoder auf dein Ziel-Audio feinabgestimmt.
 - [CausalVC Realtime verwenden](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/realtime.md): Sobald du run-training mindestens einmal ausgeführt hast und eine .cvc-Stimme bereitliegt, startest du den Live-Stimmenverzerrer mit:
 - [Leistung, Klangbereinigung & weitere Tools](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/performance-and-tools.md): Nimm Sitzungen direkt in CausalVC Realtime auf (zuerst Konvertierung starten):
-- [Causal Voice Changer Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/changelog.md): Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.4.5 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes.
+- [Causal Voice Changer Changelog](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/changelog.md): Vollständiger Versionsverlauf und Changelog von Causal Voice Changer (CVC) von v0.1.0 bis v0.5.0 mit Support für ältere NVIDIA-GPUs, 100-Hz-v4-Basis und Echtzeit-Fixes.
 - [Kompatible GPUs für Causal Voice Changer](https://docs.ilariarvc.shop/de/non-rvc/voice-changers/causal-voice-changer/gpu-compatibility.md): Vollständige Liste kompatibler NVIDIA-, AMD-Radeon-Grafikkarten und CPU-Setups für Causal Voice Changer (CVC), inklusive v0.3.3.1-Support für GTX 900/10.
 
 ### Audio Separation Tools
@@ -216,7 +216,7 @@
 - [Ultimate Vocal Remover (UVR5)](https://docs.ilariarvc.shop/de/non-rvc/audio-separation-tools/uvr5/overview.md): UVR5 (Ultimate Vocal Remover v5 GUI) ist eine kostenlose Open-Source-Desktop-App zur KI-gestützten Audiotrennung.
 - [UVR5 herunterladen und installieren](https://docs.ilariarvc.shop/de/non-rvc/audio-separation-tools/uvr5/installation.md): Die offiziellen Windows- und macOS-Pakete bringen eine isolierte Python- und PyTorch-Umgebung mit, sodass du Python nicht separat installieren musst.
 - [UVR5-Anleitung & empfohlene Modelle](https://docs.ilariarvc.shop/de/non-rvc/audio-separation-tools/uvr5/usage-and-models.md): Nutze diese Anleitung, um UVR5 richtig einzustellen und die besten Modelle zum Trennen von Vocals, Entfernen von Harmonien/Backing Vocals, Hall/Echo und Rauschen zu wählen (inklusive der empfohlenen Setup-Modelle).
-- [Ultimate Vocal Remover 6 (UVR6): Vorbereitungsguide](https://docs.ilariarvc.shop/de/non-rvc/audio-separation-tools/uvr5/uvr6-preparation.md): Vorbereitender Überblick zu Ultimate Vocal Remover 6 (UVR6), offiziell für Windows am 11. Dezember 2026 angekündigt.
+- [Ultimate Vocal Remover 6 (UVR6) | Installation und Nutzung](https://docs.ilariarvc.shop/de/non-rvc/audio-separation-tools/uvr5/uvr6-preparation.md): Installiere Ultimate Vocal Remover 6 unter Windows, wähle das passende GPU-Paket und trenne deinen ersten Track.
 
 #### MVSep
 
@@ -229,14 +229,14 @@
 
 #### VoiceStudio
 
-- [VoiceStudio · Installation](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/installation.md): VoiceStudio v0.5.8 · GitHub
-- [VoiceStudio · Erste Synthese](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/first-run.md): VoiceStudio v0.5.8 · Erste Synthese
-- [VoiceStudio · Modelle und Beschleunigung](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/engines.md): VoiceStudio v0.5.8 · Modelle und Beschleunigung
-- [VoiceStudio · Referenzstimmen und Voice Design](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/voices.md): VoiceStudio v0.5.8 · Referenzstimmen und Voice Design
-- [VoiceStudio · Videos synchronisieren](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/dubbing.md): VoiceStudio v0.5.8 · Videos synchronisieren
-- [VoiceStudio · Transkription und Diktat](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/transcription.md): VoiceStudio v0.5.8 · Transkription und Diktat
-- [VoiceStudio · Erzählungen und lange Projekte](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/long-projects.md): VoiceStudio v0.5.8 · Erzählungen und lange Projekte
-- [VoiceStudio · Fehlerbehebung](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/troubleshooting.md): VoiceStudio v0.5.8 · Fehlerbehebung
+- [VoiceStudio · Installation](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/installation.md): VoiceStudio 0.6.0 bezieht Updates wieder aus dem Originalrepository. Stories weist Figuren Stimmen zu. Dubbing zeigt die Genauigkeit der Übersetzer.
+- [VoiceStudio · Erste Synthese](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/first-run.md): VoiceStudio v0.6.0 · Erste Synthese
+- [VoiceStudio · Modelle und Beschleunigung](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/engines.md): VoiceStudio v0.6.0 · Modelle und Beschleunigung
+- [VoiceStudio · Referenzstimmen und Voice Design](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/voices.md): VoiceStudio v0.6.0 · Referenzstimmen und Voice Design
+- [VoiceStudio · Videos synchronisieren](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/dubbing.md): VoiceStudio 0.6.0 bezieht Updates wieder aus dem Originalrepository. Stories weist Figuren Stimmen zu. Dubbing zeigt die Genauigkeit der Übersetzer.
+- [VoiceStudio · Transkription und Diktat](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/transcription.md): VoiceStudio v0.6.0 · Transkription und Diktat
+- [VoiceStudio · Erzählungen und lange Projekte](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/long-projects.md): VoiceStudio 0.6.0 bezieht Updates wieder aus dem Originalrepository. Stories weist Figuren Stimmen zu. Dubbing zeigt die Genauigkeit der Übersetzer.
+- [VoiceStudio · Fehlerbehebung](https://docs.ilariarvc.shop/de/non-rvc/tts/voicestudio/troubleshooting.md): VoiceStudio v0.6.0 · Fehlerbehebung
 - [Microsoft Edge TTS](https://docs.ilariarvc.shop/de/non-rvc/tts/edge.md): Öffne eine Seite in Microsoft Edge und wähle im Menü Laut vorlesen, sofern verfügbar. Über Sprachoptionen stellst du Sprache, Stimme und Lesegeschwindigkeit ein.
 - [Kokoro TTS](https://docs.ilariarvc.shop/de/non-rvc/tts/kokoro.md): Das eigenständige Werkzeug von nazdridoy erzeugt Sprache mit vorgegebenen Stimmen. Installiere es in einer isolierten Python-Umgebung oder verwende uv tool install kokoro-tts.
 - [GPT-SoVITS](https://docs.ilariarvc.shop/de/non-rvc/tts/gpt-sovits.md): GPT-SoVITS erzeugt Sprache aus Text und einer Stimmreferenz. Beginne mit Zero-Shot-Inferenz aus einer Aufnahme, ihrem Transkript und einem neuen Text. Wenn die Stimme über verschiedene Texte hinweg gleichmäßiger klingen soll, probiere Fine-Tuning mit mehreren beschrifteten Clips.
@@ -257,9 +257,9 @@
 
 #### Ilaria YT-DLP
 
-- [Ilaria YT-DLP · Übersicht](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/overview.md): GitHub · v2 · Windows ZIP
-- [Ilaria YT-DLP · Formate und Audio](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/formats.md): GitHub · v2 · Windows ZIP
-- [Ilaria YT-DLP · Playlists und Fehlersuche](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/playlists.md): GitHub · v2 · Windows ZIP
+- [Ilaria YT-DLP · Übersicht](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/overview.md): v3 ergänzt Twitch-Profile für VODs und Livestreams, optionalen Chat-Export und getrennte Analyse für Clips und Archive. Lade nur freigegebene Inhalte herunter.
+- [Ilaria YT-DLP · Formate und Audio](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/formats.md): v3 ergänzt Twitch-Profile für VODs und Livestreams, optionalen Chat-Export und getrennte Analyse für Clips und Archive. Lade nur freigegebene Inhalte herunter.
+- [Ilaria YT-DLP · Playlists und Fehlersuche](https://docs.ilariarvc.shop/de/non-rvc/other-audio-stuff/ilaria-yt-dlp/playlists.md): v3 ergänzt Twitch-Profile für VODs und Livestreams, optionalen Chat-Export und getrennte Analyse für Clips und Archive. Lade nur freigegebene Inhalte herunter.
 
 #### Ilaria Music
 

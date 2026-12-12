@@ -1,6 +1,6 @@
 # VoiceStudio · Voix de référence et création
 
-[VoiceStudio v0.5.8 · Voix de référence et création](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-voice-design.md)
+[VoiceStudio v0.6.0 · Voix de référence et création](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-voice-design.md)
 
 ## Préparation
 

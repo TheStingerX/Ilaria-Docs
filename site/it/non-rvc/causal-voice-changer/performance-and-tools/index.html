@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,12 +36,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850154561846" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850372902140" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
@@ -181,10 +181,10 @@
 <span id="1-performance--latency-performance-page" class="docs-anchor"></span><h2 id="1-prestazioni-e-latenza-pagina-performance">1. Prestazioni e latenza (pagina <code translate="no" v-pre>Performance</code>)</h2>
 <h3 id="buffering">Buffering</h3>
 <ul>
-<li><strong>Chunk</strong> (fino a <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): quanto audio viene convertito per volta. Il ritardo totale è dato dai <strong>50 ms</strong> fissi di lookahead sulla base 100 Hz v4 (<code translate="no" v-pre>60 ms</code> sulle vecchie voci a 50 Hz) + <strong>1 chunk</strong> + i buffer di scheda audio/cavo virtuale. Il valore predefinito è <code translate="no" v-pre>20 ms</code>.
+<li><strong>Block size</strong> (fino a <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): quanto audio viene convertito per volta. Il ritardo totale è dato dai <strong>50 ms</strong> fissi di lookahead sulla base 100 Hz v4 (<code translate="no" v-pre>60 ms</code> sulle vecchie voci a 50 Hz) + <strong>1 chunk</strong> + i buffer di scheda audio/cavo virtuale. Il valore predefinito è <code translate="no" v-pre>20 ms</code>.
 <ul>
 <li>Chunk più piccoli = latenza minore, ma richiedono una GPU più veloce.</li>
-<li>Se l&#x27;audio gracchia o scatta (o se usi la CPU su vecchie schede AMD), aumenta <strong>Chunk</strong> a <code translate="no" v-pre>40 ms</code> o <code translate="no" v-pre>60 ms+</code>.</li>
+<li>Se l&#x27;audio gracchia o scatta (o se usi la CPU su vecchie schede AMD), aumenta <strong>Block size</strong> a <code translate="no" v-pre>40 ms</code> o <code translate="no" v-pre>60 ms+</code>.</li>
 </ul>
 </li>
 <li><strong>Extra inference buffer</strong>: quanto parlato recente il modello osserva all&#x27;indietro per ogni blocco. Più contesto dà tono e pitch più stabili a un piccolo costo GPU, <strong>senza aggiungere ritardo</strong>.</li>
@@ -203,22 +203,24 @@
 <li><strong>Fast GPU replay</strong> <em>(attivo di default)</em>: registra il lavoro GPU una volta e lo riesegue per ogni blocco - circa <strong>2× più veloce</strong> e molto più stabile (es. una RTX 5050 converte un chunk da <code translate="no" v-pre>20 ms</code> in <code translate="no" v-pre>4.4 ms</code> invece di <code translate="no" v-pre>9.7 ms</code>). Disattivalo solo se la tua GPU produce errori o non parte.</li>
 <li><strong>Aiuti per giunture e qualità</strong>:
 <ul>
-<li><strong>Soften sudden treble</strong>: attenua i brevi click sugli acuti a metà parola (aggiunge <code translate="no" v-pre>5 ms</code> di ritardo).</li>
 <li><strong>Match level across seams</strong>: mantiene costante il livello delle alte frequenze tra un blocco e l&#x27;altro (nessun ritardo aggiuntivo).</li>
 <li><strong>Hold context during silence</strong>: ricorda le ultime parole durante le pause così la prima parola dopo il silenzio non risulta impastata.</li>
 <li><strong>Silence detection</strong>: <strong>Loudness</strong> (<code translate="no" v-pre>-50 dBFS</code>) è ideale in stanze silenziose; <strong>Voice detection (sperimentale)</strong> usa RNNoise per non confondere ventole e ronzii con la voce.</li>
 </ul>
 </li>
 </ul>
-<span id="2-sound-cleanup-noise-reduction" class="docs-anchor"></span><h2 id="2-pulizia-del-suono-noise-reduction">2. Pulizia del suono (<code translate="no" v-pre>Noise Reduction</code>)</h2>
+<span id="2-sound-cleanup-sound-cleanup" class="docs-anchor"></span><h2 id="2-pulizia-del-suono-sound-cleanup">2. Pulizia del suono (<code translate="no" v-pre>Sound cleanup</code>)</h2>
 <ul>
 <li><strong>Input noise reduction</strong>: rimuove tastiera, ventole e rumori di fondo prima della conversione:
 <ul>
-<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(predefinito)</em>: pulizia più efficace e voce più naturale; aggiunge circa <strong>31 ms</strong> di ritardo. Il modello viene scaricato una sola volta dai server Amazon solo dopo la tua conferma.</li>
+<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(predefinito)</em>: pulizia più efficace e voce più naturale; aggiunge circa <strong>31 ms</strong> di ritardo. Il modello viene scaricato una sola volta dai server Amazon solo dopo la tua conferma. Usa il selettore di Hushwire per scegliere l’intensità della riduzione del rumore. <code translate="no" v-pre>c20</code> è il modello predefinito. <code translate="no" v-pre>c10</code> usa meno CPU e rimuove meno rumore. I valori più alti rimuovono più rumore e usano più CPU.</li>
 <li><strong>RNNoise</strong>: pulizia più leggera con meno ritardo (<strong>20 ms</strong>).</li>
 </ul>
 </li>
 <li><strong>Output noise reduction</strong>: pulisce il fruscio in uscita con spectral gating. Lascialo <strong>disattivato</strong> a meno che tu non senta fruscio, perché può rendere la voce leggermente più spenta.</li>
+<li><strong>Vowel smoothing</strong> è un controllo globale in <strong>Sound cleanup</strong>.</li>
+<li><strong>Content look-back</strong>: indica quanto audio precedente il modello usa per ogni blocco. Il valore predefinito di <code translate="no" v-pre>500 ms</code> aiuta a stabilizzare le note sostenute senza aggiungere ritardo.</li>
+<li><strong>Soften sudden treble</strong> (disattivato di default): attenua i brevi click sugli acuti a metà parola (aggiunge <code translate="no" v-pre>5 ms</code> di ritardo).</li>
 </ul>
 <span id="3-recording-recording-page" class="docs-anchor"></span><h2 id="3-registrazione-pagina-recording">3. Registrazione (pagina <code translate="no" v-pre>Recording</code>)</h2>
 <p>Puoi registrare direttamente da CausalVC Realtime (avvia prima la conversione):</p>
@@ -271,7 +273,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:39:35.000Z">12/12/2026 · 07:39</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -1,6 +1,6 @@
 # VoiceStudio · Troubleshooting
 
-[VoiceStudio v0.5.8 · Troubleshooting](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/install/troubleshooting.md)
+[VoiceStudio v0.6.0 · Troubleshooting](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/install/troubleshooting.md)
 
 ## Identify the failing stage
 

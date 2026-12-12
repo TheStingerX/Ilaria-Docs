@@ -41,8 +41,8 @@ Für vollständige Schritt-für-Schritt-Anleitungen und jede Song-Cover-/Karaoke
 | **Knackser oder kurze Aussetzer** | Stelle **Model method** auf **`Learned 4 steps`**, verkürze **Prompt length**, erhöhe **Output buffer** (`Settings → General`) und schließe andere GPU-intensive Apps. |
 | **Ruckeln beim Spielen** | Begrenze die **FPS** des Spiels und reduziere die Spielgrafik, stelle **Model method** auf **`Learned 4 steps`**, verkürze **Prompt length** und deaktiviere **Harmony**. |
 | **LIVE gestoppt: "the audio device stopped working"** | Dein Mikrofon oder Ausgabegerät wurde getrennt oder geändert. Schließe es wieder an, klicke auf **Refresh devices** und drücke **START**. |
-| **AMD: schließt bei START / `ShapeInferenceNotRegistered`** | Aktualisiere auf **v0.7.1** (nutzt standardmäßig **DirectML** auf der dedizierten GPU und behebt sowohl Abstürze bei vorhandener integrierter AMD-Grafik als auch `ShapeInferenceNotRegistered` bei deaktivierter integrierter Grafik). Prüfe `check.txt` auf aktive Karte/Engine und halte Adrenalin-Treiber aktuell. |
-| **AMD: FlowEdit fällt zurück oder WavLM+ nicht verfügbar** | Prüfe `Settings → General → "AMD graphics engine"`. Falls du experimentelles **MIGraphX** aktiviert hast, wechsle zurück auf **DirectML** und starte neu (unter MIGraphX sind `WavLM+`, `FlowEdit 3+1` und `Learned 4 steps` nicht verfügbar - alles läuft als Classic, 10 × Euler). Stelle außerdem sicher, dass `Sample of your voice…` für LIVE FlowEdit gesetzt ist. |
+| **FlowEdit / Learned 4** | YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4. |
+| **FlowEdit / Learned 4** | YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4. |
 | **Windows-Explorer meldet ungültige ZIP-Datei** | Nutze **7-Zip** oder **WinRAR** (AES-256-verschlüsseltes ZIP) mit Passwort `yunevoix`. |
 
 ---

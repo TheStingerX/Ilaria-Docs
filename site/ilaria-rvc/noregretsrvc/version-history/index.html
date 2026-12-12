@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154554697">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372889811">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="NoRegretsRVC · Version history">
-    <meta name="description" content="Latest release · Beta 0.3.0">
+    <meta name="description" content="Latest release · Beta 0.6.1">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154554697" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372889811" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="Latest release · Beta 0.3.0">
+    <meta property="og:description" content="Latest release · Beta 0.6.1">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="Latest release · Beta 0.3.0">
+    <meta name="twitter:description" content="Latest release · Beta 0.6.1">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/version-history/">
@@ -176,8 +176,17 @@
                 <!-- Page content  -->
 <h1 id="noregretsrvc--version-history">NoRegretsRVC · Version history</h1>
 <blockquote>
-<p><strong>Latest release</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0">Beta 0.3.0</a></p>
+<p><strong>Latest release</strong> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1">Beta 0.6.1</a></p>
 </blockquote>
+<h2 id="beta-061">Beta 0.6.1</h2>
+<p><strong>Lightning AI.</strong> Import the Lightning notebook into a Studio. Run initial setup on CPU if needed, switch to a GPU before launching, then open the forwarded port 6969. Files persist across restarts. Idle shutdown defaults to 15 minutes after a job or one hour without a job, configurable in Settings. BF16 falls back to FP16 on unsupported GPUs such as T4.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1">0.6.1</a></p>
+<h2 id="beta-060">Beta 0.6.0</h2>
+<p><strong>Train</strong> prepares data, extracts features and runs training. <strong>Convert</strong> includes samples, TTS and file conversion. Select the <code translate="no" v-pre>.pth</code> and optional <code translate="no" v-pre>.index</code>; automatic index selection is optional. <strong>Models</strong> includes Voice Blender and exports. <strong>Diagnostics</strong> uses measured training data and listening ratings. Peak normalization is off by default and targets 0.9 when enabled. Index building can run independently after feature extraction.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.0">0.6.0</a></p>
+<h2 id="beta-050--040">Beta 0.5.0 / 0.4.0</h2>
+<p>v0.5.0 rebuilt the WebUI into five tabs, removed the Studio notebook generator and Kaggle Inline, pinned Applio 3.7.2 and Gradio 6.33.0, and removed the ineffective multi-scale Mel and EMA patches. v0.4.0 migrated from Streamlit to Gradio and rebuilt checkpoint recommendations from measured metrics and listening feedback.</p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.5.0">0.5.0</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.4.0">0.4.0</a></p>
 <h2 id="beta-030">Beta 0.3.0</h2>
 <h3 id="training-recovery-and-export">Training, recovery and export</h3>
 <ul>
@@ -264,7 +273,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-04T13:54:23.000Z">04/12/2026 · 14:54</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

@@ -4,7 +4,7 @@ The official Windows and macOS packages include an isolated Python and PyTorch e
 
 ## 1. Download the right build
 
-1. **Standard release (v5.6.0)**: download the installer from [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases).
+1. **Standard release (v5.6.0)**: download the installer from [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6).
 2. **Beta Roformer patches (Recommended)**: to run **BS-Roformer**, **Mel-Roformer**, **SCNet**, **Bandit**, and **Demudder**, download a standalone or patch installer from [uvr_update_patches](https://github.com/TRvlvr/model_repo/releases/tag/uvr_update_patches):
    - **Most modern GPUs (NVIDIA / DirectML / macOS)**: use standalone beta **Patch #13** (`UVR_Patch_1_15_25_22_30_BETA`) and optionally apply **Patch #14** (`UVR_Patch_1_21_25_2_28_BETA`) on top for **Demudder**.
    - **NVIDIA RTX 5000 series**: use the dedicated standalone **CUDA 12.8** build (`UVR_Patch_4_24_25_20_11_BETA_full_cuda_12.8`), which already includes Demudder. *(Not compatible with AMD/Intel or older NVIDIA cards.)*

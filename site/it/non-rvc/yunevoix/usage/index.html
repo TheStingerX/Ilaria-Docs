@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
@@ -177,6 +177,7 @@
                 <!-- Page content  -->
 <span id="voice-bank-and-live-usage" class="docs-anchor"></span><h1 id="voice-bank-e-uso-live">Voice Bank e Uso LIVE</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Tutorial completo per principianti per creare profili Voice Bank .yvoice, instradare YuneVoix in Discord, OBS, giochi o VRChat, usare il monitoraggio integrato e scegliere Classic, Learned 4 steps o FlowEdit 3+1.</div>
+<p>YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.</p>
 <p>Usa questa guida per creare voci nel <strong>Voice Bank</strong>, instradare YuneVoix verso <strong>Discord, OBS, giochi o VRChat</strong>, usare i controlli di monitoraggio integrati e scegliere il giusto <strong>Model method</strong> per la conversione LIVE. Per il dettaglio di ogni slider, vedi <a href="../settings/">Impostazioni e qualità audio</a>.</p>
 <span id="1-create-and-share-voices-voice-bank" class="docs-anchor"></span><h2 id="1-creare-e-condividere-voci-voice-bank">1. Creare e condividere voci (Voice Bank)</h2>
 <p>A differenza di RVC tradizionale, creare un profilo <strong>Voice Bank</strong> in YuneVoix <strong>non addestra una rete neurale da zero</strong>, ma genera in pochi secondi un riferimento vocale leggero <code translate="no" v-pre>.yvoice</code>.</p>
@@ -245,7 +246,7 @@
 <ul>
 <li>Parte dalla <strong>tua stessa voce</strong> anziché dal rumore e cambia solo l&#x27;identità vocale, mirando a preservare meglio <strong>respiri, sussurri, risate e articolazione</strong> (riportata a circa il <strong>60%</strong> del tempo GPU del modello).</li>
 <li><strong>Requisito LIVE:</strong> Richiede un campione di <strong>5–20 secondi</strong> del tuo parlato normale selezionato in <strong><code translate="no" v-pre>Settings → Voice &amp; Timbre → &quot;Sample of your voice…&quot;</code></strong> (salvato come <code translate="no" v-pre>my_voice.yvoice</code>).</li>
-<li><strong>Fallback automatico:</strong> Senza quel campione, FlowEdit 3+1 passa automaticamente a <strong>Learned 4 steps</strong> e la riga di stato LIVE lo segnala. Con il motore sperimentale <strong>AMD MIGraphX</strong>, tutti i metodi del modello vengono eseguiti come <strong>Classic</strong> (10 × Euler).</li>
+<li>YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.</li>
 <li><strong>Consiglio su stanza e microfono:</strong> Poiché FlowEdit conserva più caratteristiche del tuo timbro e dell&#x27;ambiente, una stanza silenziosa o la pulizia <strong><code translate="no" v-pre>DF3</code></strong> aiutano a mantenere pulito il risultato.</li>
 </ul>
 <hr>
@@ -254,7 +255,7 @@
 <li><strong>Microphone level (<code translate="no" v-pre>Settings → General</code>):</strong> Osserva il misuratore e alza il guadagno del microfono in Windows finché i picchi arrivano intorno a <strong><code translate="no" v-pre>−6 dBFS</code></strong>. Un microfono troppo basso è la causa più comune di voce robotica o &quot;sott&#x27;acqua&quot;.</li>
 <li><strong>Input cleaning (<code translate="no" v-pre>Settings → General</code>):</strong> Lascia <strong><code translate="no" v-pre>DF3</code></strong> attivo in stanze rumorose (rimuove tastiera, click e fruscio; <code translate="no" v-pre>+30 ms</code>). In stanze silenziose, se risate o respiri vengono tagliati, tieni <strong>Speech gate</strong> spento e prova <strong><code translate="no" v-pre>Gentle</code></strong>.</li>
 <li><strong>Smooth out vocal fry (<code translate="no" v-pre>Settings → Voice &amp; Timbre</code>, e <code translate="no" v-pre>Settings → Karaoke</code>):</strong> Se parli o canti molto basso o con voce creaky e la voce target suona eccessivamente rasposa, attiva <strong>Smooth out vocal fry</strong> (funziona dal vivo; la breathiness viene preservata).</li>
-<li><strong>Pitch e Content engine:</strong> Imposta <strong>Pitch shift</strong> (<code translate="no" v-pre>Settings → Pitch &amp; Autotune</code>) o una modalità <strong>Automatic pitch</strong>, e confronta a orecchio <strong>Whisper</strong> (predefinito) vs. <strong>WavLM+</strong> (<code translate="no" v-pre>Settings → Voice &amp; Timbre</code>, supportato su NVIDIA e AMD DirectML).</li>
+<li>YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.</li>
 </ul>
 <span id="gaming-while-using-live" class="docs-anchor"></span><h3 id="giocare-mentre-si-usa-live">Giocare mentre si usa LIVE</h3>
 <p>Se noti stuttering durante i giochi:</p>
@@ -300,7 +301,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

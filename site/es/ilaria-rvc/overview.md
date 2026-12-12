@@ -1,5 +1,7 @@
 # Descripción general de Ilaria RVC
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Las descargas de embedders y preentrenados están en **Advanced Stuff → Training Downloads**, con búsqueda y filtro por frecuencia. Las cuatro fases de entrenamiento tienen registros separados. Mejoran la navegación, el panel, el arrastre de modelos y TTS en pantallas pequeñas.
+
 > **[Ilaria RVC 3.0.1](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.1)** · **Use microphone** permite grabar en Single y Batch Inference. Selecciona la entrada y detén la grabación para cargarla. Batch añade cada clip a la lista. **Refresh devices** conserva la entrada mientras esté disponible. La pantalla de inicio muestra la versión instalada. En NVIDIA, abre **System → Updates & App → Check for Updates** e instala **3.0.0.1** con **Download & Restart**. Vuelve a buscar **3.0.1**. Para actualizar NVIDIA o AMD Preview manualmente, cierra la aplicación y extrae el ZIP en la carpeta de 3.0.0 que contiene `Ilaria RVC.exe`. Sustituye los archivos y vuelve a abrirla. [3.0.1 ZIP](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.1/ILARIA_RVC-3.0.1-update.zip?download=true)
 
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · La aplicación nativa incluye Training, Inference, TTS, Models, Audio Analyzer, Training Dashboard y System. F11 activa la pantalla completa. Selecciona el índice explícitamente.

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154554697">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372889811">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -35,12 +35,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154554697" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372889811" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850154554697" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850372889811" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
@@ -180,10 +180,10 @@
 <h2 id="1-performance--latency-performance-page">1. Performance &amp; Latency (<code translate="no" v-pre>Performance</code> page)</h2>
 <h3 id="buffering">Buffering</h3>
 <ul>
-<li><strong>Chunk</strong> (down to <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): how much audio is converted at a time. Total delay is CVC&#x27;s fixed <strong>50 ms</strong> lookahead on the 100 Hz v4 base (<code translate="no" v-pre>60 ms</code> on legacy 50 Hz voices) + <strong>1 chunk</strong> + your sound card/virtual cable buffers. The default is <code translate="no" v-pre>20 ms</code>.
+<li><strong>Block size</strong> (down to <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): how much audio is converted at a time. Total delay is CVC&#x27;s fixed <strong>50 ms</strong> lookahead on the 100 Hz v4 base (<code translate="no" v-pre>60 ms</code> on legacy 50 Hz voices) + <strong>1 chunk</strong> + your sound card/virtual cable buffers. The default is <code translate="no" v-pre>20 ms</code>.
 <ul>
 <li>Lower chunks = lower latency, but require a faster GPU.</li>
-<li>If audio crackles or stutters (or if you are running on CPU on an older AMD card), raise <strong>Chunk</strong> to <code translate="no" v-pre>40 ms</code> or <code translate="no" v-pre>60 ms+</code>.</li>
+<li>If audio crackles or stutters (or if you are running on CPU on an older AMD card), raise <strong>Block size</strong> to <code translate="no" v-pre>40 ms</code> or <code translate="no" v-pre>60 ms+</code>.</li>
 </ul>
 </li>
 <li><strong>Extra inference buffer</strong>: how much recent speech the model looks back at for each chunk. More context gives steadier tone and pitch at a small GPU cost, <strong>with zero added delay</strong>.</li>
@@ -202,22 +202,24 @@
 <li><strong>Fast GPU replay</strong> <em>(on by default)</em>: records the GPU&#x27;s work once and replays it for every chunk - roughly <strong>2× faster</strong> and much steadier (for example, an RTX 5050 converts a <code translate="no" v-pre>20 ms</code> chunk in <code translate="no" v-pre>4.4 ms</code> instead of <code translate="no" v-pre>9.7 ms</code>). Turn it <strong>off</strong> only if your GPU converts wrongly or fails to start with it.</li>
 <li><strong>Audio seam &amp; quality helpers</strong>:
 <ul>
-<li><strong>Soften sudden treble</strong>: smooths brief clicks when treble switches on mid-word (adds <code translate="no" v-pre>5 ms</code> delay).</li>
 <li><strong>Match level across seams</strong>: keeps high-frequency levels steady between chunks (no added delay).</li>
 <li><strong>Hold context during silence</strong>: remembers your last words during pauses so the first word after silence isn&#x27;t slurred.</li>
 <li><strong>Silence detection</strong>: <strong>Loudness</strong> (<code translate="no" v-pre>-50 dBFS</code>) is best for quiet rooms; <strong>Voice detection (experimental)</strong> uses RNNoise so fans/hum don&#x27;t count as speech.</li>
 </ul>
 </li>
 </ul>
-<h2 id="2-sound-cleanup-noise-reduction">2. Sound Cleanup (<code translate="no" v-pre>Noise Reduction</code>)</h2>
+<h2 id="2-sound-cleanup-sound-cleanup">2. Sound Cleanup (<code translate="no" v-pre>Sound cleanup</code>)</h2>
 <ul>
 <li><strong>Input noise reduction</strong>: removes keyboard, fan, or room noise before conversion:
 <ul>
-<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(default)</em>: strongest cleanup and most natural voice; adds about <strong>31 ms</strong> delay. Its model is downloaded once from Amazon&#x27;s servers only after you accept the prompt.</li>
+<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(default)</em>: strongest cleanup and most natural voice; adds about <strong>31 ms</strong> delay. Its model is downloaded once from Amazon&#x27;s servers only after you accept the prompt. Use the Hushwire model picker to choose the cleanup strength. <code translate="no" v-pre>c20</code> is the default. <code translate="no" v-pre>c10</code> uses the least CPU and removes the least noise. Higher settings remove more noise and use more CPU.</li>
 <li><strong>RNNoise</strong>: lighter cleanup with lower delay (<strong>20 ms</strong>).</li>
 </ul>
 </li>
 <li><strong>Output noise reduction</strong>: cleans hiss from the converted voice using spectral gating. Leave <strong>off</strong> unless you hear hiss, as it can make the voice slightly duller.</li>
+<li><strong>Vowel smoothing</strong> is a global control in <strong>Sound cleanup</strong>.</li>
+<li><strong>Content look-back</strong>: how much recent audio the model uses for each chunk. The default is <code translate="no" v-pre>500 ms</code>, which helps keep sustained notes stable without adding delay.</li>
+<li><strong>Soften sudden treble</strong> (off by default): smooths brief clicks when treble switches on mid-word (adds <code translate="no" v-pre>5 ms</code> delay).</li>
 </ul>
 <h2 id="3-recording-recording-page">3. Recording (<code translate="no" v-pre>Recording</code> page)</h2>
 <p>You can record your sessions directly inside CausalVC Realtime (start conversion first):</p>
@@ -270,7 +272,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-12T06:39:35.000Z">12/12/2026 · 07:39</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

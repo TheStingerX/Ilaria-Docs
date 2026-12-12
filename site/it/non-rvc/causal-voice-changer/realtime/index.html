@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
@@ -193,7 +193,11 @@
 <li><em>(Oppure scegli <strong>Audio file</strong> per testare una voce facendo passare un file registrato attraverso il modello.)</em></li>
 </ul>
 </li>
-<li><strong>Input device</strong>: seleziona il tuo microfono fisico.</li>
+<li><strong>Input device</strong>: seleziona il tuo microfono fisico.
+<ul>
+<li><strong>Input gain</strong>: alza o abbassa il microfono prima della conversione.</li>
+</ul>
+</li>
 <li><strong>Output device</strong>: seleziona dove inviare la voce convertita.
 <ul>
 <li>Per usare CVC su <strong>Discord, OBS, VRChat o nei giochi</strong>, installa un cavo audio virtuale (come <strong>VB-CABLE</strong> su Windows), imposta qui <strong><code translate="no" v-pre>CABLE Input</code></strong> e poi scegli <strong><code translate="no" v-pre>CABLE Output</code></strong> come microfono in Discord/OBS.</li>
@@ -225,8 +229,9 @@
 <li><strong>Monitoraggio:</strong> Ascoltare la propria voce convertita in cuffia è una funzione separata opzionale da attivare solo quando serve. Evita percorsi audio duplicati, eco e loopback.</li>
 </ul>
 </blockquote>
-<p><strong>Monitoraggio e dispositivi audio</strong>. Dalla v0.4.5 puoi attivare o disattivare il monitoraggio con una scorciatoia e filtrare l’elenco dei dispositivi audio su Windows. Realtime offre anche un interruttore per lo smoothing e un filtro passa-basso attivo di default per ridurre l’aliasing delle voci v4.</p>
+<p><strong>Monitoraggio e dispositivi audio</strong>. Dalla v0.4.5 puoi attivare o disattivare il monitoraggio con una scorciatoia e filtrare l’elenco dei dispositivi audio su Windows.</p>
 <span id="2-select--tune-your-voice-model-page" class="docs-anchor"></span><h2 id="2-scegli-e-regola-la-voce-pagina-model">2. Scegli e regola la voce (pagina <code translate="no" v-pre>Model</code>)</h2>
+<p>Realtime scarica automaticamente il rilevatore di intonazione e l’encoder del contenuto aggiornati, entrambi più robusti al rumore in ingresso.</p>
 <ol>
 <li>Seleziona <strong>Model</strong> (e <strong>Checkpoint</strong> se la voce ha più step salvati).</li>
 <li><strong>Pitch (semitones)</strong>: sposta l&#x27;intonazione in alto o in basso per adattarla alla voce target (<code translate="no" v-pre>+12</code> = un&#x27;ottava sopra, <code translate="no" v-pre>-12</code> = un&#x27;ottava sotto).
@@ -241,7 +246,11 @@
 <li><strong>Pitch curve</strong> modifica il pitch lungo l’estensione vocale. Scegli un preset o modifica il grafico personalizzato.</li>
 </ul>
 </li>
-<li><strong>Formant</strong>: sposta la risonanza vocale (quanto &quot;grande&quot; o &quot;piccola&quot; suona la voce) senza cambiare l&#x27;intonazione (<code translate="no" v-pre>0</code> = formante naturale del modello).</li>
+<li><strong>Formant (semitones)</strong>: sposta la risonanza vocale (quanto &quot;grande&quot; o &quot;piccola&quot; suona la voce) senza cambiare l&#x27;intonazione (<code translate="no" v-pre>0</code> = formante naturale del modello). Il cursore aggiunge <code translate="no" v-pre>15 ms</code> di ritardo quando è attivo.
+<ul>
+<li><strong>High-end reshaping</strong> riduce l’aliasing delle alte frequenze. È disattivato di default per le voci v4.5 e attivo per quelle addestrate con v4 o versioni precedenti.</li>
+</ul>
+</li>
 <li><strong>Index (%)</strong> <em>(disattivato di default)</em>: fonde ogni 20 ms di parlato verso i momenti più simili dell&#x27;audio di addestramento. Valori alti avvicinano al timbro originale, ma troppo alti impastano le parole.
 <ul>
 <li><strong>Consonant protection</strong> <em>(attivo solo con Index &gt; 0)</em>: mantiene respiri e consonanti (<code translate="no" v-pre>s</code>, <code translate="no" v-pre>t</code>, <code translate="no" v-pre>k</code>) più vicini ai tuoi per non impastare la dizione.</li>
@@ -250,7 +259,6 @@
 </ol>
 <span id="3-set-volume--loudness-levels" class="docs-anchor"></span><h2 id="3-regola-i-volumi-levels">3. Regola i volumi (<code translate="no" v-pre>Levels</code>)</h2>
 <ul>
-<li><strong>Input gain</strong>: alza o abbassa il microfono prima della conversione.</li>
 <li><strong>Output gain</strong>: regola il volume inviato a Discord/OBS/giochi.</li>
 <li><strong>Monitor gain</strong>: regola solo il volume che senti nelle tue cuffie.</li>
 <li><strong>Output level (LUFS)</strong>: parla durante la conversione per misurare il volume e clicca <strong>Apply</strong> per regolare automaticamente Output gain verso <strong>Voice chat (<code translate="no" v-pre>-21 LUFS</code>)</strong> o <strong>Streaming (<code translate="no" v-pre>-16 LUFS</code>)</strong>.</li>
@@ -299,7 +307,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:39:35.000Z">12/12/2026 · 07:39</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

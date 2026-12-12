@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Changelog di Causal Voice Changer">
-    <meta name="description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.4.5, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
+    <meta name="description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.5.0, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/it/non-rvc/causal-voice-changer/changelog/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="it_IT">
-    <meta property="og:description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.4.5, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
+    <meta property="og:description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.5.0, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
-    <meta name="twitter:description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.4.5, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
+    <meta name="twitter:description" content="Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.5.0, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/causal-voice-changer/changelog/">
@@ -176,8 +176,20 @@
 
                 <!-- Page content  -->
 <span id="causal-voice-changer-changelog" class="docs-anchor"></span><h1 id="changelog-di-causal-voice-changer">Changelog di Causal Voice Changer</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.4.5, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Cronologia completa delle versioni e changelog di Causal Voice Changer (CVC) dalla v0.1.0 alla v0.5.0, con supporto GPU NVIDIA datate, base 100 Hz v4 e fix realtime.</div>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases">Release su GitHub</a></p>
+<span id="v050-2026-12-11" class="docs-anchor"></span><h2 id="v050-11122026">v0.5.0 (11/12/2026)</h2>
+<p>La base v4.5 diventa quella predefinita per l’addestramento. Realtime scarica automaticamente un rilevatore di intonazione e un encoder del contenuto più robusti al rumore, gestisce meglio i passaggi irregolari e gli errori di ottava, aggiunge un cursore per le formanti, disattiva di default l’attenuazione degli acuti e corregge l’allineamento dei frame dell’indice. La finestra di addestramento aggiunge un menu per riprendere le sessioni precedenti o rimuovere i dati di addestramento che non servono più.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0">GitHub: v0.5.0</a></p>
+<hr>
+<span id="v047-2026-12-04" class="docs-anchor"></span><h2 id="v047-04122026">v0.4.7 (04/12/2026)</h2>
+<p>Realtime aggiunge un controllo del contesto precedente con un valore predefinito di 0,5 secondi, sposta il guadagno d’ingresso globale in Audio &gt; Input e lo smoothing globale delle vocali in Sound cleanup. Hushwire aggiunge un selettore di modelli con c20 predefinito. Il rimodellamento degli acuti è disattivato di default per le voci v4.5. La durata dei blocchi è espressa in millisecondi e i cursori di Windows rispondono correttamente al trascinamento. L’addestramento salva la coda alla chiusura e mostra la velocità media degli ultimi 20 step.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7">GitHub: v0.4.7</a></p>
+<hr>
+<span id="v046-2026-12-03" class="docs-anchor"></span><h2 id="v046-03122026">v0.4.6 (03/12/2026)</h2>
+<p>Un filtro di sovracampionamento più selettivo riduce le armoniche speculari nelle voci addestrate con la base v4.5. L’addestramento è più veloce, il rimodellamento degli acuti è stato ritoccato e un raro arresto anomalo durante il cambio di voce su Windows è stato corretto.</p>
+<p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6">GitHub: v0.4.6</a></p>
+<hr>
 <span id="v045-2026-12-02" class="docs-anchor"></span><h2 id="v045-02122026">v0.4.5 (02/12/2026)</h2>
 <p>Aggiunge la base opzionale v4.5 per l’addestramento, con meno aliasing delle armoniche acute e modifiche pensate per migliorare i respiri. La Libreria indica quali voci puoi aggiornare o riaddestrare. Realtime aggiunge una scorciatoia per il monitoraggio e filtri per i dispositivi audio su Windows, gestisce meglio i microfoni troppo brillanti e corregge i silenzi intermittenti nelle registrazioni, 10 ms di latenza in più e il salvataggio della dimensione dei blocchi. La Libreria aggiunge un’icona per la cartella.</p>
 <p><a href="https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.5">GitHub: v0.4.5</a></p>
@@ -311,7 +323,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

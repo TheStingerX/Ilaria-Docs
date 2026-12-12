@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="NoRegretsRVC · Cloud">
-    <meta name="description" content="NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook.">
+    <meta name="description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/it/ilaria-rvc/noregretsrvc/cloud/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="it_IT">
-    <meta property="og:description" content="NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook.">
+    <meta property="og:description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
-    <meta name="twitter:description" content="NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook.">
+    <meta name="twitter:description" content="GitHub · 0.6.1 · Kaggle notebook · Lightning AI notebook">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/ilaria-rvc/noregretsrvc/cloud/">
@@ -176,23 +176,13 @@
 
                 <!-- Page content  -->
 <h1 id="noregretsrvc--cloud">NoRegretsRVC · Cloud</h1>
-<p>NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook. L’installazione locale avvia lo studio nel browser.</p>
-<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC">GitHub</a> · <a href="../version-history/">Changelog</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb">Kaggle notebook</a></p>
-<p>Nel notebook scegli Localtunnel, Horizon, Ngrok o Kaggle Inline (No Tunnel). Nella 0.3.0 Localtunnel aspetta che Streamlit sia pronto. La schermata di conferma dell’IP appartiene al servizio gratuito di Localtunnel. Horizon e Ngrok non la mostrano.</p>
-<h2 id="kaggle">Kaggle</h2>
-<p>Esporta il file <code translate="no" v-pre>.ipynb</code> generato e importalo in un nuovo notebook privato su Kaggle. Prima di eseguire le celle, leggi cosa fanno e quale versione di Applio installano. Attiva l’acceleratore GPU e abilita internet se servono download di modelli o dipendenze. Esegui prima la configurazione e poi le celle del flusso nell’ordine previsto. Prima del training verifica che il runtime veda la GPU e la cartella del dataset.</p>
-<p>Se il notebook apre un tunnel, tieni privati indirizzo e token e chiudilo quando hai finito. Usa la funzione per i segreti di Kaggle quando il notebook la supporta. Prima che termini la sessione, salva il modello e gli eventuali checkpoint per riprendere il lavoro, poi scaricane una copia. Se una cella fallisce, leggi il primo errore, controlla percorsi e quote e ripeti quel passaggio. Il generatore è documentato per Kaggle.</p>
-<p><a href="https://www.kaggle.com/code">Kaggle</a></p>
-<span id="dataset-dual-t4-and-resource-budget" class="docs-anchor"></span><h2 id="dataset-dual-t4-e-risorse">Dataset, Dual T4 e risorse</h2>
-<p>La WebUI di Kaggle cerca i dataset in <code translate="no" v-pre>/kaggle/input</code> all’apertura o quando aggiorni l’elenco. Se ne hai collegati diversi, scegli quello giusto e controlla il percorso. Lo stimatore usa 16 GB di VRAM, 20 GB di disco e 12 ore come riferimenti. Controlla anche le risorse e i limiti effettivi della tua sessione.</p>
-<span id="turbo-preflight-and-checkpoint-recovery" class="docs-anchor"></span><h2 id="turbo-controlli-preliminari-e-recupero">Turbo, controlli preliminari e recupero</h2>
-<p><strong>Lossless Turbo Training</strong> è facoltativo e attivo di default. Il progetto descrive ottimizzazioni di AdamW, cuDNN, caricamento dei dati, DDP, cache, log e salvataggio dei checkpoint. La velocità effettiva dipende dalla sessione. Prima del training, il preflight controlla WAV tagliati, <code translate="no" v-pre>.npy</code> generati e <code translate="no" v-pre>filelist.txt</code>. Se a fine addestramento mancano i pesi per l’inferenza, il runtime tenta un recupero con <code translate="no" v-pre>extract_model</code>. Verifica che il file esportato si apra e salva a parte i checkpoint per riprendere il training.</p>
-<span id="progress-and-updates" class="docs-anchor"></span><h2 id="stima-di-fine-e-aggiornamenti">Stima di fine e aggiornamenti</h2>
-<p>La stima usa tempi delle epoche mediati e mostra l’orario secondo il browser. La percentuale di accuratezza è indicativa. Salva i file prima di applicare l’aggiornamento della WebUI e riavviare. L’ambiente Kaggle usa <code translate="no" v-pre>NR_BUILD_REV</code> per evitare il ritorno a revisioni precedenti.</p>
-<span id="dual-t4-and-effective-batch" class="docs-anchor"></span><h2 id="dual-t4-e-batch-effettivo">Dual T4 e batch effettivo</h2>
-<p>La Beta 0.1.0 rimuove l’opzione di parità con Applio su una GPU. Con due GPU, un batch di 2 per GPU diventa 4 effettivi, e 4 diventa 8. Controlla il batch effettivo prima di avviare o confrontare le prove.</p>
-<p>Se Kaggle non rileva un dataset, il percorso resta vuoto e compare un avviso. Controlla il dataset collegato prima della preparazione. La stima di fine ora filtra il riscaldamento e le pause di salvataggio. Il monitor corregge il totale delle epoche e il doppio indicatore di salvataggio. I file interni <code translate="no" v-pre>.nr_*</code> sono fuori da <code translate="no" v-pre>logs/</code>.</p>
-<p><a href="../installation/">Installazione</a> · <a href="../usage/">Uso</a></p>
+<p><a href="https://github.com/HunterThatsMe/NoRegretsRVC">GitHub</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1">0.6.1</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_Kaggle.ipynb">Kaggle notebook</a> · <a href="https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_LightningAI.ipynb">Lightning AI notebook</a></p>
+<p><strong>Kaggle.</strong> Importa il notebook ufficiale, attiva Internet e seleziona una GPU. Esegui Setup, poi Launch. Gradio Share è il metodo predefinito. Localtunnel, Ngrok e Horizon sono alternative. Tieni privato il link temporaneo.</p>
+<p><strong>Lightning AI.</strong> Importa il notebook in uno Studio. Se serve, fai il setup iniziale su CPU e passa a una GPU prima dell’avvio. Apri la porta inoltrata 6969. I file persistono tra i riavvii. Lo spegnimento per inattività scatta di default dopo 15 minuti dalla fine di un lavoro o un’ora senza lavoro. Puoi regolarlo in Settings. Sulle GPU senza BF16 nativo, come T4, il training passa a FP16.</p>
+<span id="choose-the-notebook" class="docs-anchor"></span><h2 id="scegli-il-notebook">Scegli il notebook</h2>
+<p>Kaggle e Lightning usano la stessa WebUI con Applio 3.7.2 e Gradio 6.33.0. Su Kaggle, Dual T4 mantiene il batch predefinito di 2 per GPU. Su Lightning il valore predefinito è 4 su una GPU. Confronta il batch effettivo prima di confrontare le prove.</p>
+<span id="recover-a-training-job" class="docs-anchor"></span><h2 id="riprendi-un-training">Riprendi un training</h2>
+<p>Se cambia il link o si ricarica l’interfaccia, apri il link corrente per ricollegarti. Salva checkpoint e modelli prima di chiudere la sessione Kaggle. Su Lightning usa Train only per riprendere da un checkpoint o Build Index per ricostruire l’indice. Conserva una copia separata dei modelli importanti.</p>
 
                 
                 <!-- Required only on API pages -->
@@ -227,7 +217,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-04T13:46:54.000Z">04/12/2026 · 14:46</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

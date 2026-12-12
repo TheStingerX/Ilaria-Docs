@@ -1,11 +1,9 @@
 # Ultimate Vocal Remover (UVR5)
 
-[GitHub](https://github.com/Anjok07/ultimatevocalremovergui) · [Official Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases) · [Beta Roformer Patches](https://github.com/TRvlvr/model_repo/releases/tag/uvr_update_patches)
+[GitHub](https://github.com/Anjok07/ultimatevocalremovergui) · [Official Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6) · [Beta Roformer Patches](https://github.com/TRvlvr/model_repo/releases/tag/uvr_update_patches)
 
-!!!warning
-**Upcoming release: UVR6 is arriving soon!**
-
-**Ultimate Vocal Remover 6 (UVR6)** comes to **Windows on December 11, 2026**, with **Mac** following shortly after and **Linux** coming next. Because **UVR5** is about to be succeeded by this new major generation, keep an eye on the official release page around launch day if you plan to upgrade.
+!!!info
+**UVR6 is available for Windows.** See the [UVR6 installation and usage guide](uvr6-preparation.md) for GPU-specific downloads and your first separation. UVR5 remains available and can run alongside UVR6.
 !!!
 
 **UVR5** (Ultimate Vocal Remover v5 GUI) is a free, open-source desktop application for **AI audio source separation**. It runs locally on your PC and lets you split songs or dialogue into clean vocals, instrumentals, backing vocals, individual stems (drums, bass, other), and remove reverb, echo, and background noise - making it one of the most popular tools for preparing RVC datasets and covers.

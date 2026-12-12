@@ -1,6 +1,6 @@
 # VoiceStudio · Transcrição e ditado
 
-[VoiceStudio v0.5.8 · Transcrição e ditado](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-transcriptions.md)
+[VoiceStudio v0.6.0 · Transcrição e ditado](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-transcriptions.md)
 
 ## Preparação
 

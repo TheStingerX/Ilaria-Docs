@@ -1,5 +1,7 @@
 # Incrustadores y preentrenamientos
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Las descargas de embedders y preentrenados están en **Advanced Stuff → Training Downloads**, con búsqueda y filtro por frecuencia. Las cuatro fases de entrenamiento tienen registros separados. Mejoran la navegación, el panel, el arrastre de modelos y TTS en pantallas pequeñas.
+
 [Descargar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)
 
 > **Novedades de la 2.3.0** · Portuguese HuBERT Base es opcional en inferencia. En el entrenamiento RVC v2 puedes cargar y guardar un HuBERT personalizado. Su configuración se conserva en el modelo exportado.

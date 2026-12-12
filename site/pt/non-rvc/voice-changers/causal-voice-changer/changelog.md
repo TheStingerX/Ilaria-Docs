@@ -2,6 +2,30 @@
 
 [Lançamentos no GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (11/12/2026)
+
+A v4.5 passa a ser a base predefinida do treino. O Realtime transfere automaticamente um detetor de tom e um codificador de conteúdo mais resistentes ao ruído, lida melhor com passagens irregulares e erros de oitava, adiciona um controlo de formantes, desativa por predefinição a atenuação de agudos e corrige o alinhamento das tramas do índice. A janela de treino inclui um menu para retomar sessões anteriores ou apagar os respetivos dados.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+O Realtime acrescenta um controlo de contexto anterior com uma predefinição de 0,5 segundos, move o ganho de entrada global para Audio > Input e a suavização global de vogais para Sound cleanup. O Hushwire ganha um seletor de modelos com c20 por predefinição. O ajuste de agudos está desativado por predefinição nas vozes v4.5, a duração dos blocos é indicada em milissegundos e os controlos de deslize no Windows acompanham o arrasto corretamente. O treino guarda a fila ao fechar e mostra a média de passos por segundo dos últimos 20 passos.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Um filtro de sobreamostragem mais seletivo reduz os harmónicos espelhados nas vozes treinadas com a base v4.5. O treino é mais rápido, o ajuste de agudos foi revisto e foi corrigida uma falha rara no Windows ao trocar de voz.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (02/12/2026)
 
 Adiciona a base de treino opcional v4.5, com menos aliasing nos harmónicos agudos e ajustes para melhorar as respirações. A biblioteca indica que vozes podem ser atualizadas ou treinadas de novo. O Realtime inclui um atalho para a monitorização e filtros de dispositivos de áudio no Windows, lida melhor com microfones demasiado brilhantes e corrige silêncios intermitentes nas gravações, 10 ms de latência adicional e a gravação do tamanho dos blocos. A biblioteca inclui um ícone de pasta.

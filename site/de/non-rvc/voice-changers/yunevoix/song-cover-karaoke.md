@@ -1,5 +1,7 @@
 # YuneVoix Song Cover & Karaoke - Vollständige Einsteiger-Anleitung
 
+YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4.
+
 [Übersicht & Anforderungen](overview.md) · [Einstellungen & Audioqualität](settings.md) · [Premium, Lizenz & Hilfe](premium-and-troubleshooting.md)
 
 **Song Cover** und **Karaoke** sind Offline-Musikfunktionen, die in **YuneVoix PREMIUM** (`license.yvl`) freigeschaltet werden. Anders als im **LIVE**-Modus haben Song Cover und Karaoke eigene Einstellungs-Tabs, damit LIVE-Änderungen deine Cover-Renders nicht versehentlich verändern.
@@ -18,7 +20,7 @@ Song Cover trennt einen Song in Gesang und Instrumental, wandelt den Gesang in d
    - **Vocals to convert:** **`Lead vocal only`** (Standard, sauberstes Ergebnis).
 5. **Öffne `Settings → Song Cover`** *(oder klicke zweimal auf **Copy settings from LIVE**, um Modell, Timbre, Filter und Effekte aus LIVE zu übernehmen)*.
 6. **Octave festlegen:** Lasse **`Auto`** (Standard); klingt das Ergebnis zu hoch oder zu tief, stelle `−12`, `0` oder `+12` ein.
-7. **Content engine wählen:** **`Whisper`** (Standard, näher am Ziel-Timbre) oder **`WavLM+`** (weniger Summen bei hauchigen Tönen, Wörter minimal ungenauer; unterstützt auf NVIDIA und AMD DirectML).
+7. YUNE 2 ist in LIVE, Song Cover und Karaoke voreingestellt. Wähle für FlowEdit Whisper oder WavLM+. Mit YUNE 2 zeigt der LIVE-Status den Rückfall auf Learned 4.
 8. **Model & Model method wählen:**
    - **Model:** **`base`** (Standard, empfohlen) oder **`fine-tuned`**.
    - **Model method:** **`Classic`** (`10 × Euler` empfohlen für Cover), **`Learned 4 steps`** oder **`FlowEdit 3+1`**.

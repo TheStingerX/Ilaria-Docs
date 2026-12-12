@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/de">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154582939">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372938740">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,12 +36,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154582939" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372938740" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372938740" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154582939" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850154582939" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372938740" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850372938740" defer></script>
 
     <link rel="stylesheet" href="/de/static/ilaria-pink.css?v=7">
     <script defer src="/de/static/toc-active.js?v=1"></script>
@@ -181,10 +181,10 @@
 <span id="1-performance--latency-performance-page" class="docs-anchor"></span><h2 id="1-leistung--latenz-seite-performance">1. Leistung &amp; Latenz (Seite <code translate="no" v-pre>Performance</code>)</h2>
 <h3 id="buffering">Buffering</h3>
 <ul>
-<li><strong>Chunk</strong> (ab <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): wie viel Audio jeweils auf einmal konvertiert wird. Gesamtlatenz = feste <strong>50 ms</strong> Lookahead auf der 100-Hz-v4-Basis (<code translate="no" v-pre>60 ms</code> bei alten 50-Hz-Stimmen) + <strong>1 Chunk</strong> + Soundkarten-/Virtual-Cable-Puffer. Der Standardwert beträgt <code translate="no" v-pre>20 ms</code>.
+<li><strong>Block size</strong> (ab <code translate="no" v-pre>10 ms</code> / <code translate="no" v-pre>20 ms</code>): wie viel Audio jeweils auf einmal konvertiert wird. Gesamtlatenz = feste <strong>50 ms</strong> Lookahead auf der 100-Hz-v4-Basis (<code translate="no" v-pre>60 ms</code> bei alten 50-Hz-Stimmen) + <strong>1 Chunk</strong> + Soundkarten-/Virtual-Cable-Puffer. Der Standardwert beträgt <code translate="no" v-pre>20 ms</code>.
 <ul>
 <li>Kleinere Chunks = geringere Latenz, erfordern aber eine schnellere GPU.</li>
-<li>Bei Knacksern oder Aussetzern (oder auf CPU bei älteren AMD-Karten) <strong>Chunk</strong> auf <code translate="no" v-pre>40 ms</code> oder <code translate="no" v-pre>60 ms+</code> erhöhen.</li>
+<li>Bei Knacksern oder Aussetzern (oder auf CPU bei älteren AMD-Karten) <strong>Block size</strong> auf <code translate="no" v-pre>40 ms</code> oder <code translate="no" v-pre>60 ms+</code> erhöhen.</li>
 </ul>
 </li>
 <li><strong>Extra inference buffer</strong>: wie weit das Modell pro Chunk zurückblickt. Mehr Kontext stabilisiert Klang und Tonhöhe bei geringem GPU-Aufwand <strong>ohne zusätzliche Latenz</strong>.</li>
@@ -203,22 +203,24 @@
 <li><strong>Fast GPU replay</strong> <em>(standardmäßig an)</em>: zeichnet die GPU-Arbeit einmal auf und spielt sie pro Chunk ab - rund <strong>2× schneller</strong> und viel stabiler (z. B. konvertiert eine RTX 5050 einen <code translate="no" v-pre>20-ms</code>-Chunk in <code translate="no" v-pre>4,4 ms</code> statt <code translate="no" v-pre>9,7 ms</code>). Nur deaktivieren, wenn deine GPU damit Fehler macht.</li>
 <li><strong>Qualitäts- &amp; Nahthilfen</strong>:
 <ul>
-<li><strong>Soften sudden treble</strong>: glättet kurze Klicks bei plötzlichen Höhen mitten im Wort (fügt <code translate="no" v-pre>5 ms</code> Latenz hinzu).</li>
 <li><strong>Match level across seams</strong>: hält den Höhenpegel zwischen Blöcken gleichmäßig (keine Zusatzlatenz).</li>
 <li><strong>Hold context during silence</strong>: merkt sich die letzten Wörter in Pausen, damit das erste Wort nach Stille nicht verschmiert.</li>
 <li><strong>Silence detection</strong>: <strong>Loudness</strong> (<code translate="no" v-pre>-50 dBFS</code>) für ruhige Räume; <strong>Voice detection (experimentell)</strong> nutzt RNNoise, damit Lüfter/Brummen nicht als Sprache zählen.</li>
 </ul>
 </li>
 </ul>
-<span id="2-sound-cleanup-noise-reduction" class="docs-anchor"></span><h2 id="2-klangbereinigung-noise-reduction">2. Klangbereinigung (<code translate="no" v-pre>Noise Reduction</code>)</h2>
+<span id="2-sound-cleanup-sound-cleanup" class="docs-anchor"></span><h2 id="2-klangbereinigung-sound-cleanup">2. Klangbereinigung (<code translate="no" v-pre>Sound cleanup</code>)</h2>
 <ul>
 <li><strong>Input noise reduction</strong>: entfernt Tastatur, Lüfter oder Raumgeräusche vor der Konvertierung:
 <ul>
-<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(Standard)</em>: stärkste Bereinigung und natürlichste Stimme; fügt ca. <strong>31 ms</strong> Latenz hinzu. Das Modell wird erst nach deiner Zustimmung einmalig von Amazon heruntergeladen.</li>
+<li><strong>Hushwire (Amazon Voice Focus)</strong> <em>(Standard)</em>: stärkste Bereinigung und natürlichste Stimme; fügt ca. <strong>31 ms</strong> Latenz hinzu. Das Modell wird erst nach deiner Zustimmung einmalig von Amazon heruntergeladen. Über die Hushwire-Modellauswahl stellst du die Stärke der Rauschunterdrückung ein. <code translate="no" v-pre>c20</code> ist voreingestellt. <code translate="no" v-pre>c10</code> benötigt am wenigsten CPU-Leistung und entfernt am wenigsten Rauschen. Höhere Einstellungen filtern mehr und benötigen mehr CPU-Leistung.</li>
 <li><strong>RNNoise</strong>: leichtere Bereinigung mit weniger Latenz (<strong>20 ms</strong>).</li>
 </ul>
 </li>
 <li><strong>Output noise reduction</strong>: entfernt Rauschen aus der konvertierten Stimme per Spectral Gating. Aus lassen, solange kein Rauschen hörbar ist.</li>
+<li><strong>Vowel smoothing</strong> ist eine globale Einstellung unter <strong>Sound cleanup</strong>.</li>
+<li><strong>Content look-back</strong>: Legt fest, wie viel vorheriges Audio das Modell pro Block nutzt. Der Standardwert <code translate="no" v-pre>500 ms</code> stabilisiert gehaltene Töne ohne zusätzliche Verzögerung.</li>
+<li><strong>Soften sudden treble</strong> (standardmäßig deaktiviert): glättet kurze Klicks bei plötzlichen Höhen mitten im Wort (fügt <code translate="no" v-pre>5 ms</code> Latenz hinzu).</li>
 </ul>
 <span id="3-recording-recording-page" class="docs-anchor"></span><h2 id="3-aufnahme-seite-recording">3. Aufnahme (Seite <code translate="no" v-pre>Recording</code>)</h2>
 <p>Nimm Sitzungen direkt in CausalVC Realtime auf (zuerst Konvertierung starten):</p>
@@ -271,7 +273,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Zuletzt geändert <time datetime="2026-12-12T06:39:35.000Z">12/12/2026 · 07:39</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

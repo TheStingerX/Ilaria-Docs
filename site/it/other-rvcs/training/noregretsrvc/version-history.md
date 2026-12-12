@@ -1,6 +1,24 @@
 # NoRegretsRVC · Cronologia delle versioni
 
-> **Ultima release** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+> **Ultima release** · [Beta 0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.1
+
+**Lightning AI.** Importa il notebook in uno Studio. Se serve, fai il setup iniziale su CPU e passa a una GPU prima dell’avvio. Apri la porta inoltrata 6969. I file persistono tra i riavvii. Lo spegnimento per inattività scatta di default dopo 15 minuti dalla fine di un lavoro o un’ora senza lavoro. Puoi regolarlo in Settings. Sulle GPU senza BF16 nativo, come T4, il training passa a FP16.
+
+[0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.0
+
+**Train** prepara dati, estrae feature e avvia il training. **Convert** contiene campioni, TTS e conversione. Seleziona il `.pth` e l’eventuale `.index`. La selezione automatica dell’indice è facoltativa. In **Models** trovi Voice Blender ed esportazioni. **Diagnostics** usa metriche misurate e valutazioni all’ascolto. La normalizzazione di picco è disattivata di default e, se attiva, punta a 0,9. L’indice può essere costruito indipendentemente dopo l’estrazione delle feature.
+
+[0.6.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.0)
+
+## Beta 0.5.0 / 0.4.0
+
+La v0.5.0 ha riorganizzato la WebUI in cinque schede, rimosso il generatore di notebook e Kaggle Inline, fissato Applio 3.7.2 e Gradio 6.33.0 e rimosso le patch inattive per Mel multiscala ed EMA. La v0.4.0 è passata da Streamlit a Gradio e ha basato i suggerimenti sui checkpoint su metriche misurate e prove d’ascolto.
+
+[0.5.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.5.0) · [0.4.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.4.0)
 
 ## Beta 0.3.0
 

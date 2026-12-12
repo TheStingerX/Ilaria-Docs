@@ -1,6 +1,8 @@
 # Ilaria YT-DLP · Introducción
 
-[GitHub](https://github.com/TheStingerX/Ilaria-YT-DLP) · [v2](https://github.com/TheStingerX/Ilaria-YT-DLP/releases/tag/v2) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-YT-DLP/resolve/main/Ilaria-YT-DLP%20v2.zip?download=true)
+La v3 añade perfiles Twitch para VOD y directos, exportación opcional del chat y análisis diferenciado de clips y archivos. Descarga solo contenido autorizado.
+
+[GitHub](https://github.com/TheStingerX/Ilaria-YT-DLP) · [v3](https://github.com/TheStingerX/Ilaria-YT-DLP/releases/tag/v3) · [Windows ZIP](https://huggingface.co/TheStinger/Ilaria-YT-DLP/resolve/main/Ilaria-YT-DLP%20v3.zip?download=true)
 
 [Introducción](overview.md) · [Formatos y audio](formats.md) · [Listas y solución de problemas](playlists.md)
 

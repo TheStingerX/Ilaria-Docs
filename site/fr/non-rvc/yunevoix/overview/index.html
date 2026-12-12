@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154575848">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372926505">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,11 +36,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154575848" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372926505" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -177,6 +177,8 @@
                 <!-- Page content  -->
 <h1 id="yunevoix-yune">YuneVoix (YUNE)</h1>
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">YuneVoix est une application de conversion vocale par IA en temps réel pour Windows, propulsée par le moteur YUNE.</div>
+<p><strong>YUNE 2</strong> est le moteur de contenu par défaut de YUNE Base dans LIVE, Song Cover et Karaoke. Il filtre le bruit, clarifie les mots, conserve les souffles et les chuchotements doux, restitue les rires avec la voix cible et rapproche légèrement le timbre. Le temps GPU passe d’environ 56 à 50 ms par bloc et la mémoire d’environ 5,3 à 4,3 Go. Whisper et WavLM+ restent dans <strong>Engine &amp; timbre → Content engine</strong>. Avec YUNE 2, FlowEdit revient à <strong>Learned 4</strong>, comme indiqué dans LIVE. Choisissez Whisper ou WavLM+ pour utiliser FlowEdit.</p>
+<p><strong>YUNE Light</strong> intègre l’encodeur YUNE 2. Les mots sont plus nets dans tous les préréglages et le bruit du clavier et de la souris diminue de 6–11 dB dans les pauses. Le timbre s’améliore légèrement et le chant, les rires et les chuchotements sont préservés. Sur CPU, l’encodeur passe d’environ 70 à 21 ms par bloc (environ 3× plus rapide). Les threads en attente sollicitent moins le CPU. La hauteur déjà émise n’est plus recalculée aux frontières. La correction commence après les premiers sons voisés et évolue progressivement. <strong>Silence stays silent</strong> utilise des fondus et les blocs sont raccordés par un fondu à puissance constante de 40 ms.</p>
 <p><a href="https://huggingface.co/JohnBlvck/YUNE/tree/main">Hugging Face (Téléchargement)</a> · <a href="https://ko-fi.com/yunevoix">Ko-fi (Soutien et Premium)</a></p>
 <p>YuneVoix est une application de conversion vocale par IA en temps réel pour Windows, propulsée par le moteur <strong>YUNE</strong>. Tout comme RVC, elle transforme votre voix en celle d&#x27;une autre personne - pour la parole comme pour le chant, en direct ou hors ligne - mais <strong>sans entraîner de modèle vocal individuel</strong>. Tout s&#x27;exécute localement sur votre carte graphique : sans cloud, sans compte, et votre audio ne quitte jamais votre PC.</p>
 <blockquote>
@@ -273,7 +275,7 @@
 <li><strong>FlowEdit 3+1 :</strong> Part de votre propre voix source (échantillon de 5-20 secondes de votre voix en LIVE ; la voix du morceau dans Song Cover) au lieu du bruit et vise à mieux préserver respirations, chuchotements, rires et articulation (environ <strong>60%</strong> du temps GPU du modèle selon les notes).</li>
 </ul>
 </li>
-<li><strong>Moteurs de contenu</strong> : <strong>Whisper</strong> (par défaut) et <strong>WavLM+</strong> (sur NVIDIA et AMD DirectML, pensé pour une parole en direct plus claire et pour préserver rires, chuchotements et respirations).</li>
+<li>YUNE 2 est le moteur par défaut dans LIVE, Song Cover et Karaoke. Choisissez Whisper ou WavLM+ pour FlowEdit. Avec YUNE 2, le statut LIVE indique le repli Learned 4.</li>
 <li><strong>Outils de hauteur</strong> : transposition manuelle ou automatique, autotune avec détection de tonalité, stabilisateur de hauteur doux, profondeur de vibrato et harmonie en direct (tierces, quintes).</li>
 <li><strong>Caractère vocal, EQ et effets</strong> : force du timbre, formants, chaleur, douceur, présence, dé-esseur, EQ dynamique, compresseur, saturation, bitcrush, réverbération et limiteur de crête. Voir <a href="../settings/">Paramètres et Qualité Audio</a>.</li>
 <li><strong>Song Cover et Karaoke (PREMIUM)</strong> : rechantez des morceaux complets avec séparation vocale automatique ou chantez sur des paroles à l&#x27;écran.</li>
@@ -321,14 +323,7 @@
 </table>
 </div>
 </retype-table>
-<blockquote>
-<p><strong>Note (AMD) :</strong> Windows 11 24H2+ et Adrenalin 25.10.13.09+ ne sont requis que pour le moteur expérimental <strong>MIGraphX</strong>, disponible dans <code translate="no" v-pre>Settings → General → &quot;AMD graphics engine&quot;</code>.</p>
-</blockquote>
-<h3 id="amd-directml-vs-amd-migraphx">AMD DirectML vs. AMD MIGraphX</h3>
-<ul>
-<li><strong>AMD DirectML (Par défaut dans v0.7.1) :</strong> Intégré et utilisé par défaut sur le GPU AMD dédié. Fonctionne immédiatement sans téléchargement Windows Update ni compilation initiale des modèles, et prend en charge <strong><code translate="no" v-pre>WavLM+</code></strong> ainsi que <strong><code translate="no" v-pre>FlowEdit 3+1</code></strong> selon la documentation du développeur.</li>
-<li><strong>AMD MIGraphX (Expérimental) :</strong> Doit être activé explicitement dans <code translate="no" v-pre>Settings → General → &quot;AMD graphics engine&quot;</code> et nécessite un redémarrage. Windows Update peut télécharger des composants MIGraphX, la préparation initiale des modèles peut prendre <strong>10-30 minutes</strong>, et <strong><code translate="no" v-pre>WavLM+</code></strong>, <strong><code translate="no" v-pre>FlowEdit 3+1</code></strong> et <strong><code translate="no" v-pre>Learned 4 steps</code></strong> ne sont <strong>pas</strong> disponibles sous MIGraphX (le modèle s&#x27;exécute toujours en Classic, 10 × Euler).</li>
-</ul>
+<p><strong>NVIDIA</strong> utilise ONNX Runtime 1.26 avec CUDA 12 et les mêmes exigences de pilote. Sur <strong>AMD</strong>, DirectML reste par défaut. L’option expérimentale <strong>AMD GPU</strong> dans <strong>Settings → Models and GPU</strong> utilise le fournisseur AMD de Windows ML (ONNX Runtime 1.30) à la place de MIGraphX. DirectML démarre aussi lorsque Radeon n’est pas le premier adaptateur, ce qui corrige <code translate="no" v-pre>No requested allocator available</code>.</p>
 <p>Étape suivante : <a href="../installation/">Installer et mettre à jour YuneVoix</a>.</p>
 
                 
@@ -364,7 +359,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

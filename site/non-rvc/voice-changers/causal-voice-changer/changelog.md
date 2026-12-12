@@ -2,6 +2,30 @@
 
 [GitHub Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (2026-12-11)
+
+Training now defaults to base v4.5. Realtime automatically downloads a pitch tracker and content encoder that are more robust to input noise, handles rough passages and octave errors better, adds a formant slider, disables the treble softener by default, and corrects misaligned voice index frames. The Training window adds a menu to resume earlier runs or remove unwanted training data.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (2026-12-04)
+
+Realtime adds a look-back control defaulting to 0.5 seconds, moves global Input gain to Audio > Input and global Vowel smoothing to Sound cleanup, and adds a Hushwire model picker with c20 selected by default. High-end reshaping defaults to off for v4.5 voices, block sizes are shown in milliseconds, and Windows sliders track dragging correctly. Training saves its queue on close and reports steps per second averaged over the last 20 steps.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (2026-12-03)
+
+A tighter upsampling filter reduces mirrored harmonics on voices built with base v4.5. Training is faster, high-end reshaping is adjusted, and a rare Windows crash when switching voices is fixed.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (2026-12-02)
 
 Adds an optional v4.5 training base with reduced high-frequency harmonic aliasing and changes aimed at improving breaths. The Library shows which voices can be updated or retrained. Realtime adds a monitoring hotkey and Windows audio device filtering, handles overly bright microphones better, and fixes intermittent silence in recordings, an extra 10 ms of latency, and block-size persistence. The Library adds a folder icon.

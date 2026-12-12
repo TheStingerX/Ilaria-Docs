@@ -4,7 +4,7 @@ Criar uma voz no Causal Voice Changer faz o ajuste fino (fine-tuning) do descodi
 
 > **Lembrete de licença**: vozes treinadas no modelo base pré-treinado incluído não podem ser usadas para fins comerciais.
 
-A **base v4.5** é opcional. Seleciona-a no menu de bases ao treinar uma voz. Reduz o aliasing nos harmónicos agudos e inclui alterações para melhorar as respirações. A biblioteca do Realtime indica que vozes podem ser atualizadas ou treinadas de novo. Volta a treinar a voz para aplicar as alterações de volume por trama introduzidas na v0.4.4.1.
+A **base v4.5** é a predefinida desde a v0.5.0. Reduz o aliasing nos harmónicos agudos e inclui alterações para melhorar as respirações. A biblioteca do Realtime indica que vozes podem ser atualizadas ou treinadas de novo. Volta a treinar a voz para aplicar as alterações de volume por trama introduzidas na v0.4.4.1.
 
 ## 1. Prepara o teu áudio
 
@@ -23,7 +23,7 @@ A **base v4.5** é opcional. Seleciona-a no menu de bases ao treinar uma voz. Re
    - **Save every**: frequência para guardar um checkpoint `.cvc` (predefinição `10,000`).
    - **Custom base** *(opcional)*: ativa se quiseres treinar a partir de uma base personalizada em `custom-base/` em vez da base EARS predefinida.
 3. Clica em **Start**.
-4. Podes clicar em **Stop** (ou fechar a janela) a qualquer momento - o CVC guarda um checkpoint para poderes **retomar** mais tarde com o mesmo nome.
+4. Clica em **Stop** para guardar um checkpoint. Usa o menu **Continue a training** para retomar um treino anterior ou apagar os respetivos dados. A fila é guardada quando fechas a janela de treino. Usa **Resume queue** para a retomar.
 
 ## 3. Treinar pela linha de comandos (Opcional)
 

@@ -1,6 +1,24 @@
 # NoRegretsRVC · Historial de versiones
 
-> **Última versión** · [Beta 0.3.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.3.0)
+> **Última versión** · [Beta 0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.1
+
+**Lightning AI.** Importa el cuaderno, instala en CPU si es necesario y cambia a GPU antes de abrir el puerto 6969. Los archivos persisten. Apagado automático configurable y cambio a FP16 en GPU sin BF16.
+
+[0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1)
+
+## Beta 0.6.0
+
+**Train** prepara, extrae y entrena. **Convert** reúne muestras, TTS y conversión con `.pth` e índice opcional. **Models** incluye Voice Blender. **Diagnostics** usa datos medidos y escucha. La normalización de pico 0,9 está desactivada por defecto. El índice puede construirse por separado.
+
+[0.6.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.0)
+
+## Beta 0.5.0 / 0.4.0
+
+La v0.5.0 reorganizó la WebUI en cinco pestañas, eliminó el generador y Kaggle Inline y fijó Applio 3.7.2 y Gradio 6.33.0. La v0.4.0 migró de Streamlit a Gradio y rehízo el diagnóstico.
+
+[0.5.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.5.0) · [0.4.0](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.4.0)
 
 ## Beta 0.3.0
 

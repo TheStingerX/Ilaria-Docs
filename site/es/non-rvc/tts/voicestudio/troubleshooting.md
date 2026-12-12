@@ -1,6 +1,6 @@
 # VoiceStudio · Solución de problemas
 
-[VoiceStudio v0.5.8 · Solución de problemas](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/install/troubleshooting.md)
+[VoiceStudio v0.6.0 · Solución de problemas](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/install/troubleshooting.md)
 
 ## Preparación
 

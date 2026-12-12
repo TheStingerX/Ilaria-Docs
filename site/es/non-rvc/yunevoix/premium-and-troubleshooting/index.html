@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/es">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154568920">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372914459">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,12 +36,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154568920" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372914459" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154568920" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372914459" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154568920" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850154568920" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372914459" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850372914459" defer></script>
 
     <link rel="stylesheet" href="/es/static/ilaria-pink.css?v=7">
     <script defer src="/es/static/toc-active.js?v=1"></script>
@@ -217,8 +217,8 @@
 | **Chasquidos o cortes breves** | Pon **Model method** en **`Learned 4 steps`**, acorta **Prompt length**, sube **Output buffer** (`Settings → General`) y cierra otras apps que usen mucha GPU. |
 | **Tirones al jugar** | Limita los **FPS** del juego y baja los gráficos del juego, pon **Model method** en **`Learned 4 steps`**, acorta **Prompt length** y desactiva **Harmony**. |
 | **LIVE detenido: &quot;the audio device stopped working&quot;** | Tu micro o salida se desconectó o cambió. Vuelve a conectarlo, haz clic en **Refresh devices** y pulsa **START**. |
-| **AMD: se cierra al pulsar START / `ShapeInferenceNotRegistered`** | Actualiza a la **v0.7.1** (usa **DirectML** en la GPU dedicada por defecto, corrigiendo tanto los cierres cuando hay gráfica integrada AMD como `ShapeInferenceNotRegistered` cuando la gráfica integrada está desactivada). Revisa `check.txt` para ver la tarjeta/motor activo y mantén actualizados los controladores Adrenalin. |
-| **AMD: FlowEdit vuelve al respaldo o WavLM+ no disponible** | Revisa `Settings → General → &quot;AMD graphics engine&quot;`. Si activaste el modo experimental **MIGraphX**, vuelve a **DirectML** y reinicia (bajo MIGraphX, `WavLM+`, `FlowEdit 3+1` y `Learned 4 steps` no están disponibles - todo se ejecuta como Classic, 10 × Euler). Asegúrate también de tener `Sample of your voice…` configurado para FlowEdit en LIVE. |
+| **FlowEdit / Learned 4** | YUNE 2 es el motor predeterminado en LIVE, Song Cover y Karaoke. Elige Whisper o WavLM+ para FlowEdit. Con YUNE 2 el estado LIVE muestra la alternativa Learned 4. |
+| **FlowEdit / Learned 4** | YUNE 2 es el motor predeterminado en LIVE, Song Cover y Karaoke. Elige Whisper o WavLM+ para FlowEdit. Con YUNE 2 el estado LIVE muestra la alternativa Learned 4. |
 | **El Explorador de Windows dice que el ZIP no es válido** | Usa **7-Zip** o **WinRAR** (ZIP cifrado con AES-256) con la contraseña `yunevoix`. |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
@@ -266,12 +266,12 @@
 <td>Tu micro o salida se desconectó o cambió. Vuelve a conectarlo, haz clic en <strong>Refresh devices</strong> y pulsa <strong>START</strong>.</td>
 </tr>
 <tr>
-<td><strong>AMD: se cierra al pulsar START / <code translate="no" v-pre>ShapeInferenceNotRegistered</code></strong></td>
-<td>Actualiza a la <strong>v0.7.1</strong> (usa <strong>DirectML</strong> en la GPU dedicada por defecto, corrigiendo tanto los cierres cuando hay gráfica integrada AMD como <code translate="no" v-pre>ShapeInferenceNotRegistered</code> cuando la gráfica integrada está desactivada). Revisa <code translate="no" v-pre>check.txt</code> para ver la tarjeta/motor activo y mantén actualizados los controladores Adrenalin.</td>
+<td><strong>FlowEdit / Learned 4</strong></td>
+<td>YUNE 2 es el motor predeterminado en LIVE, Song Cover y Karaoke. Elige Whisper o WavLM+ para FlowEdit. Con YUNE 2 el estado LIVE muestra la alternativa Learned 4.</td>
 </tr>
 <tr>
-<td><strong>AMD: FlowEdit vuelve al respaldo o WavLM+ no disponible</strong></td>
-<td>Revisa <code translate="no" v-pre>Settings → General → &quot;AMD graphics engine&quot;</code>. Si activaste el modo experimental <strong>MIGraphX</strong>, vuelve a <strong>DirectML</strong> y reinicia (bajo MIGraphX, <code translate="no" v-pre>WavLM+</code>, <code translate="no" v-pre>FlowEdit 3+1</code> y <code translate="no" v-pre>Learned 4 steps</code> no están disponibles - todo se ejecuta como Classic, 10 × Euler). Asegúrate también de tener <code translate="no" v-pre>Sample of your voice…</code> configurado para FlowEdit en LIVE.</td>
+<td><strong>FlowEdit / Learned 4</strong></td>
+<td>YUNE 2 es el motor predeterminado en LIVE, Song Cover y Karaoke. Elige Whisper o WavLM+ para FlowEdit. Con YUNE 2 el estado LIVE muestra la alternativa Learned 4.</td>
 </tr>
 <tr>
 <td><strong>El Explorador de Windows dice que el ZIP no es válido</strong></td>
@@ -336,7 +336,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Última modificación <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

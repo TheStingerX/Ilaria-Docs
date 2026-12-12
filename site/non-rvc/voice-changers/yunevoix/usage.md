@@ -1,5 +1,7 @@
 # Voice Bank and Live Usage
 
+YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2.
+
 Use this guide to create voices in the **Voice Bank**, route YuneVoix into **Discord, OBS, games, or VRChat**, use the built-in monitoring controls, and pick the right **Model method** for LIVE conversion. For a full breakdown of every slider, see [Settings & Audio Quality](settings.md).
 
 ## 1. Create and share voices (Voice Bank)
@@ -69,7 +71,7 @@ You can choose **Model method** in **`Settings → Voice & Timbre`** (and separa
 
 - Starts from **your own voice** instead of noise and changes only the voice identity, aiming to preserve **breaths, whispers, laughter, and articulation** better (reported at about **60%** of the model's GPU time).
 - **LIVE requirement:** Needs a **5–20 second** sample of your own plain speech selected in **`Settings → Voice & Timbre → "Sample of your voice…"`** (stored as `my_voice.yvoice`).
-- **Automatic fallback:** Without that sample, FlowEdit 3+1 automatically falls back to **Learned 4 steps** and the LIVE status line tells you so. With the experimental **AMD MIGraphX** engine, all model methods run as **Classic** (10 × Euler).
+- YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2.
 - **Room & mic tip:** Because FlowEdit keeps more of your own timbre and room ambience, a quiet room or **`DF3`** input cleaning helps keep the output clean.
 
 ---
@@ -79,7 +81,7 @@ You can choose **Model method** in **`Settings → Voice & Timbre`** (and separa
 - **Microphone level (`Settings → General`):** Watch the meter and raise Windows mic gain so loud speech peaks near **`−6 dBFS`**. A quiet mic is the most common cause of robotic or "underwater" output.
 - **Input cleaning (`Settings → General`):** Keep **`DF3`** on in noisy rooms (removes typing, clicks, and hiss; `+30 ms`). In quiet rooms, if laughs or breaths are clipped, keep **Speech gate** off and try **`Gentle`**.
 - **Smooth out vocal fry (`Settings → Voice & Timbre`, and `Settings → Karaoke`):** If you speak or sing very low or with a creaky voice and the target sounds raspy, turn on **Smooth out vocal fry** (works live; breathiness is kept).
-- **Pitch & Content engine:** Set **Pitch shift** (`Settings → Pitch & Autotune`) or an **Automatic pitch** mode, and compare **Whisper** (default) vs. **WavLM+** (`Settings → Voice & Timbre`, supported on NVIDIA and AMD DirectML) by ear.
+- YUNE 2 is the default in LIVE, Song Cover and Karaoke. Choose Whisper or WavLM+ to use FlowEdit. The LIVE status line reports the Learned 4 fallback with YUNE 2.
 
 ### Gaming while using LIVE
 

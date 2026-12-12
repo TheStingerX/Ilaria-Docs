@@ -1,6 +1,8 @@
 # VoiceStudio · Narration et projets longs
 
-[VoiceStudio v0.5.8 · Narration et projets longs](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/electron-batch.md)
+VoiceStudio 0.6.0 restaure les mises à jour depuis le dépôt original. Stories attribue des voix aux personnages et Dubbing affiche la précision des traducteurs.
+
+[VoiceStudio v0.6.0 · Narration et projets longs](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/electron-batch.md)
 
 ## Préparation
 

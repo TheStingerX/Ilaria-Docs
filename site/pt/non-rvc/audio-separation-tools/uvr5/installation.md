@@ -4,7 +4,7 @@ Os pacotes oficiais de Windows e macOS incluem um ambiente isolado de Python e P
 
 ## 1. Transfere a compilação certa
 
-1. **Release padrão (v5.6.0)**: transfere o instalador a partir de [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases).
+1. **Release padrão (v5.6.0)**: transfere o instalador a partir de [GitHub Releases](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6).
 2. **Patches Beta Roformer (Recomendado)**: para usar **BS-Roformer**, **Mel-Roformer**, **SCNet**, **Bandit** e **Demudder**, transfere um instalador standalone ou patch em [uvr_update_patches](https://github.com/TRvlvr/model_repo/releases/tag/uvr_update_patches):
    - **Maioria das GPUs modernas (NVIDIA / DirectML / macOS)**: usa o **Patch #13** standalone (`UVR_Patch_1_15_25_22_30_BETA`) e aplica opcionalmente o **Patch #14** (`UVR_Patch_1_21_25_2_28_BETA`) por cima para **Demudder**.
    - **Série NVIDIA RTX 5000**: usa a compilação standalone dedicada **CUDA 12.8** (`UVR_Patch_4_24_25_20_11_BETA_full_cuda_12.8`), que já inclui Demudder. *(Incompatível com AMD/Intel ou GPUs NVIDIA antigas.)*

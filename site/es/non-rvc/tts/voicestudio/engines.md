@@ -1,6 +1,6 @@
 # VoiceStudio · Modelos y aceleración
 
-[VoiceStudio v0.5.8 · Modelos y aceleración](https://github.com/debpalash/VoiceStudio/blob/v0.5.8/docs/engines/README.md)
+[VoiceStudio v0.6.0 · Modelos y aceleración](https://github.com/debpalash/VoiceStudio/blob/v0.6.0/docs/engines/README.md)
 
 ## Preparación
 

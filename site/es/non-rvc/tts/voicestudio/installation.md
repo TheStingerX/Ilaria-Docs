@@ -1,10 +1,12 @@
 # VoiceStudio · Instalación
 
-[VoiceStudio v0.5.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8) · [GitHub](https://github.com/debpalash/VoiceStudio)
+VoiceStudio 0.6.0 vuelve a actualizarse desde el repositorio original. Stories asigna voces a personajes y Dubbing muestra la precisión de los traductores.
+
+[VoiceStudio v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) · [GitHub](https://github.com/debpalash/VoiceStudio)
 
 ## Preparación
 
-Elige el instalador de la versión 0.5.8 para tu sistema. Usa EXE x64 en Windows habitual, DMG arm64 en Apple Silicon, y DEB o AppImage en Linux x64. En Windows ARM, el backend x64 puede ejecutarse por emulación. En Mac Intel, comprueba la opción de backend remoto.
+Elige el instalador de la versión 0.6.0 para tu sistema. Usa EXE x64 en Windows habitual, DMG arm64 en Apple Silicon, y DEB o AppImage en Linux x64. En Windows ARM, el backend x64 puede ejecutarse por emulación. En Mac Intel, comprueba la opción de backend remoto.
 
 ## Primera prueba
 

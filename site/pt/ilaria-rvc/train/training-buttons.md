@@ -1,5 +1,7 @@
 # Todos os controles de treinamento explicados
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · Os downloads de embedders e modelos pré-treinados estão em **Advanced Stuff → Training Downloads**, com pesquisa e filtro por frequência. As quatro fases de treino têm registos separados. Foram melhorados a navegação, o painel, o arrastar de modelos e a interface TTS em ecrãs pequenos.
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Batch 8 por predefinição, até 64 por GPU. EMA experimental opcional no treino por passos. A 44,1 kHz usa RefineGAN com orientação de pitch. Precisão automática e conversão de vários ficheiros de pesos.
 
 [Descarregar Ilaria RVC 3.0.0 para Windows (ZIP NVIDIA)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

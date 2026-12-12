@@ -12,6 +12,7 @@ Sobald du `run-training` mindestens einmal ausgeführt hast und eine `.cvc`-Stim
    - Wähle **Microphone / audio device** für Live-Sprache.
    - *(Oder **Audio file**, um eine Stimme mit einer aufgenommenen Datei zu testen.)*
 2. **Input device**: wähle dein physisches Mikrofon.
+   - **Input gain**: verstärkt oder senkt dein Mikrofon vor der Konvertierung.
 3. **Output device**: wähle das Ziel für die konvertierte Stimme.
    - Für **Discord, OBS, VRChat oder Spiele** installiere ein virtuelles Audiokabel (z. B. **VB-CABLE** unter Windows), wähle hier **`CABLE Input`** und in Discord/OBS **`CABLE Output`** als Mikrofon.
 4. **Monitor device** *(optional)*: wähle deine **Kopfhörer**, um dich selbst zu hören, oder lasse **Disabled**.
@@ -39,9 +40,11 @@ Das **Noise gate** gilt für alle Stimmen und greift nach der Eingangsrauschunte
 > - **Lautsprecher & Übersprechen bei Headsets:** Vermeide Lautsprecher: Der Ton kann ins Mikrofon gelangen und Doppelton, Echo oder sogar die Konvertierung fremder Stimmen verursachen. Das kann auch bei Headsets passieren, wenn sie zu laut oder nicht geschlossen und gut genug isoliert sind.
 > - **Monitoring:** Das Mithören der eigenen konvertierten Stimme im Kopfhörer ist eine separate optionale Funktion, die nur bei Bedarf aktiviert werden sollte. Vermeide doppelte Audiowege, Echo und Loopback.
 
-**Monitoring und Audiogeräte**. Ab v0.4.5 kannst du das Monitoring per Hotkey umschalten und unter Windows die Audiogeräteliste filtern. Realtime bietet außerdem einen Schalter für die Glättung und einen standardmäßig aktiven Tiefpassfilter gegen Aliasing bei v4-Stimmen.
+**Monit
 
 ## 2. Stimme wählen & abstimmen (Seite `Model`)
+
+Realtime lädt die aktualisierte Tonhöhenerkennung und den aktualisierten Inhaltsencoder automatisch herunter. Beide sind robuster gegenüber Eingangsrauschen.
 
 1. Wähle **Model** (und **Checkpoint**, falls mehrere Steps gespeichert sind).
 2. **Pitch (semitones)**: verschiebt deine Tonhöhe in Halbtönen (`+12` = eine Oktave höher, `-12` = eine Oktave tiefer).
@@ -50,13 +53,13 @@ Das **Noise gate** gilt für alle Stimmen und greift nach der Eingangsrauschunte
    - **Pitch offset (Hz)**: addiert nach dem Halbton-Shift einen festen Hz-Offset. Positiv engt den Tonumfang ein; negativ weitet ihn.
    - **Pitch ceiling (Hz)** & **Above the ceiling (%)**: zieht schrille Spitzen oberhalb der Grenze herunter, während Töne darunter sauber gestimmt bleiben (ideal für Gesang; `0%` stoppt exakt an der Grenze).
    - **Pitch curve** verändert die Tonhöhe über den Stimmbereich hinweg. Wähle eine Voreinstellung oder passe die Kurve an.
-4. **Formant**: verschiebt die Stimmresonanz ohne Tonhöhenänderung (`0` = natürlicher Formant des Modells).
+4. **Formant (semitones)**: verschiebt die Stimmresonanz ohne Tonhöhenänderung (`0` = natürlicher Formant des Modells). Der aktive Regler fügt `15 ms` Verzögerung hinzu.
+   - **High-end reshaping** reduziert Aliasing in den Höhen. Bei v4.5-Stimmen ist es standardmäßig aus, bei Stimmen auf Basis v4 oder älter ist es eingeschaltet.
 5. **Index (%)** *(standardmäßig aus)*: mischt alle 20 ms Sprache in Richtung ähnlicher Stellen aus dem Trainingsaudio. Zu hohe Werte können Wörter verwaschen.
    - **Consonant protection** *(nur aktiv bei Index > 0)*: erhält Atemgeräusche und Konsonanten (`s`, `t`, `k`).
 
 ## 3. Pegel & Lautheit einstellen (`Levels`)
 
-- **Input gain**: verstärkt oder senkt dein Mikrofon vor der Konvertierung.
 - **Output gain**: Lautstärke für Discord/OBS/Spiele.
 - **Monitor gain**: Lautstärke nur auf deinen Kopfhörern.
 - **Output level (LUFS)**: sprich beim Konvertieren und klicke auf **Apply**, um automatisch auf **Voice chat (`-21 LUFS`)** oder **Streaming (`-16 LUFS`)** einzupegeln.

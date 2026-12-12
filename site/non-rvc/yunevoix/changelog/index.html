@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154554697">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372889811">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="YuneVoix Changelog">
-    <meta name="description" content="Complete YuneVoix release history and changelog from v0.6.0 through v0.7.1, including DirectML, AMD GPU, WavLM+, and FlowEdit 3+1 updates.">
+    <meta name="description" content="YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/non-rvc/yunevoix/changelog/">
@@ -35,24 +35,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154554697" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372889811" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154554697" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372889811" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/ilaria-pink.css?v=7">
     <script defer src="/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="en_US">
-    <meta property="og:description" content="Complete YuneVoix release history and changelog from v0.6.0 through v0.7.1, including DirectML, AMD GPU, WavLM+, and FlowEdit 3+1 updates.">
+    <meta property="og:description" content="YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
-    <meta name="twitter:description" content="Complete YuneVoix release history and changelog from v0.6.0 through v0.7.1, including DirectML, AMD GPU, WavLM+, and FlowEdit 3+1 updates.">
+    <meta name="twitter:description" content="YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria and Mario playing handheld games against a dark violet background">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/yunevoix/changelog/">
@@ -175,7 +175,14 @@
 
                 <!-- Page content  -->
 <h1 id="yunevoix-changelog">YuneVoix Changelog</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Complete YuneVoix release history and changelog from v0.6.0 through v0.7.1, including DirectML, AMD GPU, WavLM+, and FlowEdit 3+1 updates.</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">YuneVoix v0.8.0 · YUNE 2, YUNE Light, ONNX Runtime, DirectML, Windows ML</div>
+<h2 id="v080-2026-12-10">v0.8.0 (2026-12-10)</h2>
+<p><strong>YUNE 2</strong> is the default content engine for YUNE Base in LIVE, Song Cover and Karaoke. It filters input noise, clarifies words, preserves gentle whispers and breathing, renders laughter in the target voice and moves the timbre slightly closer to the target. The reported GPU block time drops from about 56 to 50 ms and memory use from about 5.3 to 4.3 GB. Select Whisper or WavLM+ in <strong>Engine &amp; timbre → Content engine</strong> to compare. FlowEdit falls back to <strong>Learned 4</strong> with YUNE 2, as shown in the LIVE status line. To use FlowEdit, select Whisper or WavLM+.</p>
+<p><strong>YUNE Light</strong> now embeds the YUNE 2 encoder. Words are clearer in every preset and keyboard and mouse noise in pauses is 6–11 dB quieter. Timbre improves slightly while singing, laughs and whispers are preserved. CPU encoding drops from about 70 to 21 ms per block (roughly 3× faster). Waiting threads use less CPU. Streaming no longer recalculates pitch already emitted at block edges. Automatic pitch starts after voiced audio and glides. <strong>Silence stays silent</strong> fades in and out, and blocks use a 40 ms equal-power crossfade.</p>
+<p><strong>NVIDIA</strong> uses ONNX Runtime 1.26 with CUDA 12 and retains the previous driver requirement. On <strong>AMD</strong>, DirectML remains the default. The experimental <strong>AMD GPU</strong> option in <strong>Settings → Models and GPU</strong> now uses AMD&#x27;s Windows ML provider (ONNX Runtime 1.30) in place of MIGraphX. DirectML can now start when Radeon is not the first adapter, fixing <code translate="no" v-pre>No requested allocator available</code>.</p>
+<p><code translate="no" v-pre>YuneVoix.exe --bench</code> now measures YUNE 2. Add <code translate="no" v-pre>--content whisper</code> for the older engine. <code translate="no" v-pre>YuneVoix.exe --check</code> also checks YUNE Light model files. The new model container carries a license notice in its header and older containers still load.</p>
+<p><a href="https://huggingface.co/JohnBlvck/YUNE/tree/main">Hugging Face · v0.8.0</a></p>
+<hr>
 <h2 id="v071-2026-11-20">v0.7.1 (2026-11-20)</h2>
 <p><em>Changes since v0.7.0.</em></p>
 <h3 id="fixed">Fixed</h3>
@@ -294,7 +301,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Last updated <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

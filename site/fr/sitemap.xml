@@ -253,13 +253,7 @@
     <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/installation/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/usage/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/cloud/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/version-history/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/vonovox/installation/</loc>
@@ -269,6 +263,12 @@
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/aicovergen/usage/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/usage/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/noregretsrvc/version-history/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/fr/ilaria-rvc/vonovox/advanced-performance-optimization/</loc>
@@ -364,12 +364,6 @@
     <loc>https://docs.ilariarvc.shop/fr/non-rvc/causal-voice-changer/gpu-compatibility/</loc>
   </url>
   <url>
-    <loc>https://docs.ilariarvc.shop/fr/non-rvc/uvr5/installation/</loc>
-  </url>
-  <url>
-    <loc>https://docs.ilariarvc.shop/fr/non-rvc/uvr5/uvr6-preparation/</loc>
-  </url>
-  <url>
     <loc>https://docs.ilariarvc.shop/fr/non-rvc/mvsep/overview/</loc>
   </url>
   <url>
@@ -379,7 +373,13 @@
     <loc>https://docs.ilariarvc.shop/fr/non-rvc/tts/voicestudio/troubleshooting/</loc>
   </url>
   <url>
+    <loc>https://docs.ilariarvc.shop/fr/non-rvc/uvr5/installation/</loc>
+  </url>
+  <url>
     <loc>https://docs.ilariarvc.shop/fr/non-rvc/uvr5/usage-and-models/</loc>
+  </url>
+  <url>
+    <loc>https://docs.ilariarvc.shop/fr/non-rvc/uvr5/uvr6-preparation/</loc>
   </url>
   <url>
     <loc>https://docs.ilariarvc.shop/fr/non-rvc/mvsep/access-and-setup/</loc>

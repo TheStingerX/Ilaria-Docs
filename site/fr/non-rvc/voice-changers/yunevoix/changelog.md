@@ -1,5 +1,19 @@
 # Journal des Modifications de YuneVoix
 
+## v0.8.0 (2026-12-10)
+
+**YUNE 2** est le moteur de contenu par défaut de YUNE Base dans LIVE, Song Cover et Karaoke. Il filtre le bruit, clarifie les mots, conserve les souffles et les chuchotements doux, restitue les rires avec la voix cible et rapproche légèrement le timbre. Le temps GPU passe d’environ 56 à 50 ms par bloc et la mémoire d’environ 5,3 à 4,3 Go. Whisper et WavLM+ restent dans **Engine & timbre → Content engine**. Avec YUNE 2, FlowEdit revient à **Learned 4**, comme indiqué dans LIVE. Choisissez Whisper ou WavLM+ pour utiliser FlowEdit.
+
+**YUNE Light** intègre l’encodeur YUNE 2. Les mots sont plus nets dans tous les préréglages et le bruit du clavier et de la souris diminue de 6–11 dB dans les pauses. Le timbre s’améliore légèrement et le chant, les rires et les chuchotements sont préservés. Sur CPU, l’encodeur passe d’environ 70 à 21 ms par bloc (environ 3× plus rapide). Les threads en attente sollicitent moins le CPU. La hauteur déjà émise n’est plus recalculée aux frontières. La correction commence après les premiers sons voisés et évolue progressivement. **Silence stays silent** utilise des fondus et les blocs sont raccordés par un fondu à puissance constante de 40 ms.
+
+**NVIDIA** utilise ONNX Runtime 1.26 avec CUDA 12 et les mêmes exigences de pilote. Sur **AMD**, DirectML reste par défaut. L’option expérimentale **AMD GPU** dans **Settings → Models and GPU** utilise le fournisseur AMD de Windows ML (ONNX Runtime 1.30) à la place de MIGraphX. DirectML démarre aussi lorsque Radeon n’est pas le premier adaptateur, ce qui corrige `No requested allocator available`.
+
+`YuneVoix.exe --bench` mesure désormais YUNE 2. Ajoutez `--content whisper` pour l’ancien moteur. `YuneVoix.exe --check` vérifie aussi les fichiers YUNE Light. Le nouveau conteneur inclut un avis de licence dans son en-tête et les anciens modèles restent pris en charge.
+
+[Hugging Face · v0.8.0](https://huggingface.co/JohnBlvck/YUNE/tree/main)
+
+---
+
 ## v0.7.1 (2026-11-20)
 
 *Changements depuis la v0.7.0.*

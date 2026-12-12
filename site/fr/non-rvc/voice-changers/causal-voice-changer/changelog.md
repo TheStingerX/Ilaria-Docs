@@ -2,6 +2,30 @@
 
 [Releases sur GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (11/12/2026)
+
+La base v4.5 devient la base d’entraînement par défaut. Realtime télécharge automatiquement un détecteur de hauteur et un encodeur de contenu plus robustes au bruit, gère mieux les passages irréguliers et les erreurs d’octave, ajoute un curseur de formants, désactive par défaut l’atténuation des aigus et corrige l’alignement des trames de l’index. La fenêtre d’entraînement propose un menu pour reprendre une session antérieure ou supprimer ses données.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+Realtime ajoute un réglage du contexte précédent avec une valeur par défaut de 0,5 seconde, déplace le gain d’entrée global dans Audio > Input et le lissage global des voyelles dans Sound cleanup. Hushwire propose un sélecteur de modèles dont le choix par défaut est c20. Le traitement des aigus est désactivé par défaut pour les voix v4.5, la durée des blocs s’affiche en millisecondes et les curseurs Windows suivent correctement le glissement. L’entraînement conserve sa file à la fermeture et affiche la vitesse moyenne des 20 dernières étapes.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Un filtre de suréchantillonnage plus sélectif réduit les harmoniques miroir des voix entraînées sur la base v4.5. L’entraînement est plus rapide, le traitement des aigus est ajusté et un plantage rare au changement de voix sous Windows est corrigé.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (02/12/2026)
 
 Ajoute la base d’entraînement optionnelle v4.5, qui réduit le repliement des harmoniques aiguës et vise à améliorer les respirations. La bibliothèque indique quelles voix peuvent être mises à jour ou réentraînées. Realtime ajoute un raccourci de retour audio et le filtrage des périphériques sous Windows, traite mieux les micros trop brillants et corrige les silences intermittents dans les enregistrements, 10 ms de latence supplémentaire et la mémorisation de la taille des blocs. La bibliothèque ajoute une icône de dossier.

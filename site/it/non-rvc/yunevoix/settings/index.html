@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/it">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154561846">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372902140">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,7 +13,7 @@
     <!-- Primary Meta Tags -->
     <title>Ilaria&apos;s Docs &#x1F496;</title>
     <meta name="title" content="Impostazioni di YuneVoix Spiegate - Guida Completa alla Qualità Audio">
-    <meta name="description" content="Guida completa per principianti a ogni impostazione di YuneVoix v0.7.1 tra General, Voice & Timbre, Pitch & Autotune, EQ & Filters ed Effects.">
+    <meta name="description" content="YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.ilariarvc.shop/it/non-rvc/yunevoix/settings/">
@@ -36,24 +36,24 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154561846" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372902140" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154561846" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372902140" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/it/static/ilaria-pink.css?v=7">
     <script defer src="/it/static/toc-active.js?v=1"></script>
 
     <meta name="theme-color" content="#FFC0CB">
     <meta property="og:locale" content="it_IT">
-    <meta property="og:description" content="Guida completa per principianti a ogni impostazione di YuneVoix v0.7.1 tra General, Voice & Timbre, Pitch & Autotune, EQ & Filters ed Effects.">
+    <meta property="og:description" content="YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML">
     <meta property="og:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
-    <meta name="twitter:description" content="Guida completa per principianti a ogni impostazione di YuneVoix v0.7.1 tra General, Voice & Timbre, Pitch & Autotune, EQ & Filters ed Effects.">
+    <meta name="twitter:description" content="YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML">
     <meta name="twitter:image" content="https://ilariarvc.shop/share-preview.jpg?v=2">
     <meta name="twitter:image:alt" content="Ilaria e Mario giocano con console portatili su uno sfondo viola scuro">
     <link rel="alternate" hreflang="en" href="https://docs.ilariarvc.shop/non-rvc/yunevoix/settings/">
@@ -176,9 +176,10 @@
 
                 <!-- Page content  -->
 <span id="yunevoix-settings-explained---complete-audio-quality-guide" class="docs-anchor"></span><h1 id="impostazioni-di-yunevoix-spiegate---guida-completa-alla-qualità-audio">Impostazioni di YuneVoix Spiegate - Guida Completa alla Qualità Audio</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Guida completa per principianti a ogni impostazione di YuneVoix v0.7.1 tra General, Voice &amp; Timbre, Pitch &amp; Autotune, EQ &amp; Filters ed Effects.</div>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">YuneVoix v0.8.0 · YUNE 2, FlowEdit, Windows ML, DirectML</div>
+<p><strong>YUNE 2</strong> è il motore dei contenuti predefinito di YUNE Base in LIVE, Song Cover e Karaoke. Filtra il rumore, rende più chiare le parole, conserva respiri e sussurri leggeri, riproduce le risate con la voce di destinazione e avvicina leggermente il timbro al risultato desiderato. Il tempo GPU indicato scende da circa 56 a 50 ms per blocco e la memoria da circa 5,3 a 4,3 GB. Per il confronto usa Whisper o WavLM+ in <strong>Engine &amp; timbre → Content engine</strong>. Con YUNE 2, FlowEdit ripiega su <strong>Learned 4</strong> e la riga di stato LIVE lo segnala. Per usare FlowEdit scegli Whisper o WavLM+.</p>
 <p><a href="../overview/">Panoramica e requisiti</a> · <a href="../usage/">Voice Bank e uso LIVE</a> · <a href="../song-cover-karaoke/">Song Cover e Karaoke</a></p>
-<p>Questo riferimento spiega ogni impostazione documentata in YuneVoix <strong>v0.7.1</strong> (NVIDIA e AMD). Nella documentazione dello sviluppatore:</p>
+<p>Questo riferimento spiega ogni impostazione documentata in YuneVoix <strong>v0.8.0</strong> (NVIDIA e AMD). Nella documentazione dello sviluppatore:</p>
 <ul>
 <li><strong>&quot;Works live&quot;</strong> significa che la modifica ha effetto immediato mentre LIVE è in esecuzione.</li>
 <li><strong>&quot;At the next START&quot;</strong> significa che devi fermare LIVE e premere di nuovo <strong>START</strong>.</li>
@@ -199,7 +200,7 @@
 | **Models folder** | Vuoto (`models` accanto a `.exe`) | Globale | Punta a una cartella personalizzata per modelli e voci. | Lascialo vuoto se non sposti `models` altrove. |
 | **Save diagnostic recordings** | `Off` | Diagnostica | Salva WAV di ciò che il motore ha ricevuto e prodotto (si ferma dopo 10 min; torna off al riavvio). | Attivalo **solo** per segnalare un problema; controlla l'audio per eventuali dati personali prima di inviarlo. |
 | **Restore default settings** | Pulsante azione | Globale | Ripristina tutte le impostazioni predefinite. | Le voci salvate e i dispositivi selezionati restano intatti. |
-| **AMD graphics engine** *(solo build AMD)* | `DirectML` | Dopo riavvio | Alterna tra **DirectML** (predefinito, GPU dedicata) e **MIGraphX** sperimentale. | Lascia su **DirectML** per `WavLM+` e `FlowEdit 3+1`. **MIGraphX** richiede Windows 11 24H2+, Adrenalin 25.10.13.09+, 10–30 min di compilazione iniziale e disabilita `WavLM+`, `FlowEdit 3+1`, `Learned 4 steps` e le opzioni esclusive di Classic (tutto viene eseguito come Classic, 10 × Euler). |">
+| **AMD GPU** | DirectML | **Settings → Models and GPU** | Windows ML (ONNX Runtime 1.30) | DirectML resta predefinito su AMD. |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -290,11 +291,11 @@
 <td>Le voci salvate e i dispositivi selezionati restano intatti.</td>
 </tr>
 <tr>
-<td><strong>AMD graphics engine</strong> <em>(solo build AMD)</em></td>
-<td><code translate="no" v-pre>DirectML</code></td>
-<td>Dopo riavvio</td>
-<td>Alterna tra <strong>DirectML</strong> (predefinito, GPU dedicata) e <strong>MIGraphX</strong> sperimentale.</td>
-<td>Lascia su <strong>DirectML</strong> per <code translate="no" v-pre>WavLM+</code> e <code translate="no" v-pre>FlowEdit 3+1</code>. <strong>MIGraphX</strong> richiede Windows 11 24H2+, Adrenalin 25.10.13.09+, 10–30 min di compilazione iniziale e disabilita <code translate="no" v-pre>WavLM+</code>, <code translate="no" v-pre>FlowEdit 3+1</code>, <code translate="no" v-pre>Learned 4 steps</code> e le opzioni esclusive di Classic (tutto viene eseguito come Classic, 10 × Euler).</td>
+<td><strong>AMD GPU</strong></td>
+<td>DirectML</td>
+<td><strong>Settings → Models and GPU</strong></td>
+<td>Windows ML (ONNX Runtime 1.30)</td>
+<td>DirectML resta predefinito su AMD.</td>
 </tr>
 </tbody>
 </table>
@@ -314,7 +315,7 @@
 <ul>
 <li><strong><code translate="no" v-pre>Classic</code>:</strong> Comportamento delle versioni precedenti; abilita i quattro controlli solo-Classic qui sotto.</li>
 <li><strong><code translate="no" v-pre>Learned 4 steps</code>:</strong> Tarata per suonare come 10 steps usando circa il <strong>40%</strong> del tempo GPU del modello e meno memoria GPU (secondo lo sviluppatore).</li>
-<li><strong><code translate="no" v-pre>FlowEdit 3+1</code>:</strong> Parte dalla tua voce (<code translate="no" v-pre>Sample of your voice…</code>, 5–20 s) anziché dal rumore cambiando solo l&#x27;identità vocale, preservando meglio respiri, sussurri, risate e articolazione (circa <strong>60%</strong> del tempo GPU del modello). Ripiega su <code translate="no" v-pre>Learned 4 steps</code> se manca il campione (mostrato nella riga di stato LIVE). Su <strong>AMD MIGraphX</strong> tutti i metodi del modello vengono eseguiti come <code translate="no" v-pre>Classic</code> (10 × Euler).</li>
+<li><strong><code translate="no" v-pre>FlowEdit 3+1</code>:</strong> Parte dalla tua voce (<code translate="no" v-pre>Sample of your voice…</code>, 5–20 s) anziché dal rumore cambiando solo l&#x27;identità vocale, preservando meglio respiri, sussurri, risate e articolazione (circa <strong>60%</strong> del tempo GPU del modello). Ripiega su <code translate="no" v-pre>Learned 4 steps</code> se manca il campione (mostrato nella riga di stato LIVE).</li>
 </ul>
 </li>
 <li><strong>Controlli solo Classic</strong> <em>(attivi solo con <code translate="no" v-pre>Model method = Classic</code>)</em>:
@@ -325,10 +326,10 @@
 <li><strong>Timbre guidance</strong> (<code translate="no" v-pre>0 = off</code> predefinito): <code translate="no" v-pre>0.5–1</code> rafforza la breathiness su registrazioni target ariose; costa tempo GPU extra.</li>
 </ul>
 </li>
-<li><strong>Content engine</strong> (<code translate="no" v-pre>Whisper</code> predefinito, <strong>Al prossimo START</strong>):
+<li><strong>Content engine</strong> (<code translate="no" v-pre>YUNE 2</code> predefinito, <strong>Al prossimo START</strong>):
 <ul>
 <li><strong><code translate="no" v-pre>Whisper</code>:</strong> Fedeltà timbrica più vicina al target.</li>
-<li><strong><code translate="no" v-pre>WavLM+</code></strong> <em>(solo NVIDIA e AMD DirectML; non disponibile su AMD MIGraphX)</em>: Parlato LIVE più chiaro, preserva risate, sussurri e respiri con molto meno ronzio, ma timbro leggermente meno esatto. Poiché <code translate="no" v-pre>WavLM+</code> usa un proprio modello, <strong><code translate="no" v-pre>Fine-tuned model</code></strong> e <strong><code translate="no" v-pre>Breathiness</code></strong> vengono disabilitati quando <code translate="no" v-pre>WavLM+</code> è attivo.</li>
+<li><strong><code translate="no" v-pre>WavLM+</code></strong>: Parlato LIVE più chiaro, preserva risate, sussurri e respiri con molto meno ronzio, ma timbro leggermente meno esatto. Poiché <code translate="no" v-pre>WavLM+</code> usa un proprio modello, <strong><code translate="no" v-pre>Fine-tuned model</code></strong> e <strong><code translate="no" v-pre>Breathiness</code></strong> vengono disabilitati quando <code translate="no" v-pre>WavLM+</code> è attivo.</li>
 </ul>
 </li>
 <li><strong>Fine-tuned model</strong> (<code translate="no" v-pre>Off</code> predefinito, <strong>Al prossimo START</strong>, solo Whisper): Segue più fedelmente respiro e grinta, con timbro leggermente meno preciso.</li>
@@ -380,7 +381,7 @@
 | **Output / Monitor volume** | `−6 dB` / `−6 dB` | `Peak limiter (−1 dBFS)` `On` |
 | **Output buffer** | `200 ms` | Aumenta se ci sono crepitii |
 | **Prompt length / CFG** | `20 s` / `0.7` | `Timbre strength` `100%` |
-| **Model method / Content engine** | `Classic` (o `Learned 4 steps` in gioco) / `Whisper` | Prova `WavLM+` / `FlowEdit 3+1` per respiri e risate |
+| **Model method / Content engine** | `Classic` (o `Learned 4 steps` in gioco) / `YUNE 2` | Prova `WavLM+` / `FlowEdit 3+1` per respiri e risate |
 | **EQ &amp; Effects** | `Smooth top` `100%`, `Brightness` `0 dB`, `Breath smoothing` `100%` | `Effects` `Off` |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
@@ -419,7 +420,7 @@
 </tr>
 <tr>
 <td><strong>Model method / Content engine</strong></td>
-<td><code translate="no" v-pre>Classic</code> (o <code translate="no" v-pre>Learned 4 steps</code> in gioco) / <code translate="no" v-pre>Whisper</code></td>
+<td><code translate="no" v-pre>Classic</code> (o <code translate="no" v-pre>Learned 4 steps</code> in gioco) / <code translate="no" v-pre>YUNE 2</code></td>
 <td>Prova <code translate="no" v-pre>WavLM+</code> / <code translate="no" v-pre>FlowEdit 3+1</code> per respiri e risate</td>
 </tr>
 <tr>
@@ -436,7 +437,7 @@
 | --- | --- |
 | `Speech gate`, `Output volume`, `Peak limiter` | `Input cleaning`, `Output buffer` |
 | `Smooth out vocal fry`, `Timbre strength`, `Guidance (CFG)` | `Prompt length`, `Model method` (`Classic` / `Learned 4 steps` / `FlowEdit 3+1`) |
-| Controlli `Pitch &amp; Autotune`, `EQ &amp; Filters`, `Effects` | `Content engine` (`Whisper` / `WavLM+`), `Fine-tuned model` |">
+| Controlli `Pitch &amp; Autotune`, `EQ &amp; Filters`, `Effects` | `Content engine` (`YUNE 2` / `Whisper` / `WavLM+`), `Fine-tuned model` |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -456,66 +457,14 @@
 </tr>
 <tr>
 <td>Controlli <code translate="no" v-pre>Pitch &amp; Autotune</code>, <code translate="no" v-pre>EQ &amp; Filters</code>, <code translate="no" v-pre>Effects</code></td>
-<td><code translate="no" v-pre>Content engine</code> (<code translate="no" v-pre>Whisper</code> / <code translate="no" v-pre>WavLM+</code>), <code translate="no" v-pre>Fine-tuned model</code></td>
+<td><code translate="no" v-pre>Content engine</code> (<code translate="no" v-pre>YUNE 2</code> / <code translate="no" v-pre>Whisper</code> / <code translate="no" v-pre>WavLM+</code>), <code translate="no" v-pre>Fine-tuned model</code></td>
 </tr>
 </tbody>
 </table>
 </div>
 </retype-table>
-<span id="classic-only-controls-vs-amd-backend-compatibility" class="docs-anchor"></span><h3 id="controlli-solo-classic-vs-compatibilità-backend-amd">Controlli solo Classic vs. Compatibilità backend AMD</h3>
-<retype-table copy-text="| Funzionalità | Solo Classic? | NVIDIA | AMD DirectML | AMD MIGraphX (Sperimentale) |
-| --- | --- | --- | --- | --- |
-| `Model steps`, `Solver`, `1st-half CFG`, `Timbre guidance` | **Sì** | Sì | Sì | **No** *(fisso 10 × Euler)* |
-| `Learned 4 steps` | No | Sì | Sì | **No** *(torna a Classic)* |
-| `WavLM+` | No | Sì | Sì | **No** *(non disponibile)* |
-| `FlowEdit 3+1` | No | Sì | Sì | **No** *(torna a Classic)* |">
-<div class="table-wrapper scrollbar overflow-hidden">
-<table class="comfortable">
-<thead>
-<tr>
-<th>Funzionalità</th>
-<th>Solo Classic?</th>
-<th>NVIDIA</th>
-<th>AMD DirectML</th>
-<th>AMD MIGraphX (Sperimentale)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code translate="no" v-pre>Model steps</code>, <code translate="no" v-pre>Solver</code>, <code translate="no" v-pre>1st-half CFG</code>, <code translate="no" v-pre>Timbre guidance</code></td>
-<td><strong>Sì</strong></td>
-<td>Sì</td>
-<td>Sì</td>
-<td><strong>No</strong> <em>(fisso 10 × Euler)</em></td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>Learned 4 steps</code></td>
-<td>No</td>
-<td>Sì</td>
-<td>Sì</td>
-<td><strong>No</strong> <em>(torna a Classic)</em></td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>WavLM+</code></td>
-<td>No</td>
-<td>Sì</td>
-<td>Sì</td>
-<td><strong>No</strong> <em>(non disponibile)</em></td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>FlowEdit 3+1</code></td>
-<td>No</td>
-<td>Sì</td>
-<td>Sì</td>
-<td><strong>No</strong> <em>(torna a Classic)</em></td>
-</tr>
-</tbody>
-</table>
-</div>
-</retype-table>
-<blockquote>
-<p>Su AMD MIGraphX, YUNE esegue sempre il metodo Classic con 10 step Euler; <code translate="no" v-pre>Learned 4 steps</code>, <code translate="no" v-pre>FlowEdit 3+1</code> e le opzioni esclusive di Classic non sono disponibili lì.</p>
-</blockquote>
+<p>Su <strong>NVIDIA</strong>, ONNX Runtime 1.26 usa CUDA 12 e i requisiti dei driver restano gli stessi. Su <strong>AMD</strong>, DirectML resta predefinito. L’opzione sperimentale <strong>AMD GPU</strong> in <strong>Settings → Models and GPU</strong> ora usa il provider AMD di Windows ML (ONNX Runtime 1.30) al posto di MIGraphX. DirectML si avvia anche se Radeon non è il primo adattatore, correggendo <code translate="no" v-pre>No requested allocator available</code>.</p>
+<p>YUNE 2 è il motore predefinito in LIVE, Song Cover e Karaoke. Scegli Whisper o WavLM+ per usare FlowEdit. Con YUNE 2 la riga di stato LIVE segnala il passaggio a Learned 4.</p>
 <span id="speech-vs-singing-starting-differences" class="docs-anchor"></span><h3 id="differenze-iniziali-tra-parlato-e-canto">Differenze iniziali tra Parlato e Canto</h3>
 <retype-table copy-text="| Impostazione | Parlato (Discord / Streaming) | Canto |
 | --- | --- | --- |
@@ -592,7 +541,7 @@
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-11-24T23:37:14.000Z">25/11/2026 · 00:37</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Ultima modifica <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>

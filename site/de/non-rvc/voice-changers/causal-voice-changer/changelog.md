@@ -2,6 +2,30 @@
 
 [GitHub-Releases](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (11/12/2026)
+
+Beim Training ist v4.5 jetzt die Standardbasis. Realtime lädt automatisch eine robustere Tonhöhenerkennung und einen robusteren Inhaltsencoder für verrauschte Eingaben herunter, verarbeitet unruhige Passagen und Oktavfehler besser, ergänzt einen Formantregler, deaktiviert den Höhenfilter standardmäßig und korrigiert die Ausrichtung der Frames im Stimmindex. Im Trainingsfenster lassen sich frühere Durchläufe über ein Menü fortsetzen oder ihre Trainingsdaten löschen.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+Realtime ergänzt einen Regler für den vorherigen Audiokontext mit 0,5 Sekunden als Standard. Die globale Eingangsverstärkung liegt jetzt unter Audio > Input, die globale Vokalglättung unter Sound cleanup. Die Hushwire-Modellauswahl ist standardmäßig auf c20 eingestellt. Die Höhenanpassung ist bei v4.5-Stimmen standardmäßig aus, Blockgrößen werden in Millisekunden angezeigt und Windows-Schieberegler folgen beim Ziehen korrekt. Das Training speichert beim Schließen die Warteschlange und mittelt die Schritte pro Sekunde über die letzten 20 Schritte.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Ein selektiverer Upsampling-Filter unterdrückt gespiegelte Obertöne bei Stimmen, die auf Basis v4.5 trainiert wurden. Das Training läuft schneller, die Höhenanpassung wurde überarbeitet und ein seltener Absturz beim Stimmwechsel unter Windows wurde behoben.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (02/12/2026)
 
 Ergänzt die optionale Trainingsbasis v4.5, die Aliasing hoher Obertöne verringert und Atemgeräusche verbessern soll. Die Bibliothek zeigt, welche Stimmen sich aktualisieren oder neu trainieren lassen. Realtime erhält einen Hotkey für das Monitoring und eine Filterung für Audiogeräte unter Windows, verarbeitet zu höhenreiche Mikrofonsignale besser und behebt gelegentliche Stille in Aufnahmen, zusätzliche 10 ms Latenz und Probleme beim Speichern der Blockgröße. Die Bibliothek erhält ein Ordnersymbol.

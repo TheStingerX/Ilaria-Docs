@@ -2,6 +2,30 @@
 
 [Lanzamientos en GitHub](https://github.com/mojowozo/Causal-Voice-Changer/releases)
 
+## v0.5.0 (11/12/2026)
+
+La base v4.5 pasa a ser la predeterminada para entrenar. Realtime descarga automáticamente un detector de tono y un codificador de contenido más resistentes al ruido, gestiona mejor los pasajes irregulares y los errores de octava, añade un control de formantes, desactiva por defecto la atenuación de agudos y corrige la alineación de los fotogramas del índice. La ventana de entrenamiento incorpora un menú para reanudar sesiones anteriores o eliminar sus datos.
+
+[GitHub: v0.5.0](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.5.0)
+
+---
+
+## v0.4.7 (04/12/2026)
+
+Realtime añade un control de contexto previo con un valor predeterminado de 0,5 segundos, mueve la ganancia de entrada global a Audio > Input y el suavizado global de vocales a Sound cleanup. Hushwire añade un selector de modelos con c20 como opción predeterminada. El ajuste de agudos queda desactivado por defecto para las voces v4.5, los bloques se expresan en milisegundos y los deslizadores de Windows responden bien al arrastre. El entrenamiento guarda la cola al cerrar y muestra la media de pasos por segundo calculada sobre los últimos 20 pasos.
+
+[GitHub: v0.4.7](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.7)
+
+---
+
+## v0.4.6 (03/12/2026)
+
+Un filtro de sobremuestreo más selectivo reduce los armónicos reflejados en las voces entrenadas con la base v4.5. El entrenamiento es más rápido, se ajusta el tratamiento de los agudos y se corrige un fallo poco frecuente al cambiar de voz en Windows.
+
+[GitHub: v0.4.6](https://github.com/mojowozo/Causal-Voice-Changer/releases/tag/v0.4.6)
+
+---
+
 ## v0.4.5 (02/12/2026)
 
 Añade la base opcional v4.5 para el entrenamiento, con menos aliasing en los armónicos altos y cambios para mejorar las respiraciones. La biblioteca indica qué voces se pueden actualizar o volver a entrenar. Realtime añade un atajo para la monitorización y filtros para dispositivos de audio en Windows, gestiona mejor los micrófonos demasiado brillantes y corrige silencios intermitentes en las grabaciones, 10 ms de latencia extra y el guardado del tamaño de bloque. La biblioteca añade un icono de carpeta.

@@ -1,5 +1,7 @@
 # Every Training control explained
 
+> **[Ilaria RVC 3.0.2](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.2)** · In the desktop app, embedder and pretrained downloads are now under **Advanced Stuff → Training Downloads**. Search the catalog or filter by sample rate. The four training stages have separate logs and clearer progress, error and save states. Navigation, model drag and drop, the dashboard and the compact TTS layout have been improved.
+
 > **[3.0.0](https://github.com/TheStingerX/Ilaria-RVC/releases/tag/v3.0.0)** · Batch size defaults to 8 and goes up to 64 per GPU. Step-based training can opt into experimental EMA. Preview and export then use averaged weights, which checkpoints also retain. At 44.1 kHz use RefineGAN with pitch guidance. Precision can be selected explicitly or automatically based on the GPUs. Local weight conversion accepts multiple files.
 
 [Download Ilaria RVC 3.0.0 for Windows (NVIDIA ZIP)](https://huggingface.co/TheStinger/Ilaria_RVC/resolve/main/releases/3.0.0/ILARIA_RVC-3.0.0.zip?download=true)

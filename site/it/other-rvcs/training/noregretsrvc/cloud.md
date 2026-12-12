@@ -1,35 +1,15 @@
 # NoRegretsRVC · Cloud
 
-NoRegretsRVC Beta 0.3.0 è uno studio web indipendente per configurare flussi di lavoro basati su Applio. Il repository contiene l’interfaccia e il generatore di notebook. L’installazione locale avvia lo studio nel browser.
+[GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [0.6.1](https://github.com/HunterThatsMe/NoRegretsRVC/releases/tag/v0.6.1) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_Kaggle.ipynb) · [Lightning AI notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/v0.6.1/NoRegretsRVC_LightningAI.ipynb)
 
-[GitHub](https://github.com/HunterThatsMe/NoRegretsRVC) · [Changelog](version-history.md) · [Kaggle notebook](https://github.com/HunterThatsMe/NoRegretsRVC/blob/main/NoRegretsRVC_Kaggle.ipynb)
+**Kaggle.** Importa il notebook ufficiale, attiva Internet e seleziona una GPU. Esegui Setup, poi Launch. Gradio Share è il metodo predefinito. Localtunnel, Ngrok e Horizon sono alternative. Tieni privato il link temporaneo.
 
-Nel notebook scegli Localtunnel, Horizon, Ngrok o Kaggle Inline (No Tunnel). Nella 0.3.0 Localtunnel aspetta che Streamlit sia pronto. La schermata di conferma dell’IP appartiene al servizio gratuito di Localtunnel. Horizon e Ngrok non la mostrano.
+**Lightning AI.** Importa il notebook in uno Studio. Se serve, fai il setup iniziale su CPU e passa a una GPU prima dell’avvio. Apri la porta inoltrata 6969. I file persistono tra i riavvii. Lo spegnimento per inattività scatta di default dopo 15 minuti dalla fine di un lavoro o un’ora senza lavoro. Puoi regolarlo in Settings. Sulle GPU senza BF16 nativo, come T4, il training passa a FP16.
 
-## Kaggle
+## Scegli il notebook
 
-Esporta il file `.ipynb` generato e importalo in un nuovo notebook privato su Kaggle. Prima di eseguire le celle, leggi cosa fanno e quale versione di Applio installano. Attiva l’acceleratore GPU e abilita internet se servono download di modelli o dipendenze. Esegui prima la configurazione e poi le celle del flusso nell’ordine previsto. Prima del training verifica che il runtime veda la GPU e la cartella del dataset.
+Kaggle e Lightning usano la stessa WebUI con Applio 3.7.2 e Gradio 6.33.0. Su Kaggle, Dual T4 mantiene il batch predefinito di 2 per GPU. Su Lightning il valore predefinito è 4 su una GPU. Confronta il batch effettivo prima di confrontare le prove.
 
-Se il notebook apre un tunnel, tieni privati indirizzo e token e chiudilo quando hai finito. Usa la funzione per i segreti di Kaggle quando il notebook la supporta. Prima che termini la sessione, salva il modello e gli eventuali checkpoint per riprendere il lavoro, poi scaricane una copia. Se una cella fallisce, leggi il primo errore, controlla percorsi e quote e ripeti quel passaggio. Il generatore è documentato per Kaggle.
+## Riprendi un training
 
-[Kaggle](https://www.kaggle.com/code)
-
-## Dataset, Dual T4 e risorse
-
-La WebUI di Kaggle cerca i dataset in `/kaggle/input` all’apertura o quando aggiorni l’elenco. Se ne hai collegati diversi, scegli quello giusto e controlla il percorso. Lo stimatore usa 16 GB di VRAM, 20 GB di disco e 12 ore come riferimenti. Controlla anche le risorse e i limiti effettivi della tua sessione.
-
-## Turbo, controlli preliminari e recupero
-
-**Lossless Turbo Training** è facoltativo e attivo di default. Il progetto descrive ottimizzazioni di AdamW, cuDNN, caricamento dei dati, DDP, cache, log e salvataggio dei checkpoint. La velocità effettiva dipende dalla sessione. Prima del training, il preflight controlla WAV tagliati, `.npy` generati e `filelist.txt`. Se a fine addestramento mancano i pesi per l’inferenza, il runtime tenta un recupero con `extract_model`. Verifica che il file esportato si apra e salva a parte i checkpoint per riprendere il training.
-
-## Stima di fine e aggiornamenti
-
-La stima usa tempi delle epoche mediati e mostra l’orario secondo il browser. La percentuale di accuratezza è indicativa. Salva i file prima di applicare l’aggiornamento della WebUI e riavviare. L’ambiente Kaggle usa `NR_BUILD_REV` per evitare il ritorno a revisioni precedenti.
-
-## Dual T4 e batch effettivo
-
-La Beta 0.1.0 rimuove l’opzione di parità con Applio su una GPU. Con due GPU, un batch di 2 per GPU diventa 4 effettivi, e 4 diventa 8. Controlla il batch effettivo prima di avviare o confrontare le prove.
-
-Se Kaggle non rileva un dataset, il percorso resta vuoto e compare un avviso. Controlla il dataset collegato prima della preparazione. La stima di fine ora filtra il riscaldamento e le pause di salvataggio. Il monitor corregge il totale delle epoche e il doppio indicatore di salvataggio. I file interni `.nr_*` sono fuori da `logs/`.
-
-[Installazione](installation.md) · [Uso](usage.md)
+Se cambia il link o si ricarica l’interfaccia, apri il link corrente per ricollegarti. Salva checkpoint e modelli prima di chiudere la sessione Kaggle. Su Lightning usa Train only per riprendere da un checkpoint o Build Index per ricostruire l’indice. Conserva una copia separata dei modelli importanti.

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/fr">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850154575848">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850372926505">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -36,12 +36,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/ilaria-rvc-icon.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.850154575848" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.850372926505" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850154575848" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850154575848" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.850372926505" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.850372926505" defer></script>
 
     <link rel="stylesheet" href="/fr/static/ilaria-pink.css?v=7">
     <script defer src="/fr/static/toc-active.js?v=1"></script>
@@ -182,7 +182,7 @@
 <blockquote>
 <p><strong>Rappel de licence</strong> : les voix entraînées sur le modèle de base pré-entraîné inclus ne peuvent pas être utilisées à des fins commerciales.</p>
 </blockquote>
-<p>La <strong>base v4.5</strong> est facultative. Sélectionnez-la dans le menu déroulant des bases lors de l’entraînement. Elle réduit le repliement des harmoniques aiguës et comprend des modifications visant à améliorer les respirations. La bibliothèque Realtime indique quelles voix peuvent être mises à jour ou réentraînées. Réentraînez une voix pour appliquer les changements de volume des trames introduits dans la v0.4.4.1.</p>
+<p>La <strong>base v4.5</strong> est utilisée par défaut depuis la v0.5.0. Elle réduit le repliement des harmoniques aiguës et comprend des modifications visant à améliorer les respirations. La bibliothèque Realtime indique quelles voix peuvent être mises à jour ou réentraînées. Réentraînez une voix pour appliquer les changements de volume des trames introduits dans la v0.4.4.1.</p>
 <span id="1-prepare-your-audio" class="docs-anchor"></span><h2 id="1-préparer-votre-audio">1. Préparer votre audio</h2>
 <ul>
 <li>Rassemblez des enregistrements propres d&#x27;<strong>un seul locuteur</strong> (sans musique de fond, forte réverbération ni voix superposées).</li>
@@ -203,7 +203,7 @@
 </ul>
 </li>
 <li>Cliquez sur <strong>Start</strong>.</li>
-<li>Vous pouvez cliquer sur <strong>Stop</strong> (ou fermer la fenêtre) à tout moment : CVC sauvegarde un checkpoint pour <strong>reprendre</strong> plus tard si le nom correspond.</li>
+<li>Cliquez sur <strong>Stop</strong> pour enregistrer un point de contrôle. Utilisez le menu <strong>Continue a training</strong> pour reprendre un entraînement précédent ou supprimer ses données. La file est sauvegardée à la fermeture de la fenêtre d’entraînement. Utilisez <strong>Resume queue</strong> pour la reprendre.</li>
 </ol>
 <span id="3-train-using-the-command-line-optional" class="docs-anchor"></span><h2 id="3-entraîner-en-ligne-de-commande-optionnel">3. Entraîner en ligne de commande (Optionnel)</h2>
 <p>Si vous préférez le terminal :</p>
@@ -275,7 +275,7 @@ ou utilisez le script autonome <code translate="no" v-pre>scripts/convert_to_cvc
         <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
             <footer class="flex flex-wrap items-center justify-between print:justify-center">
                 <div id="retype-footer-links" class="print:hidden">
-                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-02T22:17:23.000Z">02/12/2026 · 23:17</time></p>
+                    <p class="docs-last-modified text-footer-text text-sm">Dernière modification <time datetime="2026-12-12T06:38:52.000Z">12/12/2026 · 07:38</time></p>
                     <ul class="flex flex-wrap items-center text-sm">
                     </ul>
                 </div>
